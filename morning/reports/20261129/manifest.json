@@ -1,0 +1,39 @@
+{
+ "report_date": "20261129",
+ "generated_at": "2026-11-29T19:04:26+08:00",
+ "coverage": {
+  "from": "2026-11-27T15:00",
+  "to": "2026-11-29T08:55"
+ },
+ "news_count": 2285,
+ "source_counts": {
+  "sina": 987,
+  "em": 463,
+  "jin10": 459,
+  "ths": 376
+ },
+ "source_status": {
+  "sina": "ok",
+  "em": "ok",
+  "jin10": "ok",
+  "ths": "ok"
+ },
+ "source_coverage_complete": true,
+ "event_count": 2013,
+ "unverified_events": 1903,
+ "files": {
+  "morning_news.json": {
+   "bytes": 5487800,
+   "sha256": "3e7da602f09824c5c403cfffd1f22457af5d32e5bc12ea3a23d099ad37001a80"
+  },
+  "event_index.json": {
+   "bytes": 2211631,
+   "sha256": "2723e7582b330ab729db19ff57a056153fb66574534c13161ffb39ba798f5851"
+  },
+  "morning_brief.md": {
+   "bytes": 1136,
+   "sha256": "8a824b81370db708078298d6589197461c30266105ff9ef321b7cb8b10bd0fb4"
+  }
+ },
+ "generator": "morning_brief rule-v1 (no LLM)"
+}
