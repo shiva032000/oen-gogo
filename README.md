@@ -15,7 +15,7 @@
 | [`morning/index.json`](https://raw.githubusercontent.com/shiva032000/oen-gogo/main/morning/index.json) | 历史报告索引（按日期倒序） |
 | `morning/staging/<交易日>/staging_index.json` | 盘中增量入口（先读索引→逐片 SHA-256 校验） |
 | [`SPEC_interpretation_v1.1.md`](https://raw.githubusercontent.com/shiva032000/oen-gogo/main/SPEC_interpretation_v1.1.md) | 数据解读规范 v1.1（分析前必读；[v1.0](https://raw.githubusercontent.com/shiva032000/oen-gogo/main/SPEC_interpretation_v1.0.md) 保留） |
-| [`SPEC_staging_v1.1.md`](https://raw.githubusercontent.com/shiva032000/oen-gogo/main/SPEC_staging_v1.1.md) | staging 盘中读取规范 v1.1（[v1.0](https://raw.githubusercontent.com/shiva032000/oen-gogo/main/SPEC_staging_v1.0.md) 保留） |
+| [`SPEC_staging_v1.2.md`](https://raw.githubusercontent.com/shiva032000/oen-gogo/main/SPEC_staging_v1.2.md) | staging 盘中读取规范 v1.2（现行；[v1.1](https://raw.githubusercontent.com/shiva032000/oen-gogo/main/SPEC_staging_v1.1.md) / [v1.0](https://raw.githubusercontent.com/shiva032000/oen-gogo/main/SPEC_staging_v1.0.md) 保留） |
 
 ## 每日包内容（ZIP 内四文件）
 
