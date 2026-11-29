@@ -3,7 +3,7 @@
   {
    "report_date": "20261129",
    "generated_at": "2026-11-29T19:04:26+08:00",
-   "published_at": "2026-11-29T19:54:20+08:00",
+   "published_at": "2026-11-29T19:49:09+08:00",
    "zip_url": "https://raw.githubusercontent.com/shiva032000/oen-gogo/main/morning/reports/20261129/ashare_morning_20261129.zip",
    "manifest_url": "https://raw.githubusercontent.com/shiva032000/oen-gogo/main/morning/reports/20261129/manifest.json",
    "sha256": "ed01f0238c77c2cabff43dc7b2cb27740be342febbec13d83195ebae4760b7e0",
@@ -12,5 +12,5 @@
    "status": "ok"
   }
  ],
- "updated_at": "2026-11-29T19:54:20+08:00"
+ "updated_at": "2026-11-29T19:49:09+08:00"
 }
