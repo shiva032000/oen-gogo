@@ -9,7 +9,7 @@
 | [`morning/latest.json`](https://raw.githubusercontent.com/shiva032000/oen-gogo/main/morning/latest.json) | **最新报告指针**（唯一入口，其余地址从字段取） |
 | [`morning/index.json`](https://raw.githubusercontent.com/shiva032000/oen-gogo/main/morning/index.json) | 历史报告索引（按日期倒序） |
 | `morning/reports/<YYYYMMDD>/ashare_morning_<YYYYMMDD>.zip` | 每日完整情报包 |
-| [`SPEC_interpretation_v1.0.md`](SPEC_interpretation_v1.0.md) | 数据解读规范（分析前必读） |
+| [`SPEC_interpretation_v1.1.md`](SPEC_interpretation_v1.1.md) | 数据解读规范 v1.1（分析前必读；自动任务优先使用新版本） |
 
 ## 每日包内容（ZIP 内四文件）
 
