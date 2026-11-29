@@ -1,0 +1,2287 @@
+{
+ "count": 52,
+ "event_range": [
+  "ev_002243",
+  "ev_002309"
+ ],
+ "events": [
+  {
+   "event_id": "ev_002243",
+   "event_type": "company",
+   "type_conf": 0.9,
+   "summary": "【A股忽悠式增持再现 证监局出手要求完成增持】随着A股增持变多，忽悠式增持的现象也开始受到关注。上市公司华达科技公告称，股东将增持公司股票，金额位于1.5亿元到3亿元之间。结果期满后仅实际增持了不到7000万元。近日，江苏证监局出手了，要求",
+   "entities": [],
+   "countries": [
+    {
+     "name": "中国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "券商",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-11-29T07:49:49+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T07:49:49+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "official": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5245428",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T07:49:49+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5245428"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002244",
+   "event_type": "tech",
+   "type_conf": 0.7,
+   "summary": "【河南省首个“量超智融合计算系统”上线国家超算互联网】11月28日，河南省首个“量超智融合计算系统”上线国家超算互联网。记者了解到，该系统由先进计算与智能工程国家级重点实验室与浙江大学、中科曙光等共同打造，在全国范围内率先把“量子真机+国产",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "算力",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-11-29T07:48:38+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T07:48:38+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5245427",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T07:48:38+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5245427"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002245",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "【全国卒中中心县域覆盖率超过80%】2026中国脑卒中大会28日在北京召开。脑卒中是我国重大慢性病，每年约有220万人因脑卒中致残。2021年，国家卫生健康委联合10个部门启动实施脑卒中防治“百万减残工程”，在全国二级及以上医院布局建设卒中",
+   "entities": [],
+   "countries": [
+    {
+     "name": "中国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T07:47:55+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T07:47:55+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 1,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5245426",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T07:47:55+08:00"
+    },
+    {
+     "news_id": "em:202611293942424787",
+     "relation": "repost",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-11-29T08:05:34+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5245426",
+    "em:202611293942424787"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002246",
+   "event_type": "geo",
+   "type_conf": 0.7,
+   "summary": "【沙特首都利雅得传出爆炸声】当地时间29日凌晨，沙特首都利雅得市区内传出爆炸声。当地民众此前收到防空警报。（央视） …/ 沙特首都利雅得传出爆炸声 【沙特首都利雅得传出爆炸声】当地时间11月29日凌晨，沙特首都利雅得市区内传出爆炸声。当地民众",
+   "entities": [],
+   "countries": [
+    {
+     "name": "沙特",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T07:47:42+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T07:58:59+08:00",
+   "source_cross_check": "multi_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 2,
+   "related_news": [
+    {
+     "news_id": "sina:5245425",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T07:47:42+08:00"
+    },
+    {
+     "news_id": "ths:5778823",
+     "relation": "update",
+     "in_window": true,
+     "source": "ths",
+     "publish_time": "2026-11-29T07:48:35+08:00"
+    },
+    {
+     "news_id": "em:202611293942423893",
+     "relation": "update",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-11-29T07:58:59+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5245425",
+    "ths:5778823",
+    "em:202611293942423893"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002247",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "美国环保署：在来自非饮用水源（湖泊、池塘等）的26份娱乐用水样本中，未发现与此次受控引爆相关的铅，样本总数合计为64份，截至目前的结果显示，未检测到与周三事件相关的铅。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "美国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T07:46:14+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T07:46:14+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5245424",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T07:46:14+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5245424"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002248",
+   "event_type": "tech",
+   "type_conf": 0.7,
+   "summary": "【松江科技产业创新基金框架签约并启动投资人联盟】日前，2026年6G发展大会分论坛上海6G投资沙龙在松江泗泾镇6G信通智谷举行。科技产业创新基金框架签约、未来产业投资人联盟（6G方向）启动，成为沙龙最受关注的两项成果，也把讨论从“判断技术”",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "基金",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-11-29T07:45:08+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T07:45:08+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5245423",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T07:45:08+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5245423"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002249",
+   "event_type": "geo",
+   "type_conf": 0.7,
+   "summary": "伊斯兰革命卫队地面部队指挥官在海军节赞扬陆军海军，强调团结对抗美以侵略。",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T07:28:20+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T07:28:20+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5245414",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T07:28:20+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5245414"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002250",
+   "event_type": "tech",
+   "type_conf": 0.7,
+   "summary": "松江科技产业创新基金框架签约并启动投资人联盟 日前，2026年6G发展大会分论坛上海6G投资沙龙在松江泗泾镇6G信通智谷举行。科技产业创新基金框架签约、未来产业投资人联盟（6G方向）启动，成为沙龙最受关注的两项成果，也把讨论从“判断技术”进",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "基金",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-11-29T07:46:59+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T07:46:59+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "ths:5778821",
+     "relation": "original",
+     "in_window": true,
+     "source": "ths",
+     "publish_time": "2026-11-29T07:46:59+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "ths:5778821"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002251",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "未来三天北京晴朗干燥持续 明天北风较大阵风可达5至6级 未来三天（11月29日至12月1日），北京将维持晴朗干燥模式，最高气温可达10℃以上。其中，明天下午至前半夜北京北风较大，阵风可达5至6级，天干物燥，公众需及时补充水分，注意防风。北京",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T07:45:02+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T07:45:02+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "ths:5778819",
+     "relation": "original",
+     "in_window": true,
+     "source": "ths",
+     "publish_time": "2026-11-29T07:45:02+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "ths:5778819"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002252",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "沙特民防部门表示，利雅得市的危险已经解除。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "沙特",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T07:52:00+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T07:52:00+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5245429",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T07:52:00+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5245429"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002253",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "中国地震台网正式测定：11月29日07时53分在广东湛江市徐闻县海域（北纬20.41度，东经110.66度）发生3.6级地震，震源深度7千米。 …/ 广东湛江市徐闻县海域发生3.6级地震 震源深度7公里 中国地震台网正式测定：11月29日7时53分，在广东湛江市徐闻县海",
+   "entities": [],
+   "countries": [
+    {
+     "name": "中国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T07:58:49+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T08:02:28+08:00",
+   "source_cross_check": "multi_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 1,
+   "related_news": [
+    {
+     "news_id": "sina:5245433",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T07:58:49+08:00"
+    },
+    {
+     "news_id": "ths:5778825",
+     "relation": "update",
+     "in_window": true,
+     "source": "ths",
+     "publish_time": "2026-11-29T08:02:28+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5245433",
+    "ths:5778825"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002254",
+   "event_type": "macro",
+   "type_conf": 0.7,
+   "summary": "【盐城口岸汽车出口量同比增长326%】今年以来，盐城口岸累计出口汽车2.61万辆，同比增长326%，总货值超22亿元人民币，再次刷新历史纪录。（新华日报）",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "汽车",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-11-29T07:57:37+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T07:57:37+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5245432",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T07:57:37+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5245432"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002255",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "中国地震台网自动测定：11月29日07时53分在广东湛江市徐闻县海域附近（北纬20.41度，东经110.62度）发生3.8级左右地震，最终结果以正式速报为准。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "中国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T07:55:04+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T07:55:04+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 1,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5245430",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T07:55:04+08:00"
+    },
+    {
+     "news_id": "em:202611293942423722",
+     "relation": "repost",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-11-29T07:56:59+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5245430",
+    "em:202611293942423722"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002256",
+   "event_type": "commodity",
+   "type_conf": 0.8,
+   "summary": "全线跳水 超10万人爆仓！比特币再度跌破60000美元 【全线跳水 超10万人爆仓！比特币再度跌破60000美元】11月28日消息，刚刚过去的24小时内，加密货币市场全线跳水。截至发稿，比特币跌近4%，价格再度跌至60000美元下方；以太坊",
+   "entities": [],
+   "countries": [],
+   "industries": [
+    {
+     "name": "比特币",
+     "conf": 0.9
+    },
+    {
+     "name": "以太坊",
+     "conf": 0.9
+    }
+   ],
+   "commodities": [
+    {
+     "name": "加密货币",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-11-29T07:55:11+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T07:55:11+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202611293942423443",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-11-29T07:55:11+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202611293942423443"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002257",
+   "event_type": "company",
+   "type_conf": 0.9,
+   "summary": "A股忽悠式增持再现！证监局出手 要求完成增持 【A股忽悠式增持再现！证监局出手 要求完成增持】随着A股增持变多，忽悠式增持的现象也开始受到关注。上市公司华达科技公告称，股东将增持公司股票，金额位于1.5亿元到3亿元之间。结果期满后仅实际增持",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T07:34:23+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T07:34:23+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "official": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202611293942422655",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-11-29T07:34:23+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202611293942422655"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002258",
+   "event_type": "policy",
+   "type_conf": 0.8,
+   "summary": "【江苏为公共数据供给划“硬杠杠”：不得在授权运营和开放机制外向市场提供公共数据】从省数据局了解到，《江苏省公共数据资源开发利用责任制规定（试行）》（以下简称《规定》）近期已正式印发，自2027年1月1日起施行，有效期至2028年12月31日",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T08:01:10+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T08:01:10+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "official": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5245434",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T08:01:10+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5245434"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002259",
+   "event_type": "macro",
+   "type_conf": 0.7,
+   "summary": "【业界呼吁韩国逐步退出油价上限制度】近期国际成品油价格快速回落，有观点指出韩国现行石油最高价限价制度人为设置价格上限，反而推高了国内油价。该制度实施已有8个月，虽然前期起到稳定油价的作用，但如今市场扭曲、损害消费者利益的风险上升，业界呼吁制",
+   "entities": [],
+   "countries": [
+    {
+     "name": "韩国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "石油",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-11-29T07:55:33+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T07:55:33+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5245431",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T07:55:33+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5245431"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002260",
+   "event_type": "geo",
+   "type_conf": 0.7,
+   "summary": "【深圳市机器人开放创新中心揭牌】近日，第二十八届高交会“深港科技金融论坛——科学家、企业家、金融家的跨界对话”在深圳国际会展中心举行。论坛上，深圳市机器人开放创新中心正式揭牌。据介绍，深圳市机器人开放创新中心由深圳理工大学与深圳市机器人协会",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "机器人",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-11-29T08:09:55+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T08:09:55+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5245438",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T08:09:55+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5245438"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002261",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "【近一周机构调研超120只个股 广信科技调研机构数最多】近一周（11月21日至27日），机构调研个股有120多只，广信科技调研机构数最多。恺英网络、瑞芯微、贝因美等个股均获得40家以上机构调研。从股价表现来看，机构调研股本周平均涨超6%，创",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T08:07:12+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T08:07:12+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5245437",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T08:07:12+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5245437"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002262",
+   "event_type": "macro",
+   "type_conf": 0.7,
+   "summary": "【临近封关运作一年，海南 “零关税”进口货物享惠主体超1.2万家】临近封关运作一年，海南自由贸易港建设交出了怎样的答卷？11月28日，“高标准建设海南自由贸易港”（西安市）专场新闻发布会在陕西省西安市举行。封关后，8个对外开放口岸高效通行，",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T08:06:34+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T08:06:34+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5245436",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T08:06:34+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5245436"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002263",
+   "event_type": "tech",
+   "type_conf": 0.9,
+   "summary": "【AI或已在密码学领域取得重大突破 专家警告全球安全风险】多位顶尖专家认为，前沿人工智能（AI）公司可能已经在密码学领域取得尚未公开的重大突破，而这些突破最快可能在几个月内动摇银行和政府机构的安全基石。著名理论计算机科学家斯科特·阿伦森（S",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "银行",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-11-29T08:05:09+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T08:05:09+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": true,
+   "source_types": {
+    "rumor": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5245435",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T08:05:09+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5245435"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002264",
+   "event_type": "geo",
+   "type_conf": 0.7,
+   "summary": "沙特领导的联军称，已拦截并摧毁也门胡塞武装向东部省份发射的两枚弹道导弹。拦截产生的碎片坠落未造成平民受伤。将对针对平民的企图作出回应。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "沙特",
+     "conf": 0.9
+    },
+    {
+     "name": "也门",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T08:08:48+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T08:08:48+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261129080848918800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-11-29T08:08:48+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261129080848918800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002265",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "沙特民防部门：针对阿布盖格（Abqaiq）和阿赫萨（Al-Ahsa）省可能存在的危险发布预警。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "沙特",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T06:19:00+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T06:19:00+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261129061900800800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-11-29T06:19:00+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261129061900800800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002266",
+   "event_type": "policy",
+   "type_conf": 0.8,
+   "summary": "【A股明起实施重要调整】日前，沪深北交易所发布《关于调整融资保证金比例等相关安排的通知》，将融资保证金比例下限从100%降低至80%，此次调整将自2026年11月30日起实施。 （中新经纬）",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T08:14:21+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T08:14:21+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5245441",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T08:14:21+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5245441"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002267",
+   "event_type": "tech",
+   "type_conf": 0.8,
+   "summary": "【一度涨116% 韩国综指仅剩17%年内涨幅】即便是在波动常年剧烈的股市之中，也很少有基准股指能像2026年的韩国综合指数（Kospi）这样，在一年内上演如此大幅度的暴涨与暴跌。 作为全球AI行情的标杆，该指数在6月末之前最高涨幅曾达116",
+   "entities": [],
+   "countries": [
+    {
+     "name": "韩国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T08:13:11+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T08:13:11+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5245440",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T08:13:11+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5245440"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002268",
+   "event_type": "company",
+   "type_conf": 0.7,
+   "summary": "【12月土拍预告：一线四城均有土地出让，杭州、长沙迎来年末放量】2026年12月，15个重点城市计划出让涉宅用地141宗，其中14城已公告139宗宅地起始总价合计约831.42亿元；上海另有2宗宅地尚未公告起始价，合肥本月无涉宅用地出让安排",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T08:11:20+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T08:11:20+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "official": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5245439",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T08:11:20+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5245439"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002269",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "近一周机构调研超120只个股 广信科技调研机构数最多 【近一周机构调研超120只个股 广信科技调研机构数最多】近一周（11月21日至27日），机构调研个股有120多只，广信科技调研机构数最多。恺英网络、瑞芯微、贝因美等个股均获得40家以上机",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T08:07:00+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T08:07:00+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202611293942424881",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-11-29T08:07:00+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202611293942424881"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002270",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "沙特民防部门解除利雅得市的潜在危险警报。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "沙特",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T08:09:18+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T08:09:18+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261129080918313800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-11-29T08:09:18+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261129080918313800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002271",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "【2027国考今日开考：345万人报名过审，报录比97：1】中央机关及其直属机构2027年度考试录用公务员公共科目笔试今日举行。本次国考共计划招录3.57万人，报名阶段共有345万人通过用人单位资格审查，通过资格审查人数与录用计划数之比约为",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T08:19:39+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T08:19:39+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5245445",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T08:19:39+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5245445"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002272",
+   "event_type": "macro",
+   "type_conf": 0.7,
+   "summary": "日本考虑削减下一代战斗机项目预算。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "日本",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T08:19:24+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T08:19:24+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5245444",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T08:19:24+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5245444"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002273",
+   "event_type": "commodity",
+   "type_conf": 0.7,
+   "summary": "【黄金销量暴增 水贝商户：人多到挤不进来】自今年9月以来，国际黄金价格已经连续3个月震荡下行。本周三（11月25日），现货黄金价格一度跌破每盎司3500美元的整 …/ 金价大跌 金店卖爆了 【金价大跌 金店卖爆了】自今年9月以来，国际黄金价格已经连续3个月震荡下行。本周三（25日），现货",
+   "entities": [],
+   "countries": [],
+   "industries": [
+    {
+     "name": "黄金",
+     "conf": 0.9
+    }
+   ],
+   "commodities": [
+    {
+     "name": "现货",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-11-29T08:19:13+08:00",
+   "first_fetch": "2026-11-29T16:49:03+08:00",
+   "last_update": "2026-11-29T11:11:26+08:00",
+   "source_cross_check": "multi_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 1,
+   "related_news": [
+    {
+     "news_id": "sina:5245443",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T08:19:13+08:00"
+    },
+    {
+     "news_id": "em:202611293942439885",
+     "relation": "update",
+     "in_window": false,
+     "source": "em",
+     "publish_time": "2026-11-29T11:11:26+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5245443",
+    "em:202611293942439885"
+   ],
+   "out_of_window_related": 1,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002274",
+   "event_type": "geo",
+   "type_conf": 0.8,
+   "summary": "【航行警告！渤海海峡黄海北部执行军事任务】据中国海事局网站消息，大连海事局发布航行警告，11月29日16时至12月13日16时，渤海海峡黄海北部部分海域执行军事任务，禁止驶入。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "中国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T08:15:16+08:00",
+   "first_fetch": "2026-11-29T16:49:03+08:00",
+   "last_update": "2026-11-29T08:15:16+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 1,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5245442",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T08:15:16+08:00"
+    },
+    {
+     "news_id": "em:202611293942425319",
+     "relation": "repost",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-11-29T08:19:54+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5245442",
+    "em:202611293942425319"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002275",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "2027国考今日开考：345万人报名过审，报录比97：1 中央机关及其直属机构2027年度考试录用公务员公共科目笔试今日举行。本次国考共计划招录3.57万人，报名阶段共有345万人通过用人单位资格审查，通过资格审查人数与录用计划数之比约为9",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T08:19:12+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T08:19:12+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "ths:5778833",
+     "relation": "original",
+     "in_window": true,
+     "source": "ths",
+     "publish_time": "2026-11-29T08:19:12+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "ths:5778833"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002276",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "近一周机构调研超120只个股 广信科技调研机构数最多 近一周（11月21日至27日），机构调研个股有120多只，广信科技调研机构数最多。恺英网络、瑞芯微、贝因美等个股均获得40家以上机构调研。从股价表现来看，机构调研股本周平均涨超6%，创源",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T08:16:56+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T08:16:56+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "ths:5778831",
+     "relation": "original",
+     "in_window": true,
+     "source": "ths",
+     "publish_time": "2026-11-29T08:16:56+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "ths:5778831"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002277",
+   "event_type": "geo",
+   "type_conf": 0.7,
+   "summary": "深圳市机器人开放创新中心揭牌 近日，第二十八届高交会“深港科技金融论坛——科学家、企业家、金融家的跨界对话”在深圳国际会展中心举行。论坛上，深圳市机器人开放创新中心正式揭牌。据介绍，深圳市机器人开放创新中心由深圳理工大学与深圳市机器人协会共",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "机器人",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-11-29T08:16:32+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T08:16:32+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "ths:5778829",
+     "relation": "original",
+     "in_window": true,
+     "source": "ths",
+     "publish_time": "2026-11-29T08:16:32+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "ths:5778829"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002278",
+   "event_type": "policy",
+   "type_conf": 0.8,
+   "summary": "【泰国央行行长：泰铢贬值并非主要担忧】泰国央行行长维泰·拉塔纳贡表示，泰铢兑美元跌至34泰铢的水平并不算过度贬值，并非泰国央行的主要担忧。维泰上周六晚间在琅勃拉邦举行的央行年度媒体走访活动中向记者称，和印尼盾、菲律宾比索等其他部分亚洲货币不",
+   "entities": [],
+   "countries": [
+    {
+     "name": "泰国",
+     "conf": 0.9
+    },
+    {
+     "name": "印尼",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T08:22:50+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T08:22:50+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "official": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5245447",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T08:22:50+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5245447"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002279",
+   "event_type": "tech",
+   "type_conf": 0.8,
+   "summary": "【美国大学理事会系统遭网络攻击 部分用户信息泄露】总台记者当地时间11月28日获悉，负责组织美国学术能力评估测试（SAT）的美国大学理事会表示，有黑客入侵了其用 …/ 【美国大学理事会系统遭网络攻击 部分用户信息泄露】金十数据11月29日讯，当地时间11月28日，负责组织美国学术能力评估",
+   "entities": [],
+   "countries": [
+    {
+     "name": "美国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T08:20:41+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T08:32:22+08:00",
+   "source_cross_check": "multi_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 1,
+   "update_count": 1,
+   "related_news": [
+    {
+     "news_id": "sina:5245446",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T08:20:41+08:00"
+    },
+    {
+     "news_id": "ths:5778835",
+     "relation": "repost",
+     "in_window": true,
+     "source": "ths",
+     "publish_time": "2026-11-29T08:21:33+08:00"
+    },
+    {
+     "news_id": "jin10:20261129083222191800",
+     "relation": "update",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-11-29T08:32:22+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5245446",
+    "ths:5778835",
+    "jin10:20261129083222191800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002280",
+   "event_type": "tech",
+   "type_conf": 0.7,
+   "summary": "美国大学理事会系统遭网络攻击 部分用户信息泄露 【美国大学理事会系统遭网络攻击 部分用户信息泄露】据央视新闻，当地时间11月28日获悉，负责组织美国学术能力评估测试（SAT）的美国大学理事会表示，有黑客入侵了其用于创建新账户和提交助学金申请",
+   "entities": [],
+   "countries": [
+    {
+     "name": "美国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T08:23:05+08:00",
+   "first_fetch": "2026-11-29T16:49:03+08:00",
+   "last_update": "2026-11-29T08:23:05+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202611293942425480",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-11-29T08:23:05+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202611293942425480"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002281",
+   "event_type": "tech",
+   "type_conf": 0.7,
+   "summary": "河南省首个“量超智融合计算系统”上线国家超算互联网 据河南日报，11月28日，河南省首个“量超智融合计算系统”上线国家超算互联网。记者了解到，该系统由先进计算与智能工程国家级重点实验室与浙江大学、中科曙光等共同打造，在全国范围内率先把“量子",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "通信",
+     "conf": 0.9
+    },
+    {
+     "name": "算力",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-11-29T08:27:32+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T08:27:32+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "ths:5778837",
+     "relation": "original",
+     "in_window": true,
+     "source": "ths",
+     "publish_time": "2026-11-29T08:27:32+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "ths:5778837"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002282",
+   "event_type": "policy",
+   "type_conf": 0.7,
+   "summary": "【特朗普家族旗下WLFI跌超50% 甩锅币安交易所】由特朗普及其家族支持的加密货币企业世界自由金融（World Liberty Financial）在其代币价值腰斩之后，于周六将矛头指向加密货币交易所币安。 据CoinMarketCap的数",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "期货",
+     "conf": 0.9
+    },
+    {
+     "name": "加密货币",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-11-29T08:34:44+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T08:34:44+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5245450",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T08:34:44+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5245450"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002283",
+   "event_type": "policy",
+   "type_conf": 0.7,
+   "summary": "【国台办发言人就台湾地区“九合一”选举结果答记者问】国务院台办发言人张晗29日就28日进行的台湾地区“九合一”选举结果答记者问表示，我们注意到了有关情况。要和平、要发展、要交流、要合作是岛内主流民意，两岸同胞对加强两岸交流合作、维护台海和平",
+   "entities": [],
+   "countries": [
+    {
+     "name": "中国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T08:30:54+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T08:30:54+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "official": 1
+   },
+   "repost_count": 2,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "ths:5778839",
+     "relation": "repost",
+     "in_window": true,
+     "source": "ths",
+     "publish_time": "2026-11-29T08:30:47+08:00"
+    },
+    {
+     "news_id": "sina:5245449",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T08:30:54+08:00"
+    },
+    {
+     "news_id": "jin10:20261129083737760800",
+     "relation": "repost",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-11-29T08:37:37+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "ths:5778839",
+    "sina:5245449",
+    "jin10:20261129083737760800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002284",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "国台办发言人就台湾地区“九合一”选举结果答记者问。（新华社）",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T08:30:34+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T08:30:34+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5245448",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T08:30:34+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5245448"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002285",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "【我国大部地区持续偏暖 新疆北部仍多降雪】冷空气频繁来袭，但总体不会改变我国大部偏暖格局，11月底至12月初江南多地最高气温会冲上25℃，长沙、武汉等地或暖到破纪录。同时，北方多地也将暖意融融，但昼夜温差较大，华北等地早晚时段寒意十足，需注",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T08:35:54+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T08:35:54+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5245451",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T08:35:54+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5245451"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002286",
+   "event_type": "geo",
+   "type_conf": 0.9,
+   "summary": "金十数据整理：昨日今晨重要新闻汇总（2026-11-29） 国内新闻 1. 神舟二十三号和神舟二十四号航天员完成在轨交接。 2. 香港：将于明年首季正式启用“香港黄金中央清算系统”。 3. 今年前10个月物流业总收入12.3万亿元，同比增长",
+   "entities": [
+    {
+     "name": "谷歌",
+     "conf": 0.9
+    },
+    {
+     "name": "SpaceX",
+     "conf": 0.9
+    },
+    {
+     "name": "星链",
+     "conf": 0.9
+    }
+   ],
+   "countries": [
+    {
+     "name": "美国",
+     "conf": 0.9
+    },
+    {
+     "name": "韩国",
+     "conf": 0.9
+    },
+    {
+     "name": "乌克兰",
+     "conf": 0.9
+    },
+    {
+     "name": "伊朗",
+     "conf": 0.9
+    },
+    {
+     "name": "沙特",
+     "conf": 0.9
+    },
+    {
+     "name": "英国",
+     "conf": 0.9
+    },
+    {
+     "name": "伊拉克",
+     "conf": 0.9
+    }
+   ],
+   "industries": [
+    {
+     "name": "黄金",
+     "conf": 0.9
+    }
+   ],
+   "commodities": [
+    {
+     "name": "银行",
+     "conf": 0.9
+    },
+    {
+     "name": "汽车",
+     "conf": 0.9
+    },
+    {
+     "name": "算力",
+     "conf": 0.9
+    },
+    {
+     "name": "基金",
+     "conf": 0.9
+    },
+    {
+     "name": "物流",
+     "conf": 0.9
+    },
+    {
+     "name": "轨交",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-11-29T08:35:19+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T08:35:19+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261129083519239800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-11-29T08:35:19+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261129083519239800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002287",
+   "event_type": "tech",
+   "type_conf": 0.7,
+   "summary": "多所高校探索建设无手机自习室 “主动隔绝”手机为何受热捧？ 【多所高校探索建设无手机自习室 “主动隔绝”手机为何受热捧？】近期有多所高校通过发布倡议、提供配套措施等方式，帮助学生做好手机管理。其中，“无手机自习室”相当受欢迎。比如在北京工业",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T08:36:16+08:00",
+   "first_fetch": "2026-11-29T16:49:03+08:00",
+   "last_update": "2026-11-29T08:36:16+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202611293942426383",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-11-29T08:36:16+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202611293942426383"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002288",
+   "event_type": "policy",
+   "type_conf": 0.7,
+   "summary": "【品胜6款充电宝存在安全隐患】日前，广东品胜电子股份有限公司按照《消费品召回管理暂行规定》的要求，主动向深圳市市场监督管理局报告了召回计划，将自即日起，召回20 …/ 广东品胜电子股份有限公司召回部分PISEN牌移动电源 据广东深圳市场监督管理局网站消息，日前，广东品胜电子股份有限公司按",
+   "entities": [
+    {
+     "name": "品胜",
+     "conf": 0.9
+    }
+   ],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T08:49:16+08:00",
+   "first_fetch": "2026-11-29T17:45:01+08:00",
+   "last_update": "2026-11-29T17:41:46+08:00",
+   "source_cross_check": "multi_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 1,
+   "related_news": [
+    {
+     "news_id": "sina:5245453",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T08:49:16+08:00"
+    },
+    {
+     "news_id": "ths:5779233",
+     "relation": "update",
+     "in_window": false,
+     "source": "ths",
+     "publish_time": "2026-11-29T17:41:46+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5245453",
+    "ths:5779233"
+   ],
+   "out_of_window_related": 1,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002289",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "【韩国五大金融集团承诺出资额最高合计10万亿韩元 稳定基金有望扩至20万亿】据报道，韩国五大金融集团KB、新韩、韩亚、友利、NH农协内部正在评估方案，考虑将各自承诺出资额上调至最高2万亿韩元。本次研讨源于稳定基金最大出资方韩国产业银行于本月",
+   "entities": [],
+   "countries": [
+    {
+     "name": "韩国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "银行",
+     "conf": 0.9
+    },
+    {
+     "name": "基金",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-11-29T08:43:01+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T08:43:01+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 1,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5245452",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-11-29T08:43:01+08:00"
+    },
+    {
+     "news_id": "ths:5778841",
+     "relation": "repost",
+     "in_window": true,
+     "source": "ths",
+     "publish_time": "2026-11-29T08:47:41+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5245452",
+    "ths:5778841"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002290",
+   "event_type": "geo",
+   "type_conf": 0.9,
+   "summary": "【金十数据整理：中东局势跟踪（11月29日）】 中东冲突： 1. 沙特领导的联军称胡塞武装向利雅得发射的巡航导弹被拦截并摧毁。 2. 胡塞武装旗下媒体：也门塔伊兹省的穆哈发电站遭3次空袭。 3. 沙特主导的联军：将对针对平民及民用设施的袭击",
+   "entities": [
+    {
+     "name": "星链",
+     "conf": 0.9
+    }
+   ],
+   "countries": [
+    {
+     "name": "美国",
+     "conf": 0.9
+    },
+    {
+     "name": "伊朗",
+     "conf": 0.9
+    },
+    {
+     "name": "以色列",
+     "conf": 0.9
+    },
+    {
+     "name": "沙特",
+     "conf": 0.9
+    },
+    {
+     "name": "英国",
+     "conf": 0.9
+    },
+    {
+     "name": "也门",
+     "conf": 0.9
+    },
+    {
+     "name": "黎巴嫩",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T08:41:57+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T08:41:57+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261129084157747800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-11-29T08:41:57+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261129084157747800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002291",
+   "event_type": "policy",
+   "type_conf": 0.9,
+   "summary": "A股利好来了：重要调整明起实施 近4000亿增量资金即将进场 【A股利好来了：重要调整明起实施 近4000亿增量资金即将进场】11月22日，为加强融资融券逆周期 …/ 【A股重要调整 明起实施】金十数据11月29日讯，日前，为加强融资融券逆周期调节，促进融资融券业务健康平稳发展，经中国证",
+   "entities": [],
+   "countries": [
+    {
+     "name": "中国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T08:35:13+08:00",
+   "first_fetch": "2026-11-29T16:49:03+08:00",
+   "last_update": "2026-11-29T09:56:17+08:00",
+   "source_cross_check": "multi_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "official": 1
+   },
+   "repost_count": 0,
+   "update_count": 2,
+   "related_news": [
+    {
+     "news_id": "em:202611293942426082",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-11-29T08:35:13+08:00"
+    },
+    {
+     "news_id": "jin10:20261129094255279800",
+     "relation": "update",
+     "in_window": false,
+     "source": "jin10",
+     "publish_time": "2026-11-29T09:42:55+08:00"
+    },
+    {
+     "news_id": "em:202611293942433097",
+     "relation": "update",
+     "in_window": false,
+     "source": "em",
+     "publish_time": "2026-11-29T09:56:17+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202611293942426082",
+    "jin10:20261129094255279800",
+    "em:202611293942433097"
+   ],
+   "out_of_window_related": 2,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002302",
+   "event_type": "tech",
+   "type_conf": 0.7,
+   "summary": "河南省首个“量超智融合计算系统”上线国家超算互联网 【河南省首个“量超智融合计算系统”上线国家超算互联网】11月28日，河南省首个“量超智融合计算系统”上线国家超算互联网。记者了解到，该系统由先进计算与智能工程国家级重点实验室与浙江大学、中",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "算力",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-11-29T08:27:00+08:00",
+   "first_fetch": "2026-11-29T16:49:03+08:00",
+   "last_update": "2026-11-29T08:27:00+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202611293942425923",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-11-29T08:27:00+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202611293942425923"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002305",
+   "event_type": "company",
+   "type_conf": 0.8,
+   "summary": "六轮融资！这家氮化镓公司开启IPO之路！ 【六轮融资！这家氮化镓公司开启IPO之路！】证监会信息披露平台公示信息显示，格恩半导体（安徽）股份有限公司已于11月26日在安徽证监局办理IPO辅导备案登记，辅导机构为国泰海通证券。这家成立仅五年的",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "半导体",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-11-29T08:32:48+08:00",
+   "first_fetch": "2026-11-29T16:49:03+08:00",
+   "last_update": "2026-11-29T08:32:48+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "official": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202611293942425748",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-11-29T08:32:48+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202611293942425748"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_002309",
+   "event_type": "geo",
+   "type_conf": 0.9,
+   "summary": "【金十数据整理：俄乌冲突最新24小时局势跟踪（11月29日）】 1. 俄罗斯国防部：基辅变电站和基辅地区热电厂遭袭。在黑海击中了一艘载有军事货物的船只。 2. 俄国防部：乌军一天在特别军事行动中损失约1100名军人，在过去24小时内击落超过",
+   "entities": [],
+   "countries": [
+    {
+     "name": "俄罗斯",
+     "conf": 0.9
+    },
+    {
+     "name": "乌克兰",
+     "conf": 0.9
+    },
+    {
+     "name": "欧盟",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-11-29T08:45:15+08:00",
+   "first_fetch": null,
+   "last_update": "2026-11-29T08:45:15+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261129084515442800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-11-29T08:45:15+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261129084515442800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  }
+ ]
+}
