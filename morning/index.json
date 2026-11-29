@@ -2,16 +2,16 @@
  "reports": [
   {
    "report_date": "20261129",
-   "generated_at": "2026-11-29T19:04:26+08:00",
-   "published_at": "2026-11-29T20:38:32+08:00",
+   "generated_at": "2026-11-29T20:53:33+08:00",
+   "published_at": "2026-11-29T20:59:22+08:00",
    "zip_url": "https://raw.githubusercontent.com/shiva032000/oen-gogo/main/morning/reports/20261129/ashare_morning_20261129.zip",
    "manifest_url": "https://raw.githubusercontent.com/shiva032000/oen-gogo/main/morning/reports/20261129/manifest.json",
    "zip_url_api": "https://api.github.com/repos/shiva032000/oen-gogo/contents/morning/reports/20261129/ashare_morning_20261129.zip",
-   "sha256": "ed01f0238c77c2cabff43dc7b2cb27740be342febbec13d83195ebae4760b7e0",
-   "news_count": 2285,
-   "event_count": 2013,
+   "sha256": "20fbf30aa55dda3c9ce06da9ac89250ab5a28597df48ccf8605973e7a20d490e",
+   "news_count": 2527,
+   "event_count": 2252,
    "status": "ok"
   }
  ],
- "updated_at": "2026-11-29T20:38:32+08:00"
+ "updated_at": "2026-11-29T20:59:22+08:00"
 }
