@@ -1,16 +1,17 @@
 {
  "report_date": "20261129",
- "generated_at": "2026-11-29T19:04:26+08:00",
+ "generated_at": "2026-11-29T20:53:33+08:00",
  "coverage": {
-  "from": "2026-11-27T15:00",
+  "from": "2026-11-27T08:55",
   "to": "2026-11-29T08:55"
  },
- "news_count": 2285,
+ "trading_day_source": "test_override",
+ "news_count": 2527,
  "source_counts": {
   "sina": 987,
   "em": 463,
   "jin10": 459,
-  "ths": 376
+  "ths": 618
  },
  "source_status": {
   "sina": "ok",
@@ -19,20 +20,20 @@
   "ths": "ok"
  },
  "source_coverage_complete": true,
- "event_count": 2013,
- "unverified_events": 1903,
+ "event_count": 2252,
+ "unverified_events": 2142,
  "files": {
   "morning_news.json": {
-   "bytes": 5487800,
-   "sha256": "3e7da602f09824c5c403cfffd1f22457af5d32e5bc12ea3a23d099ad37001a80"
+   "bytes": 6062548,
+   "sha256": "92342c555e204da03046b17bdf4d7047be1aabaf0d2c4e3e85013cffb89952d0"
   },
   "event_index.json": {
-   "bytes": 2211631,
-   "sha256": "2723e7582b330ab729db19ff57a056153fb66574534c13161ffb39ba798f5851"
+   "bytes": 2592802,
+   "sha256": "173dcfd469d6f0f85abd631ad9adac0444ef11553a91c2004e5b68722d027f97"
   },
   "morning_brief.md": {
    "bytes": 1136,
-   "sha256": "8a824b81370db708078298d6589197461c30266105ff9ef321b7cb8b10bd0fb4"
+   "sha256": "6b2eee17a7b2839b49fc31b1be80c08b5f7f0b9631adf6d0fb555eca7a527bf6"
   }
  },
  "generator": "morning_brief rule-v1 (no LLM)"
