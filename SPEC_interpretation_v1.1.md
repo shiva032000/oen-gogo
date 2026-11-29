@@ -109,13 +109,25 @@ SPEC_interpretation_v1.1.md
 |---|---|
 | id | 新闻唯一标识，来源前缀加原始ID |
 | source | sina / em / jin10 / ths |
-| title | 新闻标题 |
-| content | 原始正文 |
-| publish_time | 新闻发布时间 |
-| fetch_time | 实际采集时间 |
+| title | 新闻标题（正式 ZIP 为导出规范化字段；优先取 raw.title，源无标题则取正文【】前缀或为空） |
+| content | 原始正文（正式 ZIP 导出字段，源自数据库原始列 text） |
+| publish_time | 新闻发布时间（正式 ZIP 导出字段，源自数据库原始列 published_at） |
+| fetch_time | 实际采集时间（2026-11-29 前入库为 null） |
 | important | 来源或系统的重要标记 |
 | url | 原文链接 |
-| raw | 上游原始响应及附加字段 |
+| raw | 上游原始响应 |
+
+**正式 ZIP 与 staging 的字段名映射（以实际 JSON 为准，2026-11-30 核实）：**
+
+| 正式 ZIP 字段 | staging / 数据库原始字段 | 说明 |
+|---|---|---|
+| title | （无独立列，导出时生成） | 优先 raw.title；数据库不存独立标题列 |
+| content | text | 同一原始正文，两种命名 |
+| publish_time | published_at | 同一发布时间，两种命名 |
+| fetch_time | fetch_time | 一致 |
+| （无） | rowid | 仅 staging 分片携带，游标定位用，非新闻属性 |
+
+两个通道对同一原始数据不做任何改写；字段命名差异是导出规范化与原始列名的差别，读取端按上表对应，不得误认为字段缺失。
 
 ## 3.2 时间字段
 
