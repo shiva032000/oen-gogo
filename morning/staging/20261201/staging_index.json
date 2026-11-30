@@ -1,13 +1,20 @@
 {
  "staging_date": "20261201",
- "updated_at": "2026-11-30T09:30:14+08:00",
+ "updated_at": "2026-11-30T09:50:32+08:00",
  "shard_size": 200,
  "news_total": 0,
  "news_piece_count": 0,
- "event_piece_count": 0,
+ "event_piece_count": 1,
  "pieces": {
   "news": [],
-  "events": []
+  "events": [
+   {
+    "path": "events/event_001.json",
+    "seq": 1,
+    "sha256": "dcef22cb6c734c952cd2e56d774d81a859df3b19ac5d61281faeb08b241b5254",
+    "count": 200
+   }
+  ]
  },
  "note": "staging 仅传输缓冲与盘中辅助读取；正式报告以 reports/ 与 latest.json 为准；同一 event_id 以最高 version 为准，version 最高且 status=removed 表示事件已并入他事件或撤销。"
 }
