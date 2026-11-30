@@ -1,10 +1,10 @@
 {
  "staging_date": "20261130",
- "updated_at": "2026-11-30T10:13:57+08:00",
+ "updated_at": "2026-11-30T10:21:28+08:00",
  "shard_size": 200,
- "news_total": 3747,
- "news_piece_count": 20,
- "event_piece_count": 15,
+ "news_total": 4332,
+ "news_piece_count": 26,
+ "event_piece_count": 16,
  "pieces": {
   "news": [
    {
@@ -71,6 +71,13 @@
     "count": 123
    },
    {
+    "path": "news/sina_010.json",
+    "source": "sina",
+    "seq": 10,
+    "sha256": "ec02c93a0d716754194d6e9128d40068bdf08564ff3d88e50bf5b9bc9d0b1b1d",
+    "count": 44
+   },
+   {
     "path": "news/em_001.json",
     "source": "em",
     "seq": 1,
@@ -97,6 +104,13 @@
     "seq": 4,
     "sha256": "813f9cecc2a66b49efb845cdcf2c2c9940a2cdf9b57ab1dd14aee315259bf4e0",
     "count": 199
+   },
+   {
+    "path": "news/em_005.json",
+    "source": "em",
+    "seq": 5,
+    "sha256": "5e18ad0a4fc781c7be30f82146e51749eaa33f928b2db58901231e44ede35d65",
+    "count": 16
    },
    {
     "path": "news/jin10_001.json",
@@ -134,18 +148,46 @@
     "count": 78
    },
    {
+    "path": "news/jin10_006.json",
+    "source": "jin10",
+    "seq": 6,
+    "sha256": "51e00e9e0ba8ee4bb237c8288a2358d4335ec3e1b498a1879acc2392157188da",
+    "count": 16
+   },
+   {
     "path": "news/ths_001.json",
     "source": "ths",
     "seq": 1,
-    "sha256": "1e7573cc5ce6f6cab00a2d8a248a2476c7ca178f3f414ca80a000a4191f10b7b",
+    "sha256": "b2f9aa03ce903e3b02e0c9c7aabdf58f6dd44709730f98eb04d68a8f34812040",
     "count": 200
    },
    {
     "path": "news/ths_002.json",
     "source": "ths",
     "seq": 2,
-    "sha256": "1ba5f879bbaca01d546a24d0d6c1dfa307066105315827dc6290ab2b6ef1db43",
-    "count": 147
+    "sha256": "2e8767472624aa077a2c22c5139708ddb5c06766e0b0fce75af335271a1f1328",
+    "count": 200
+   },
+   {
+    "path": "news/ths_003.json",
+    "source": "ths",
+    "seq": 3,
+    "sha256": "b8de85eeed29e0931528c73a36e90eb78474da1fe07563bac98854fe98b6b3ad",
+    "count": 200
+   },
+   {
+    "path": "news/ths_004.json",
+    "source": "ths",
+    "seq": 4,
+    "sha256": "b7d97fa7665e67160937196476ade526afb2b7d02c61f26a6c2775c2c73cc935",
+    "count": 200
+   },
+   {
+    "path": "news/ths_005.json",
+    "source": "ths",
+    "seq": 5,
+    "sha256": "6a7b1193811e8c7e9bc6812e97d4873f185c59333419aded5eb663852149cfbd",
+    "count": 56
    }
   ],
   "events": [
@@ -238,6 +280,12 @@
     "seq": 15,
     "sha256": "b035b80674f6cf466869c462574bfa6f0631686fa127ecc7529c8c9ed55d5d05",
     "count": 199
+   },
+   {
+    "path": "events/event_016.json",
+    "seq": 16,
+    "sha256": "0f34077153542e9f026820ba25029c27c48fd7b7e1f6e4696580699eb16da48a",
+    "count": 71
    }
   ]
  },
