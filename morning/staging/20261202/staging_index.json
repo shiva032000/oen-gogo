@@ -1,17 +1,31 @@
 {
  "staging_date": "20261202",
- "updated_at": "2026-12-01T10:15:03+08:00",
+ "updated_at": "2026-12-01T12:00:39+08:00",
  "shard_size": 200,
- "news_total": 0,
- "news_piece_count": 0,
- "event_piece_count": 1,
+ "news_total": 200,
+ "news_piece_count": 1,
+ "event_piece_count": 2,
  "pieces": {
-  "news": [],
+  "news": [
+   {
+    "path": "news/sina_001.json",
+    "source": "sina",
+    "seq": 1,
+    "sha256": "d627ce76df6a588eaaddb5542bbac498357e772052a00bac890ff686ee1feeaa",
+    "count": 200
+   }
+  ],
   "events": [
    {
     "path": "events/event_001.json",
     "seq": 1,
-    "sha256": "efbe70a6792c2310a3c4c6d50d1b7321d107c005a0219db9fa07a3667eb6ded6",
+    "sha256": "f391a6e9bb882bfa02fe76e7961c93f32ee5c1baf8d787d66cb359da66cdb8fb",
+    "count": 200
+   },
+   {
+    "path": "events/event_002.json",
+    "seq": 2,
+    "sha256": "9c81af3997b2577cc583a3dab2b3e1e13aaec4556562bdccf0ba7ab02d5038c4",
     "count": 200
    }
   ]
