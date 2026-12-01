@@ -1,337 +1,360 @@
 {
  "staging_date": "20261201",
- "updated_at": "2026-12-01T09:23:05+08:00",
+ "updated_at": "2026-12-01T11:03:47+08:00",
  "shard_size": 200,
- "news_total": 6864,
- "news_piece_count": 36,
- "event_piece_count": 12,
+ "news_total": 5228,
+ "news_piece_count": 29,
+ "event_piece_count": 24,
  "pieces": {
   "news": [
    {
     "path": "news/sina_001.json",
     "source": "sina",
     "seq": 1,
-    "sha256": "90e6becdc32d7a0a2c44b55ed48e02b7283ae0a5fc6ca2c2ed8114e6758421bd",
+    "sha256": "1ad905d2ee8438f0d8933cf96ec41d7be8ba74a84fe3dcb6884c3325155fa616",
     "count": 200
    },
    {
     "path": "news/sina_002.json",
     "source": "sina",
     "seq": 2,
-    "sha256": "8d5a1e6e6c0ad4ce2e117982f6a74427e2478c0c349dd2b526ae8c68abfcb549",
+    "sha256": "ea4fcab2d8a24382bf62218e5ff2d9bd8345751f6913a6eefcc41797967d0c57",
     "count": 200
    },
    {
     "path": "news/sina_003.json",
     "source": "sina",
     "seq": 3,
-    "sha256": "3f43642f12f31622739f48df9577bb9879c6804d40200715557cafdf9e78f07c",
+    "sha256": "a9655782cb422131d2a76472c6e6d1e92b3bc8fbdfeaf7ad653b1780a7244d56",
     "count": 200
    },
    {
     "path": "news/sina_004.json",
     "source": "sina",
     "seq": 4,
-    "sha256": "2b3baa36d4d88101d01e6d7568e5fa25ba9cc9b70d5a5e0824e8dc7f57cfe423",
+    "sha256": "3e8b9d6609365f29cc364119a87d386ec93cd53166d0d900e85e56f66524cc02",
     "count": 200
    },
    {
     "path": "news/sina_005.json",
     "source": "sina",
     "seq": 5,
-    "sha256": "9875b4858bd8962929c06e82fc1a9bc1f159ba48e2b43399dee35be27d1877f9",
+    "sha256": "deef3427c310e1e881b2b157dd99003214bf4308e94c1e3105c578f16d3f5c0e",
     "count": 200
    },
    {
     "path": "news/sina_006.json",
     "source": "sina",
     "seq": 6,
-    "sha256": "1569ed5052ecd11a83285c24988933ee6d92e8fc893acfbdfee58651eb6b5fea",
+    "sha256": "12a062d01dd6a7586cd6ef69db03b3f9f74d02bb7f60b5ce3db265fb7f621948",
     "count": 200
    },
    {
     "path": "news/sina_007.json",
     "source": "sina",
     "seq": 7,
-    "sha256": "a29990dd1fcf5475b447ad919ef5bf7cd811d039cd9d3fd08587d7fe95f62343",
+    "sha256": "90a64ab2cb09d7786b1fa072a7518592979694875be3e97d66642c8c59ece501",
     "count": 200
    },
    {
     "path": "news/sina_008.json",
     "source": "sina",
     "seq": 8,
-    "sha256": "d752cb6b76cfcb6e8cefbd38e348beff5e28f1a3222ba40e7c378bd5560c38d6",
+    "sha256": "c89c3cb4d9818771307ba359d203bf885c3b74e07b1458558cb48f6921597b95",
     "count": 200
    },
    {
     "path": "news/sina_009.json",
     "source": "sina",
     "seq": 9,
-    "sha256": "c72fe9d9a1a7598000287f3a959d069009de49949c195472fdf37c30ac6fc335",
+    "sha256": "0a2f215d33d05360a24ddcce1bb6af922bb4f295f0f7f9d148573858c6daeda9",
     "count": 200
    },
    {
     "path": "news/sina_010.json",
     "source": "sina",
     "seq": 10,
-    "sha256": "e6932837f51731e1135bd7194c63fa53fa88539e911be66918748abab423c948",
+    "sha256": "b35f8cfd280b9739bb4761a5d6179cde95b8875847c7ddaf67f994ccd4a96387",
     "count": 200
    },
    {
     "path": "news/sina_011.json",
     "source": "sina",
     "seq": 11,
-    "sha256": "f8a82ecfbb87c1afb6f73cff9235ca1d77cee5d230f1b006d8654c5936a0a490",
+    "sha256": "c14ded9b494e8af9d3be39ab900780590b41485da06096ab16db9a4516fd266f",
     "count": 200
    },
    {
     "path": "news/sina_012.json",
     "source": "sina",
     "seq": 12,
-    "sha256": "7b912893d2d97a3f880dc1373d76d3d6d59acd374bd6575f3e00906beee08a23",
+    "sha256": "e96a31c809cc2aceaeb8c745529b0d61854cbe8a4b48c2b41e7904c9b81b57b5",
     "count": 200
    },
    {
     "path": "news/sina_013.json",
     "source": "sina",
     "seq": 13,
-    "sha256": "78d2a47684d61066480026215d4ea0edc1b810f9fcda93fcb207ec5bddd3beb2",
-    "count": 200
-   },
-   {
-    "path": "news/sina_014.json",
-    "source": "sina",
-    "seq": 14,
-    "sha256": "09ba783b14185a833a626c3d46445def690a9c2ce5ac10a711fcf19823928e27",
-    "count": 200
-   },
-   {
-    "path": "news/sina_015.json",
-    "source": "sina",
-    "seq": 15,
-    "sha256": "56f32c1dde3f984967919a8428dbca3358998b38fc9b02fff070849226d58385",
-    "count": 200
-   },
-   {
-    "path": "news/sina_016.json",
-    "source": "sina",
-    "seq": 16,
-    "sha256": "1f3442af6acb613b03b7255a38d59beedf4905b6516d789a2c7a7d9c8d700a8f",
-    "count": 200
-   },
-   {
-    "path": "news/sina_017.json",
-    "source": "sina",
-    "seq": 17,
-    "sha256": "0fd8f4e119bcaa2b85181d15e4325c27d1e2049e83f14ed1d90fd22a44e89567",
-    "count": 200
-   },
-   {
-    "path": "news/sina_018.json",
-    "source": "sina",
-    "seq": 18,
-    "sha256": "9587ab11d78a75cf0cbdf92cb9cb20deb5b9a08d4b2bee679c29314c015c02df",
-    "count": 200
-   },
-   {
-    "path": "news/sina_019.json",
-    "source": "sina",
-    "seq": 19,
-    "sha256": "27b83045bd4a7dff035e0802c7f1642b79739465609591da3edca91f5f69a763",
-    "count": 200
-   },
-   {
-    "path": "news/sina_020.json",
-    "source": "sina",
-    "seq": 20,
-    "sha256": "a8e536c9350fb15e04f047dffbc0d55190f9a05dec33520ec7869611525013f7",
-    "count": 29
+    "sha256": "4b8106523198bfea44a58bfff67e3f5ae0297d11e18b005a16e04b3a5abf874c",
+    "count": 8
    },
    {
     "path": "news/em_001.json",
     "source": "em",
     "seq": 1,
-    "sha256": "d45859005e727791bfe3cfaef59c6072a982674007f801686273638abed6c6ee",
+    "sha256": "75e973a493a4a1f8d954097a000a488c24e8d6a13735da9707689bed71bf871c",
     "count": 200
    },
    {
     "path": "news/em_002.json",
     "source": "em",
     "seq": 2,
-    "sha256": "e099674d1c1e34960d1f2c8b22876e8590d8f5ecc6bd69750b79d1b3847c392a",
+    "sha256": "15ad8ff592b5ecc3e697e226ca482239a0fe10f8f34b754d664e44d91f361f9a",
     "count": 200
    },
    {
     "path": "news/em_003.json",
     "source": "em",
     "seq": 3,
-    "sha256": "caf6afe294ce22c33565fac70e2efbe1619cfba8f2d2bf123946796b90b56a7b",
+    "sha256": "274e7cb8e51c438c54769ecfcef3cd9a4f97fd05f4ba759b13662452b71d4253",
     "count": 200
    },
    {
     "path": "news/em_004.json",
     "source": "em",
     "seq": 4,
-    "sha256": "568271d7faae848d9f53bd05a1bb4a7f07ffe4b51aad1b10a0942383565552fc",
+    "sha256": "030d9955629fc3cd8c65bbe4000893a5cee68fc55d11925f4f3749a7af9a2159",
     "count": 200
    },
    {
     "path": "news/em_005.json",
     "source": "em",
     "seq": 5,
-    "sha256": "1773c0939acddcece20e753067ffd0b4e20101d6b68b8d2978faa228fdaa1442",
-    "count": 200
-   },
-   {
-    "path": "news/em_006.json",
-    "source": "em",
-    "seq": 6,
-    "sha256": "b690fe800dbf681abcfd9cd8e254b62b9590be561cea5f9590675dfee8aad227",
-    "count": 200
-   },
-   {
-    "path": "news/em_007.json",
-    "source": "em",
-    "seq": 7,
-    "sha256": "ea279355d97308c2eaf65af82abff328290dd8b19629a7798de7d58c98a9a838",
-    "count": 200
-   },
-   {
-    "path": "news/em_008.json",
-    "source": "em",
-    "seq": 8,
-    "sha256": "1055eaac81eb6482bd64728a59048963b16ffe313256686107cbced6681c6a08",
-    "count": 200
-   },
-   {
-    "path": "news/em_009.json",
-    "source": "em",
-    "seq": 9,
-    "sha256": "035b68c89a0fb9054e741b468fc0613a9312238b1afa0f871e76498f57cdc99a",
-    "count": 35
+    "sha256": "71298adddf33abc5fc1112bacf4af839729dc3496ba2faa64a994d55637602dc",
+    "count": 175
    },
    {
     "path": "news/jin10_001.json",
     "source": "jin10",
     "seq": 1,
-    "sha256": "4f34532b880be7f1d53aa2611b820a6f31e3fc5a8d709df4532f101ffdbdc3dc",
+    "sha256": "520993b97bcccf63a84f702e4c7f3bb60f41951187a01805acb300c427892bbb",
     "count": 200
    },
    {
     "path": "news/jin10_002.json",
     "source": "jin10",
     "seq": 2,
-    "sha256": "d83647011431c7cf399a7f0b0c109ed32b4c63c5d037db7ff24eccfacf915a3c",
+    "sha256": "1520c6e1a4a73bfc3d718c0406364c7b8d583568d375018f0fc35ff8efe6c3d6",
     "count": 200
    },
    {
     "path": "news/jin10_003.json",
     "source": "jin10",
     "seq": 3,
-    "sha256": "389a5da16f942079ae6a3070e7c702c69edd9d0c04df4ce843454e0d33925ed1",
+    "sha256": "3affa6c0ac1e5306aa28c5785bd47d25eff70adab7a29ef7e761bf2672ef8cfd",
     "count": 200
    },
    {
     "path": "news/jin10_004.json",
     "source": "jin10",
     "seq": 4,
-    "sha256": "16ad8a49c9f1dd4f27d64c34acf4a6ae141a683fb3b5e56ae4247680db6990e7",
+    "sha256": "0af083c3b412b8ee6c8bd5a173b2f32650db11179db04d898bc68a8bd2f198e7",
     "count": 200
+   },
+   {
+    "path": "news/jin10_005.json",
+    "source": "jin10",
+    "seq": 5,
+    "sha256": "d1fb5ed4f36ae5864a9c74fd37c35c41a0d87d669ab1d1f7c4e12115dffacac1",
+    "count": 200
+   },
+   {
+    "path": "news/jin10_006.json",
+    "source": "jin10",
+    "seq": 6,
+    "sha256": "611a7705e66e4c587bdd2c70cd1b9ad149b56c9200d2d2a6320ecef3ce499040",
+    "count": 200
+   },
+   {
+    "path": "news/jin10_007.json",
+    "source": "jin10",
+    "seq": 7,
+    "sha256": "48bc9ce374895434b7dab3975acce5e2bee102d411eeaff0635827a8eb72c2e0",
+    "count": 41
    },
    {
     "path": "news/ths_001.json",
     "source": "ths",
     "seq": 1,
-    "sha256": "b2f9aa03ce903e3b02e0c9c7aabdf58f6dd44709730f98eb04d68a8f34812040",
+    "sha256": "430b070bb34b411e9a4414f29ac14ddbad563a4c234f2304a04502d28f39d724",
     "count": 200
    },
    {
     "path": "news/ths_002.json",
     "source": "ths",
     "seq": 2,
-    "sha256": "2e8767472624aa077a2c22c5139708ddb5c06766e0b0fce75af335271a1f1328",
+    "sha256": "1ef5093779e83926f18f37bf9dc072d26614118cdeed36e9e9162c0aedc8691c",
     "count": 200
    },
    {
     "path": "news/ths_003.json",
     "source": "ths",
     "seq": 3,
-    "sha256": "b8de85eeed29e0931528c73a36e90eb78474da1fe07563bac98854fe98b6b3ad",
+    "sha256": "47c91b8697d24e56f4ca97785106815c98e943dc7be5dd5297a4ec8ed992d677",
     "count": 200
+   },
+   {
+    "path": "news/ths_004.json",
+    "source": "ths",
+    "seq": 4,
+    "sha256": "b73c9a31a1bee89d02174304e955588903539209aa0d78a4876890b2bb7219a6",
+    "count": 4
    }
   ],
   "events": [
    {
     "path": "events/event_001.json",
     "seq": 1,
-    "sha256": "edf5de9b17823d8c76cfc0c48f27d1e8ec3eff5c6ca6f499b01c081f7876eb3d",
+    "sha256": "b4b0c03080e3ddb4c73b6a9ad6845be13418a37e932dc79d3c0b3ec29e204d1d",
     "count": 200
    },
    {
     "path": "events/event_002.json",
     "seq": 2,
-    "sha256": "879712d6d719023014ea2970d211507e266c7e37785577c1bedfd4f53859c8ca",
+    "sha256": "8e09b33d0062513e5ec25433268de6460cef80f7f21c609d2697c9246c2598a6",
     "count": 200
    },
    {
     "path": "events/event_003.json",
     "seq": 3,
-    "sha256": "5b0d4883d8f8c620bd8f7d7510309072c0ba992d9ba4ed943184fe42635509bd",
+    "sha256": "2690c0382551774c758d0f06394ac45ccf5593bd97e45b54cca1798ba0584799",
     "count": 200
    },
    {
     "path": "events/event_004.json",
     "seq": 4,
-    "sha256": "c55899b8091877e12d6bda7fba62012b4ac8934ecc128f1101e51ede330be283",
+    "sha256": "536527821ecc2c3c659ed85d4565e7e5200e0eaf43213cd80c759fcabd4a828b",
     "count": 200
    },
    {
     "path": "events/event_005.json",
     "seq": 5,
-    "sha256": "933b6ad0df98112f2d4ad4a8e0c2893d63193c7d55427fadbaa17ad7cbf51bfe",
+    "sha256": "589da79f8ddf02f4d09419c337d544826f502f4b46f3f83bafa35acf16a55f63",
     "count": 200
    },
    {
     "path": "events/event_006.json",
     "seq": 6,
-    "sha256": "ba301368818763444388fb71a5eb7ddc14b6b7e28ffa4c49efad343db3a6bd06",
+    "sha256": "c1fa248804388e29525fc332928d4cce75e704f8fc1265e8fbb5c1f3f64e2df2",
     "count": 200
    },
    {
     "path": "events/event_007.json",
     "seq": 7,
-    "sha256": "69c7d313a5eb19df5b0387d679dba8fb8eb859446ecdefe77bc7ff1db5db3bf3",
+    "sha256": "e45802891fc898421ac138e0e40d3450e20e29f9e25c38d0eb7f7f45d6ae5160",
     "count": 200
    },
    {
     "path": "events/event_008.json",
     "seq": 8,
-    "sha256": "cd5247a69ee1a004c23ac75f2f7c052c4f368bf2905da037f550a9f3db30cd6f",
+    "sha256": "c369bd4427873b92625618df9e6ffb3cc3462676ce9cea4c84de447cb7e4ad63",
     "count": 200
    },
    {
     "path": "events/event_009.json",
     "seq": 9,
-    "sha256": "13dba0d3812856dbcce5a0a98bdba317fe4d550e012eb2820620928e5e29eedd",
+    "sha256": "926e59f061d5981b37dbf727ab4c17741dd3a35d5212a0b10d5a84b69dd63d12",
     "count": 200
    },
    {
     "path": "events/event_010.json",
     "seq": 10,
-    "sha256": "5b8889b2a791a1f9a564bb96f73f71f2d88efc3e7170f581208e05d5a30b9d81",
+    "sha256": "8635ca5ef0aa5442449039063a7e1bf8348ab9c95b34af0f8c047fdc6aa1aee6",
     "count": 200
    },
    {
     "path": "events/event_011.json",
     "seq": 11,
-    "sha256": "fab588ca9be5391859b674db99c7377d7c1277ab9996395b5068a669bd742c20",
+    "sha256": "edaf3a543b9aad7a524747df8432625830dd1e92f0a0b1da8478a8ae7b6d1277",
     "count": 200
    },
    {
     "path": "events/event_012.json",
     "seq": 12,
-    "sha256": "36e8e48c435afd49d35dbc1c95474f1f6690f4adb5933d42e86347501b98abff",
+    "sha256": "d80434bb370914be85cf80b4ebddd348fe2dcf2794ab08535706b4aa4a68d4a6",
     "count": 200
+   },
+   {
+    "path": "events/event_013.json",
+    "seq": 13,
+    "sha256": "36127e87ac075f6c86341138badf53f1dc4bb23caccef981eb2511524d072e11",
+    "count": 200
+   },
+   {
+    "path": "events/event_014.json",
+    "seq": 14,
+    "sha256": "0d67f99e2e8c5f6a8d9c2615f64a32d83466baa02ede7cbd1d687f122e0cd755",
+    "count": 200
+   },
+   {
+    "path": "events/event_015.json",
+    "seq": 15,
+    "sha256": "26cadc636a07ddfbc7d874538f8feac62894511b76098bd5b3738c1b9d82602d",
+    "count": 200
+   },
+   {
+    "path": "events/event_016.json",
+    "seq": 16,
+    "sha256": "811c25f8f625b1b823018d18eb3d8cacd4c962972464508043cfc366764bc63f",
+    "count": 200
+   },
+   {
+    "path": "events/event_017.json",
+    "seq": 17,
+    "sha256": "85df59e323c4f6093f7517da0e90b6d22182cd4d9642ad17e75565c156e21ba5",
+    "count": 200
+   },
+   {
+    "path": "events/event_018.json",
+    "seq": 18,
+    "sha256": "1b99ecb1e536afd9bd24f2016590dc562f2e5c20c360eba04c78a07ac234e2a6",
+    "count": 200
+   },
+   {
+    "path": "events/event_019.json",
+    "seq": 19,
+    "sha256": "f6ab23849db30eeb09dd6e5531c98edaa1229e3ff6a161ade5ede7a92569f0f2",
+    "count": 200
+   },
+   {
+    "path": "events/event_020.json",
+    "seq": 20,
+    "sha256": "026eab80f77d6eb5c50d43ae8cc1823b10300210108d112f66a813f89848ff13",
+    "count": 200
+   },
+   {
+    "path": "events/event_021.json",
+    "seq": 21,
+    "sha256": "72d49a88d3e12919219302bbd00f7cadb4a295dd1d741ff82a5f13aa4b874366",
+    "count": 200
+   },
+   {
+    "path": "events/event_022.json",
+    "seq": 22,
+    "sha256": "060ca8cb927066da5f91b158b79b19056cab8d55fcdc91fb4f68c770ba4a23f1",
+    "count": 200
+   },
+   {
+    "path": "events/event_023.json",
+    "seq": 23,
+    "sha256": "91d4c856fb324f016fe04b2401734563497595f8e6046513d2dd1c5030115836",
+    "count": 200
+   },
+   {
+    "path": "events/event_024.json",
+    "seq": 24,
+    "sha256": "e0c213d999ad99d2bf5af67d64e15396cfae4660103fa65ab016d394809dee8c",
+    "count": 51
    }
   ]
  },
