@@ -1,0 +1,7058 @@
+{
+ "count": 169,
+ "event_range": [
+  "ev_007622",
+  "ev_007790"
+ ],
+ "events": [
+  {
+   "event_id": "ev_007622",
+   "event_type": "geo",
+   "type_conf": 0.7,
+   "summary": "国产化算力节点入轨 太空基建稳步搭建 【国产化算力节点入轨 太空基建稳步搭建】11月29日11时53分，长征六号丙遥三运载火箭在太原卫星发射中心发射升空，将天基云技术验证01星、02星，中科卫星12星、13星共4颗卫星送入预定轨道，飞行试验",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "算力",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T07:57:00+08:00",
+   "first_fetch": "2026-12-01T08:00:02+08:00",
+   "last_update": "2026-12-01T07:57:00+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943326897",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T07:57:00+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943326897"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007623",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "我国脑机接口取得重大突破 5只概念股获机构加仓 【我国脑机接口取得重大突破 5只概念股获机构加仓】依托技术突破与场景落地，我国脑机接口产业进入高速增长期。近日，浙江大学计算机学院与双脑中心脑机接口团队联合多家医疗机构、科研及产业单位，发布侵",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T07:55:04+08:00",
+   "first_fetch": "2026-12-01T08:00:02+08:00",
+   "last_update": "2026-12-01T07:55:04+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943560761",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T07:55:04+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943560761"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007624",
+   "event_type": "macro",
+   "type_conf": 0.7,
+   "summary": "华泰证券：12月关注分红改善的低估品种 【华泰证券：12月关注分红改善的低估品种】展望12月，华泰策略红利择时模型中，贴现率信号、再通胀信号仍在亮灯，模型建议维持盈利稳健、分红可持续的红利底仓，新增配置更重视买入价格对应的预期股息率。行业配",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "银行",
+     "conf": 0.9
+    },
+    {
+     "name": "航运",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T07:55:00+08:00",
+   "first_fetch": "2026-12-01T08:00:02+08:00",
+   "last_update": "2026-12-01T07:55:00+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943571166",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T07:55:00+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943571166"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007625",
+   "event_type": "macro",
+   "type_conf": 0.7,
+   "summary": "年内港股IPO募资总额已突破4000亿港元 【年内港股IPO募资总额已突破4000亿港元】年内港股IPO（首次公开募股）募资总额已突破4000亿港元。数据显示，截至11月30日，今年以来港股市场共有127家公司完成IPO，同比增长39.56",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T07:55:00+08:00",
+   "first_fetch": "2026-12-01T08:00:02+08:00",
+   "last_update": "2026-12-01T07:55:00+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943327642",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T07:55:00+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943327642"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007626",
+   "event_type": "policy",
+   "type_conf": 0.9,
+   "summary": "以三重之稳托举中长期资金入市 【以三重之稳托举中长期资金入市】11月27日举行的国务院常务会议研究持续深化资本市场投融资综合改革工作，明确“完善保险、企业年金、社保基金等中长期资金入市支持引导政策，不断壮大中长期投资力量”。同日，中国证监会",
+   "entities": [],
+   "countries": [
+    {
+     "name": "中国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "保险",
+     "conf": 0.9
+    },
+    {
+     "name": "基金",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T07:54:00+08:00",
+   "first_fetch": "2026-12-01T08:00:02+08:00",
+   "last_update": "2026-12-01T07:54:00+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "official": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943334428",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T07:54:00+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943334428"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007627",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "韩国11月出口年率 100.2%，预期96.8%，前值由93.70%修正为93.90%。 …/ 韩国11月出口同比增长100.2%，预期96.8%，前值由93.70%修正为93.90%。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "韩国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:00:02+08:00",
+   "first_fetch": "2026-12-01T08:00:02+08:00",
+   "last_update": "2026-12-01T08:00:55+08:00",
+   "source_cross_check": "multi_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 1,
+   "update_count": 1,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201080002246800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:00:02+08:00"
+    },
+    {
+     "news_id": "em:202612013943586738",
+     "relation": "update",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:00:55+08:00"
+    },
+    {
+     "news_id": "ths:5791501",
+     "relation": "repost",
+     "in_window": true,
+     "source": "ths",
+     "publish_time": "2026-12-01T08:02:53+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201080002246800",
+    "em:202612013943586738",
+    "ths:5791501"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007628",
+   "event_type": "macro",
+   "type_conf": 0.7,
+   "summary": "韩国11月贸易帐初值 486.1亿美元，预期480.3亿美元，前值由425亿美元修正为426.45亿美元。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "韩国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:00:02+08:00",
+   "first_fetch": "2026-12-01T08:00:02+08:00",
+   "last_update": "2026-12-01T08:00:02+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201080002248801",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:00:02+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201080002248801"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007629",
+   "event_type": "tech",
+   "type_conf": 0.7,
+   "summary": "【苹果称OpenAI涉嫌窃取的481项秘密，且可能只是“冰山一角”】金十数据12月1日讯，苹果(AAPL.O)在周一提交的一份法庭文件中指出，至少有481项商业机密遭到窃取，涉嫌通过OpenAI挖角苹果员工的行动泄露。苹果称，这一数字“只是",
+   "entities": [
+    {
+     "name": "苹果",
+     "conf": 0.9
+    },
+    {
+     "name": "OpenAI",
+     "conf": 0.9
+    }
+   ],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T07:59:35+08:00",
+   "first_fetch": "2026-12-01T08:00:02+08:00",
+   "last_update": "2026-12-01T07:59:35+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201075935654800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T07:59:35+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201075935654800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007630",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "【联合国：不参与驻加沙国际稳定部队】金十数据12月1日讯，当地时间11月30日，联合国秘书长发言人迪雅里克表示，联合国不参与进入巴勒斯坦加沙地带的“国际稳定部队”，其在相关框架下的工作重点是人道主义援助。他表示，目前加沙地带人道主义局势依然",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T07:56:03+08:00",
+   "first_fetch": "2026-12-01T08:00:02+08:00",
+   "last_update": "2026-12-01T07:56:03+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201075603899800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T07:56:03+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201075603899800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007631",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "【多空情绪实时跟进】一览真实市场情绪变化，实时展现零售外汇经纪商客户仓位结构！更多交易小工具，都在金十数据库！",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T07:51:06+08:00",
+   "first_fetch": "2026-12-01T08:00:02+08:00",
+   "last_update": "2026-12-01T07:51:06+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201075106547800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T07:51:06+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201075106547800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007632",
+   "event_type": "macro",
+   "type_conf": 0.7,
+   "summary": "华泰证券：12月关注分红改善的低估品种 11月以来，市场持续调整中成长有所承压，银行等高股息方向在市场调整阶段相对抗跌，中期分红兑现也为银行股提供了现金回报支撑。但临近月末，成长板块反弹，短期风格切换加大了红利资产的净值波动。展望12月，华",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "银行",
+     "conf": 0.9
+    },
+    {
+     "name": "航运",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T07:55:53+08:00",
+   "first_fetch": "2026-12-01T08:00:06+08:00",
+   "last_update": "2026-12-01T07:55:53+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "ths:5791445",
+     "relation": "original",
+     "in_window": true,
+     "source": "ths",
+     "publish_time": "2026-12-01T07:55:53+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "ths:5791445"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007633",
+   "event_type": "commodity",
+   "type_conf": 0.7,
+   "summary": "现货黄金失守3620美元/盎司，日内跌0.16%。同花顺黄金现货价格报776.14元/克，现跌0.18%。",
+   "entities": [],
+   "countries": [],
+   "industries": [
+    {
+     "name": "黄金",
+     "conf": 0.9
+    }
+   ],
+   "commodities": [
+    {
+     "name": "现货",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T07:55:25+08:00",
+   "first_fetch": "2026-12-01T08:00:06+08:00",
+   "last_update": "2026-12-01T07:55:25+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "ths:5791441",
+     "relation": "original",
+     "in_window": true,
+     "source": "ths",
+     "publish_time": "2026-12-01T07:55:25+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "ths:5791441"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007634",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "【美国卫生部长：Sara Brenner将接任美国FDA代理局长】美国卫生与公众服务部部长小罗伯特·肯尼迪（Robert F. Kennedy）在社交平台X上发帖称，萨拉·布伦纳（Sara Brenner）将“很快”接任美国食品药品监督管理",
+   "entities": [],
+   "countries": [
+    {
+     "name": "美国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:04:43+08:00",
+   "first_fetch": "2026-12-01T08:05:01+08:00",
+   "last_update": "2026-12-01T08:04:43+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5248920",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:04:43+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5248920"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007635",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "日产汽车：该交易对截至2027年3月31日财年公司合并财务业绩的影响已纳入公司全年展望。",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "汽车",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:02:21+08:00",
+   "first_fetch": "2026-12-01T08:05:01+08:00",
+   "last_update": "2026-12-01T08:02:21+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5248919",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:02:21+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5248919"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007636",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "2年期日本国债收益率上升1.5个基点至1.820%。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "日本",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:01:11+08:00",
+   "first_fetch": "2026-12-01T08:05:01+08:00",
+   "last_update": "2026-12-01T08:01:11+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5248918",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:01:11+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5248918"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007637",
+   "event_type": "company",
+   "type_conf": 0.7,
+   "summary": "日产汽车：关于转让墨西哥汽车制造合资企业股份的公告。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "墨西哥",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "汽车",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:01:00+08:00",
+   "first_fetch": "2026-12-01T08:05:01+08:00",
+   "last_update": "2026-12-01T08:01:00+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "official": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5248917",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:01:00+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5248917"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007638",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "韩国综合股价指数（KOSPI）开盘上涨1%，至5275.40点。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "韩国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:00:48+08:00",
+   "first_fetch": "2026-12-01T08:05:01+08:00",
+   "last_update": "2026-12-01T08:00:48+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5248916",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:00:48+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5248916"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007639",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "日经225指数上午开盘报60045.94点，跌幅0.04%。",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:00:38+08:00",
+   "first_fetch": "2026-12-01T08:05:01+08:00",
+   "last_update": "2026-12-01T08:00:38+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5248915",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:00:38+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5248915"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007640",
+   "event_type": "macro",
+   "type_conf": 0.7,
+   "summary": "韩国11月进口同比 42.4%，预期 38.8%，前值 36%。韩国11月出口同比 100.2%，预期 98.9%，前值 93.7%。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "韩国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:00:14+08:00",
+   "first_fetch": "2026-12-01T08:05:01+08:00",
+   "last_update": "2026-12-01T08:00:14+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5248914",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:00:14+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5248914"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007641",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "日本多家食品企业拟上调产品价格 或削弱食品消费税税率下调效果 【日本多家食品企业拟上调产品价格 或削弱食品消费税税率下调效果】据共同社报道，日本多家食品企业计划明年第一季度上调产品价格，最大涨幅达到20%。涨价时间恰逢日本政府计划明年4月开",
+   "entities": [],
+   "countries": [
+    {
+     "name": "日本",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:03:00+08:00",
+   "first_fetch": "2026-12-01T08:05:02+08:00",
+   "last_update": "2026-12-01T08:03:00+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943362971",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:03:00+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943362971"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007642",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "日韩股市开盘涨跌互现 【日韩股市开盘涨跌互现】日经225指数低开0.04%，报60045.94点。韩国综指高开1.04%，报5275.40点。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "韩国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:01:51+08:00",
+   "first_fetch": "2026-12-01T08:05:02+08:00",
+   "last_update": "2026-12-01T08:01:51+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 1,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "ths:5791499",
+     "relation": "repost",
+     "in_window": true,
+     "source": "ths",
+     "publish_time": "2026-12-01T08:01:44+08:00"
+    },
+    {
+     "news_id": "em:202612013943586574",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:01:51+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "ths:5791499",
+    "em:202612013943586574"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007643",
+   "event_type": "macro",
+   "type_conf": 0.7,
+   "summary": "韩国11月进口同比增长42.4%，预期38.9%，前值36.00%。 …/ 韩国11月进口年率 42.4%，预期38.9%，前值36.00%。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "韩国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:00:02+08:00",
+   "first_fetch": "2026-12-01T08:05:02+08:00",
+   "last_update": "2026-12-01T08:01:17+08:00",
+   "source_cross_check": "multi_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 1,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201080002248800",
+     "relation": "update",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:00:02+08:00"
+    },
+    {
+     "news_id": "em:202612013943586696",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:01:17+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201080002248800",
+    "em:202612013943586696"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007644",
+   "event_type": "macro",
+   "type_conf": 0.7,
+   "summary": "美国“网络星期一”在线消费额预计突破152亿美元，电子产品等品类销售强劲 【美国“网络星期一”在线消费额预计突破152亿美元，电子产品等品类销售强劲】11月30日，据Adobe Analytics预计，美国2026年“网络星期一”在线消费额",
+   "entities": [],
+   "countries": [
+    {
+     "name": "美国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:00:10+08:00",
+   "first_fetch": "2026-12-01T08:05:02+08:00",
+   "last_update": "2026-12-01T08:00:10+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943584991",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:00:10+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943584991"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007645",
+   "event_type": "macro",
+   "type_conf": 0.7,
+   "summary": "美联储加息路径影响经济与市场表现 【美联储加息路径影响经济与市场表现】由于美国通胀黏性较强，投资者预期美联储在12月加息的概率极高，同时经济基本面尚可，给美联储加息留下一定空间。分析人士认为，如果美联储后续不得不继续加息，经济和市场的表现将",
+   "entities": [],
+   "countries": [
+    {
+     "name": "美国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T07:59:00+08:00",
+   "first_fetch": "2026-12-01T08:05:02+08:00",
+   "last_update": "2026-12-01T07:59:00+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943363677",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T07:59:00+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943363677"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007646",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "英国11月BRC商店物价指数年率 2.2%，前值2.10%。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "英国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:01:33+08:00",
+   "first_fetch": "2026-12-01T08:05:02+08:00",
+   "last_update": "2026-12-01T08:01:33+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201080133715800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:01:33+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201080133715800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007647",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "日经225指数12月1日（周二）开盘下跌4.04点，跌幅0.01%，报60066.71点。",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:01:24+08:00",
+   "first_fetch": "2026-12-01T08:05:02+08:00",
+   "last_update": "2026-12-01T08:01:24+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201080124547800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:01:24+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201080124547800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007648",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "韩国KOSPI指数12月1日（周二）开盘上涨38.58点，涨幅0.74%，报5259.75点。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "韩国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:01:10+08:00",
+   "first_fetch": "2026-12-01T08:05:02+08:00",
+   "last_update": "2026-12-01T08:01:10+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201080110635800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:01:10+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201080110635800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007649",
+   "event_type": "commodity",
+   "type_conf": 0.7,
+   "summary": "【期货热点追踪】巴西农户对按现有价格出售大豆表现出惜售情绪，2026年巴西大豆进口量已破100万吨创23年新高！点击阅读。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "巴西",
+     "conf": 0.9
+    }
+   ],
+   "industries": [
+    {
+     "name": "大豆",
+     "conf": 0.9
+    }
+   ],
+   "commodities": [
+    {
+     "name": "期货",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:00:56+08:00",
+   "first_fetch": "2026-12-01T08:05:02+08:00",
+   "last_update": "2026-12-01T08:00:56+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201080056532800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:00:56+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201080056532800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007650",
+   "event_type": "commodity",
+   "type_conf": 0.7,
+   "summary": "现货黄金失守3610美元/盎司，日内跌0.48%。",
+   "entities": [],
+   "countries": [],
+   "industries": [
+    {
+     "name": "黄金",
+     "conf": 0.9
+    }
+   ],
+   "commodities": [
+    {
+     "name": "现货",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:09:52+08:00",
+   "first_fetch": "2026-12-01T08:10:01+08:00",
+   "last_update": "2026-12-01T08:09:52+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5248929",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:09:52+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5248929"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007651",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "【金正恩乘专列启程访华，李雪主及多位官员随行】据中新社12月1日援引朝中社消息，11月30日晚，朝鲜劳动党总书记、朝鲜民主主义人民共和国国务委员长金正恩乘专列离开平壤，开始对中国进行国事访问。现场画面显示，金正恩夫人李雪主，朝鲜劳动党中央政",
+   "entities": [],
+   "countries": [
+    {
+     "name": "中国",
+     "conf": 0.9
+    },
+    {
+     "name": "朝鲜",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:09:50+08:00",
+   "first_fetch": "2026-12-01T08:10:01+08:00",
+   "last_update": "2026-12-01T08:09:50+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5248928",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:09:50+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5248928"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007652",
+   "event_type": "tech",
+   "type_conf": 0.7,
+   "summary": "营销软件公司Snipp Interactive Inc. 9月对1,000名美国成年人进行的一项调查显示，超过七成的消费者曾让AI帮助他们查找促销、折扣、优惠券或特价商品。超过60%的受访者表示，ChatGPT和Gemini等AI工具帮他们",
+   "entities": [],
+   "countries": [
+    {
+     "name": "美国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:08:47+08:00",
+   "first_fetch": "2026-12-01T08:10:01+08:00",
+   "last_update": "2026-12-01T08:08:47+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5248927",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:08:47+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5248927"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007653",
+   "event_type": "commodity",
+   "type_conf": 0.7,
+   "summary": "三星重工业有限公司：赢得3326亿韩元液化天然气运输船订单。",
+   "entities": [
+    {
+     "name": "三星",
+     "conf": 0.9
+    }
+   ],
+   "countries": [],
+   "industries": [
+    {
+     "name": "天然气",
+     "conf": 0.9
+    }
+   ],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:08:09+08:00",
+   "first_fetch": "2026-12-01T08:10:01+08:00",
+   "last_update": "2026-12-01T08:08:09+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5248926",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:08:09+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5248926"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007654",
+   "event_type": "geo",
+   "type_conf": 0.7,
+   "summary": "爱沙尼亚与俄罗斯之间的纳尔瓦边境口岸于当地时间11月30日19时关闭。至此，爱沙尼亚已关闭与俄罗斯所有公路口岸。（新华社） …/ 爱沙尼亚已关闭与俄罗斯所有公路口岸 【爱沙尼亚已关闭与俄罗斯所有公路口岸】爱沙尼亚与俄罗斯之间的纳尔瓦边境口岸于当地时间",
+   "entities": [],
+   "countries": [
+    {
+     "name": "俄罗斯",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:07:23+08:00",
+   "first_fetch": "2026-12-01T08:10:01+08:00",
+   "last_update": "2026-12-01T08:09:02+08:00",
+   "source_cross_check": "multi_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 1,
+   "related_news": [
+    {
+     "news_id": "sina:5248925",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:07:23+08:00"
+    },
+    {
+     "news_id": "em:202612013943625941",
+     "relation": "update",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:09:02+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5248925",
+    "em:202612013943625941"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007655",
+   "event_type": "macro",
+   "type_conf": 0.8,
+   "summary": "【三元前驱体单日跳涨5000元/吨 机构看好6只概念股】11月以来，沉寂多时的三元前驱体市场迎来强势反弹。百川盈孚数据显示，11月30日，三元前驱体价格为8.1万元/吨，较上个交易日上涨5000元/吨，环比10月末上涨10.66%，一举扭转",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:06:34+08:00",
+   "first_fetch": "2026-12-01T08:10:01+08:00",
+   "last_update": "2026-12-01T08:06:34+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5248924",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:06:34+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5248924"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007656",
+   "event_type": "tech",
+   "type_conf": 0.7,
+   "summary": "韩国芯片股盘初上涨，SK海力士股价上涨3%。",
+   "entities": [
+    {
+     "name": "SK海力士",
+     "conf": 0.9
+    },
+    {
+     "name": "海力士",
+     "conf": 0.9
+    }
+   ],
+   "countries": [
+    {
+     "name": "韩国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:05:39+08:00",
+   "first_fetch": "2026-12-01T08:10:01+08:00",
+   "last_update": "2026-12-01T08:05:39+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5248923",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:05:39+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5248923"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007657",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "纽约期金失守3640美元/盎司，日内跌0.71%。",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:05:32+08:00",
+   "first_fetch": "2026-12-01T08:10:01+08:00",
+   "last_update": "2026-12-01T08:05:32+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5248922",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:05:32+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5248922"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007658",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "Coinbase将参加高盛金融服务会议。",
+   "entities": [
+    {
+     "name": "高盛",
+     "conf": 0.9
+    }
+   ],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:05:19+08:00",
+   "first_fetch": "2026-12-01T08:10:01+08:00",
+   "last_update": "2026-12-01T08:05:19+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5248921",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:05:19+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5248921"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007659",
+   "event_type": "policy",
+   "type_conf": 0.9,
+   "summary": "货币政策收紧改写AI融资前景 【货币政策收紧改写AI融资前景】发达经济体两大央行日前对人工智能（AI）融资发出警示。随着全球主要经济体货币政策收紧，高利率持续推升债务成本，令科技企业积累多年的隐形账单问题凸显，AI融资前景正变得日益复杂。",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:07:13+08:00",
+   "first_fetch": "2026-12-01T08:10:01+08:00",
+   "last_update": "2026-12-01T08:07:13+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "official": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943378480",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:07:13+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943378480"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007660",
+   "event_type": "macro",
+   "type_conf": 0.7,
+   "summary": "三元前驱体单日跳涨5000元/吨 机构看好6只概念股 【三元前驱体单日跳涨5000元/吨 机构看好6只概念股】11月以来，沉寂多时的三元前驱体市场迎来强势反弹。百川盈孚数据显示，11月30日，三元前驱体价格为8.1万元/吨，较上个交易日上涨",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:06:00+08:00",
+   "first_fetch": "2026-12-01T08:10:01+08:00",
+   "last_update": "2026-12-01T08:06:00+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943592219",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:06:00+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943592219"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007661",
+   "event_type": "tech",
+   "type_conf": 0.7,
+   "summary": "【中信证券：美股科技市场仍存明显技术反弹机会】金十数据12月1日讯，中信证券研报称，美股科技11月的抛售，为多个意外、利空事件共同推动的结果。我们判断当下市场和2018年更为相似、而非2000年，即美联储紧缩预期推动下的AI CAPEX放缓",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:08:52+08:00",
+   "first_fetch": "2026-12-01T08:10:01+08:00",
+   "last_update": "2026-12-01T08:08:52+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201080852951800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:08:52+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201080852951800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007662",
+   "event_type": "geo",
+   "type_conf": 0.7,
+   "summary": "新闻交易员：OPEC嘴上没散，配额体系却先松了 退出传闻被否认，不代表配额争夺结束，能源定价真正的裂缝仍在扩大。中东风险已经从油轮烧向数字基础设施。点击查看...",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:06:43+08:00",
+   "first_fetch": "2026-12-01T08:10:01+08:00",
+   "last_update": "2026-12-01T08:06:43+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": true,
+   "source_types": {
+    "rumor": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201080643031800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:06:43+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201080643031800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007663",
+   "event_type": "geo",
+   "type_conf": 0.7,
+   "summary": "【爱沙尼亚已关闭与俄罗斯所有公路口岸】金十数据12月1日讯，爱沙尼亚与俄罗斯之间的纳尔瓦边境口岸于当地时间11月30日19时关闭。至此，爱沙尼亚已关闭与俄罗斯所有公路口岸。纳尔瓦口岸是爱俄之间公路口岸之一。纳尔瓦第一边境口岸负责人安蒂·恩萨",
+   "entities": [],
+   "countries": [
+    {
+     "name": "俄罗斯",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:06:32+08:00",
+   "first_fetch": "2026-12-01T08:10:01+08:00",
+   "last_update": "2026-12-01T08:06:32+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201080632362800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:06:32+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201080632362800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007664",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "SK海力士韩股盘初涨3%，三星电子涨1.7%。",
+   "entities": [
+    {
+     "name": "三星",
+     "conf": 0.9
+    },
+    {
+     "name": "SK海力士",
+     "conf": 0.9
+    },
+    {
+     "name": "海力士",
+     "conf": 0.9
+    }
+   ],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:04:30+08:00",
+   "first_fetch": "2026-12-01T08:10:01+08:00",
+   "last_update": "2026-12-01T08:04:30+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201080430599800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:04:30+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201080430599800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007665",
+   "event_type": "commodity",
+   "type_conf": 0.7,
+   "summary": "现货黄金失守3610美元/盎司，日内跌0.49%。同花顺黄金现货价格报773.74元/克，现跌0.48%。",
+   "entities": [],
+   "countries": [],
+   "industries": [
+    {
+     "name": "黄金",
+     "conf": 0.9
+    }
+   ],
+   "commodities": [
+    {
+     "name": "现货",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:09:59+08:00",
+   "first_fetch": "2026-12-01T08:10:01+08:00",
+   "last_update": "2026-12-01T08:09:59+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "ths:5791519",
+     "relation": "original",
+     "in_window": true,
+     "source": "ths",
+     "publish_time": "2026-12-01T08:09:59+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "ths:5791519"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007666",
+   "event_type": "geo",
+   "type_conf": 0.8,
+   "summary": "联合国：不参与驻加沙国际稳定部队 当地时间11月30日，联合国秘书长发言人迪雅里克表示，联合国不参与进入巴勒斯坦加沙地带的“国际稳定部队”，其在相关框架下的工作重点是人道主义援助。他表示，目前加沙地带人道主义局势依然严峻，当地基础服务面临崩",
+   "entities": [],
+   "countries": [
+    {
+     "name": "以色列",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:07:37+08:00",
+   "first_fetch": "2026-12-01T08:10:01+08:00",
+   "last_update": "2026-12-01T08:07:37+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "ths:5791513",
+     "relation": "original",
+     "in_window": true,
+     "source": "ths",
+     "publish_time": "2026-12-01T08:07:37+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "ths:5791513"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007667",
+   "event_type": "geo",
+   "type_conf": 0.7,
+   "summary": "【国际稳定部队被允许进入加沙 当地民众：停止袭击才是优先事项】11月29日，以色列外交部发表声明称，以安全内阁当天决定允许“国际稳定部队”首批试点人员进入巴勒斯坦加沙地带。国际稳定部队的到来是否意味着加沙地带离和平又近了一步？当地居民表示，",
+   "entities": [],
+   "countries": [
+    {
+     "name": "以色列",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:14:19+08:00",
+   "first_fetch": "2026-12-01T08:15:00+08:00",
+   "last_update": "2026-12-01T08:14:19+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5248957",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:14:19+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5248957"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007668",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "【一架飞机未经许可执飞马岛 阿根廷宣布提起刑事控告 】阿根廷总统办公室11月30日在社交平台发布声明称，一架飞机未经阿空管部门许可，执飞了智利蓬塔阿雷纳斯与马尔维纳斯群岛（简称马岛，英国称福克兰群岛）间的航线，阿联邦政府将启动相应处罚程序，",
+   "entities": [],
+   "countries": [
+    {
+     "name": "英国",
+     "conf": 0.9
+    },
+    {
+     "name": "阿根廷",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "航空",
+     "conf": 0.9
+    },
+    {
+     "name": "通信",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:13:54+08:00",
+   "first_fetch": "2026-12-01T08:15:00+08:00",
+   "last_update": "2026-12-01T08:13:54+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5248953",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:13:54+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5248953"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007669",
+   "event_type": "tech",
+   "type_conf": 0.7,
+   "summary": "【中信证券：美股科技市场仍存明显技术反弹机会】中信证券研报称，美股科技11月的抛售，为多个意外、利空事件共同推动的结果。中信证券判断当下市场和2018年更为相似、而非2000年，即美联储紧缩预期推动下的AI CAPEX放缓、宏观经济衰退的负",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:13:21+08:00",
+   "first_fetch": "2026-12-01T08:15:00+08:00",
+   "last_update": "2026-12-01T08:13:21+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5248950",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:13:21+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5248950"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007670",
+   "event_type": "macro",
+   "type_conf": 0.7,
+   "summary": "【日本八大车企产量销量齐跌】曾经稳坐全球汽车市场头把交椅的日本车企正经历着一场前所未有的“寒冬”。据英国《金融时报》报道，近日接连出炉的产销数据与行业调查显示，受中国新能源车企强势崛起以及国际油价高企的双重挤压，日系车企不仅在中国市场销量大",
+   "entities": [
+    {
+     "name": "丰田",
+     "conf": 0.9
+    }
+   ],
+   "countries": [
+    {
+     "name": "中国",
+     "conf": 0.9
+    },
+    {
+     "name": "日本",
+     "conf": 0.9
+    },
+    {
+     "name": "英国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "汽车",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:11:53+08:00",
+   "first_fetch": "2026-12-01T08:15:00+08:00",
+   "last_update": "2026-12-01T08:11:53+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5248938",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:11:53+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5248938"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007671",
+   "event_type": "company",
+   "type_conf": 0.7,
+   "summary": "【摩根大通推进安全领域布局 已向英国国防企业投入百亿美元】摩根大通公司已向英国国防企业投入100亿美元，这是该行计划未来10年向安全领域投入1.5万亿美元的一部分。这家华尔街银行表示，包括英国在内，其在欧洲投入的资金总额已达600亿美元，使",
+   "entities": [
+    {
+     "name": "摩根大通",
+     "conf": 0.9
+    }
+   ],
+   "countries": [
+    {
+     "name": "美国",
+     "conf": 0.9
+    },
+    {
+     "name": "英国",
+     "conf": 0.9
+    },
+    {
+     "name": "欧盟",
+     "conf": 0.9
+    },
+    {
+     "name": "加拿大",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "银行",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:10:45+08:00",
+   "first_fetch": "2026-12-01T08:15:00+08:00",
+   "last_update": "2026-12-01T08:10:45+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5248931",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:10:45+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5248931"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007672",
+   "event_type": "policy",
+   "type_conf": 0.7,
+   "summary": "补上新就业形态劳动者权益保障缺口 【补上新就业形态劳动者权益保障缺口】把新就业形态劳动者权益保障纳入法治化轨道，意味着劳动保障制度不仅要覆盖传统雇佣关系，还要适配平台经济催生的新型用工形态。人力资源社会保障部近期发布《新就业形态劳动者权益保",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:09:33+08:00",
+   "first_fetch": "2026-12-01T08:15:14+08:00",
+   "last_update": "2026-12-01T08:09:33+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943377131",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:09:33+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943377131"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007673",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "哈萨克斯坦筹建百年铀储备 【哈萨克斯坦筹建百年铀储备】哈萨克斯坦原子能机构主席萨特卡利耶夫近日在土耳其安塔利亚“世界原子日—2026”论坛期间表示，哈萨克斯坦将建立多层次国家战略铀储备，仅服务于本国需求，使核电站燃料及放射性药物等领域铀产品",
+   "entities": [],
+   "countries": [
+    {
+     "name": "土耳其",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:08:13+08:00",
+   "first_fetch": "2026-12-01T08:15:14+08:00",
+   "last_update": "2026-12-01T08:08:13+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943378556",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:08:13+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943378556"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007674",
+   "event_type": "geo",
+   "type_conf": 0.7,
+   "summary": "土美防长会晤，土耳其称这是开启双边防务关系新篇章的“历史性机会” 据报道，土耳其国防部长与美国国防部长赫格塞思举行了会晤，赫格塞思表示，土耳其正处于一个非常关键的战略十字路口，安卡拉的领导地位、军事实力以及地处北约最东南部盟国的位置至关重要",
+   "entities": [],
+   "countries": [
+    {
+     "name": "美国",
+     "conf": 0.9
+    },
+    {
+     "name": "土耳其",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:14:30+08:00",
+   "first_fetch": "2026-12-01T08:15:14+08:00",
+   "last_update": "2026-12-01T08:14:30+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201081430391800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:14:30+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201081430391800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007675",
+   "event_type": "policy",
+   "type_conf": 0.8,
+   "summary": "【中信证券：建议短期积极参与超跌板块】金十数据12月1日讯，中信证券研报称，历史经验表明，我国经济基本面和资本市场表现均很大程度上受到政策发力的影响。11月27日国常会对资本市场积极定调，有助于后续投资者风险偏好持续修复。虽然国内投资者情绪",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:09:36+08:00",
+   "first_fetch": "2026-12-01T08:15:14+08:00",
+   "last_update": "2026-12-01T08:09:36+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201080936198800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:09:36+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201080936198800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007676",
+   "event_type": "tech",
+   "type_conf": 0.7,
+   "summary": "中信证券：美股科技市场仍存明显技术反弹机会 中信证券研报称，美股科技11月的抛售，为多个意外、利空事件共同推动的结果。我们判断当下市场和2018年更为相似、而非2000年，即美联储紧缩预期推动下的AI CAPEX放缓、宏观经济衰退的负向循环",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:13:08+08:00",
+   "first_fetch": "2026-12-01T08:15:15+08:00",
+   "last_update": "2026-12-01T08:13:08+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "ths:5791523",
+     "relation": "original",
+     "in_window": true,
+     "source": "ths",
+     "publish_time": "2026-12-01T08:13:08+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "ths:5791523"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007677",
+   "event_type": "commodity",
+   "type_conf": 0.7,
+   "summary": "全球最大的黄金ETF SPDR Gold Trust持仓较前日增加4.56吨 截至2026年11月30日，全球最大的黄金ETF SPDR Gold Trust持仓量为1032.44吨，较前一个交易日增加4.56吨。",
+   "entities": [],
+   "countries": [],
+   "industries": [
+    {
+     "name": "黄金",
+     "conf": 0.9
+    }
+   ],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:11:38+08:00",
+   "first_fetch": "2026-12-01T08:15:15+08:00",
+   "last_update": "2026-12-01T08:11:38+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "ths:5791521",
+     "relation": "original",
+     "in_window": true,
+     "source": "ths",
+     "publish_time": "2026-12-01T08:11:38+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "ths:5791521"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007678",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "【忧孟加拉国政局不稳 马来西亚总理推迟访问 】马来西亚总理安瓦尔·易卜拉欣11月30日决定推迟访问孟加拉国，理由是这个南亚国家近期政局动荡，暴力风险激增。 安瓦尔当天在社交媒体上发帖，宣布改变原定于12月7日至8日访问孟加拉国的计划。安瓦尔",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:19:49+08:00",
+   "first_fetch": "2026-12-01T08:20:01+08:00",
+   "last_update": "2026-12-01T08:19:49+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5248987",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:19:49+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5248987"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007679",
+   "event_type": "tech",
+   "type_conf": 0.9,
+   "summary": "【韩国年度出口额首次突破1万亿美元 芯片出口激增】随着人工智能芯片需求推动11月份出货量再次激增，韩国今年的出口额首次突破1万亿美元大关。韩国产业通商资源部周二公布的初步数据显示，作为亚洲第四大经济体，韩国11月份的出口额达到1216亿美元",
+   "entities": [],
+   "countries": [
+    {
+     "name": "中国",
+     "conf": 0.9
+    },
+    {
+     "name": "美国",
+     "conf": 0.9
+    },
+    {
+     "name": "韩国",
+     "conf": 0.9
+    },
+    {
+     "name": "德国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "半导体",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:18:45+08:00",
+   "first_fetch": "2026-12-01T08:20:01+08:00",
+   "last_update": "2026-12-01T08:18:45+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5248981",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:18:45+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5248981"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007680",
+   "event_type": "tech",
+   "type_conf": 0.8,
+   "summary": "半导体依然是推动韩国出口增长的主要动力。11月份，韩国芯片出口额创下629.8亿美元的历史新高，较上年同期增长逾两倍。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "韩国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "半导体",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:18:30+08:00",
+   "first_fetch": "2026-12-01T08:20:01+08:00",
+   "last_update": "2026-12-01T08:18:30+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5248980",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:18:30+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5248980"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007681",
+   "event_type": "geo",
+   "type_conf": 0.8,
+   "summary": "【哈马斯谴责以封锁加沙并侵占约旦河西岸】当地时间11月30日，巴勒斯坦伊斯兰抵抗运动（哈马斯）领导人哈利勒·哈亚谴责以色列持续封锁加沙地带并加紧侵占约旦河西岸土地，呼吁加强巴勒斯坦内部团结，凝聚各方力量挫败以方图谋。哈亚表示，以色列在加沙地",
+   "entities": [],
+   "countries": [
+    {
+     "name": "以色列",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:17:50+08:00",
+   "first_fetch": "2026-12-01T08:20:01+08:00",
+   "last_update": "2026-12-01T08:17:50+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5248979",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:17:50+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5248979"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007682",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "高盛预测，到2027年，新兴市场本币债券的回报率将达到10%。",
+   "entities": [
+    {
+     "name": "高盛",
+     "conf": 0.9
+    }
+   ],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:17:11+08:00",
+   "first_fetch": "2026-12-01T08:20:01+08:00",
+   "last_update": "2026-12-01T08:17:11+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5248978",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:17:11+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5248978"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007683",
+   "event_type": "geo",
+   "type_conf": 0.7,
+   "summary": "【航行警告！黄海北部有军事任务】据中国海事局网站消息，大连海事局发布航行警告，12月1日6时至4日18时，黄海北部部分海域执行军事任务，禁止驶入。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "中国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:15:32+08:00",
+   "first_fetch": "2026-12-01T08:20:01+08:00",
+   "last_update": "2026-12-01T08:15:32+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5248967",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:15:32+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5248967"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007684",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "【日经指数上涨0.1% 受科技股带动 软银集团上涨7.0%】日本日经指数上涨0.1%，报60,135.59点，科技股涨幅抵消了零售股跌幅的影响。软银集团上涨7.0%，Recruit Holdings上涨1.3%，亚瑟士下跌3.1%，泉膳控股",
+   "entities": [],
+   "countries": [
+    {
+     "name": "日本",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:15:27+08:00",
+   "first_fetch": "2026-12-01T08:20:01+08:00",
+   "last_update": "2026-12-01T08:15:27+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5248966",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:15:27+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5248966"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007685",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "马克龙喊话特朗普：不要“干涉”法国总统选举 【马克龙喊话特朗普：不要“干涉”法国总统选举】当地时间11月30日，法国总统马克龙在接受美国政治新闻网站Politico采访时表示，美国总统特朗普“应远离”法国总统选举，并强调外国领导人不应“干涉",
+   "entities": [],
+   "countries": [
+    {
+     "name": "美国",
+     "conf": 0.9
+    },
+    {
+     "name": "法国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:17:52+08:00",
+   "first_fetch": "2026-12-01T08:20:01+08:00",
+   "last_update": "2026-12-01T08:17:52+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943627580",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:17:52+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943627580"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007686",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "消息称三星电子明年智能手机生产目标暂定为约2.5亿台 【消息称三星电子明年智能手机生产目标暂定为约2.5亿台】业界消息透露，三星电子近期将2027年度智能手机生 …/ 消息称三星电子明年智能手机生产目标暂定为约2.5亿台 业界消息透露，三星电子近期将2027年度智能手机生产计划暂定为约2",
+   "entities": [
+    {
+     "name": "三星",
+     "conf": 0.9
+    }
+   ],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:17:14+08:00",
+   "first_fetch": "2026-12-01T08:20:01+08:00",
+   "last_update": "2026-12-01T08:17:49+08:00",
+   "source_cross_check": "multi_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 1,
+   "related_news": [
+    {
+     "news_id": "ths:5791525",
+     "relation": "update",
+     "in_window": true,
+     "source": "ths",
+     "publish_time": "2026-12-01T08:17:14+08:00"
+    },
+    {
+     "news_id": "em:202612013943627734",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:17:49+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "ths:5791525",
+    "em:202612013943627734"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007687",
+   "event_type": "tech",
+   "type_conf": 0.8,
+   "summary": "长鑫跨界卖咖啡？最新消息：不涉对外经营 【长鑫跨界卖咖啡？最新消息：不涉对外经营】近日，长鑫科技成功注册“鑫享咖啡”（XINXIANGCOFFEE）商标的消息引发网络关注，一家主营DRAM（动态随机存取存储芯片）的半导体企业，为何注册餐饮类",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "半导体",
+     "conf": 0.9
+    },
+    {
+     "name": "存储",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:15:00+08:00",
+   "first_fetch": "2026-12-01T08:20:01+08:00",
+   "last_update": "2026-12-01T08:15:00+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202611303943182082",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:15:00+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202611303943182082"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007688",
+   "event_type": "tech",
+   "type_conf": 0.9,
+   "summary": "SpaceX据悉计划使用布鲁姆能源的燃料电池系统为得克萨斯州AI数据中心供电 【SpaceX据悉计划使用布鲁姆能源的燃料电池系统为得克萨斯州AI数据中心供电】根据一份提交给美国得克萨斯州空气质量监管部门的文件，SpaceX计划在其位于得克萨",
+   "entities": [
+    {
+     "name": "SpaceX",
+     "conf": 0.9
+    }
+   ],
+   "countries": [
+    {
+     "name": "美国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "电池",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:14:26+08:00",
+   "first_fetch": "2026-12-01T08:20:01+08:00",
+   "last_update": "2026-12-01T08:14:26+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943627210",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:14:26+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943627210"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007689",
+   "event_type": "tech",
+   "type_conf": 0.7,
+   "summary": "中信证券：美股科技市场仍存明显技术反弹机会 【中信证券：美股科技市场仍存明显技术反弹机会】中信证券研报称，美股科技11月的抛售，为多个意外、利空事件共同推动的结果。中信证券判断当下市场和2018年更为相似、而非2000年，即美联储紧缩预期推",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:12:00+08:00",
+   "first_fetch": "2026-12-01T08:20:01+08:00",
+   "last_update": "2026-12-01T08:12:00+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943626636",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:12:00+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943626636"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007690",
+   "event_type": "commodity",
+   "type_conf": 0.7,
+   "summary": "全球最大黄金ETF--SPDR Gold Trust持仓较上日增加4.559吨，当前持仓量为1032.439吨。",
+   "entities": [],
+   "countries": [],
+   "industries": [
+    {
+     "name": "黄金",
+     "conf": 0.9
+    }
+   ],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:18:15+08:00",
+   "first_fetch": "2026-12-01T08:20:01+08:00",
+   "last_update": "2026-12-01T08:18:15+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201081815759800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:18:15+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201081815759800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007691",
+   "event_type": "commodity",
+   "type_conf": 0.8,
+   "summary": "【期货热点追踪】宏观紧缩预期、AI估值重估与百万吨美国显性库存共振，LME铜11月暴跌14%创下15年来最差单月表现！点击阅读。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "美国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [
+    {
+     "name": "铜",
+     "conf": 0.9
+    },
+    {
+     "name": "LME铜",
+     "conf": 0.9
+    }
+   ],
+   "commodities": [
+    {
+     "name": "期货",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:16:51+08:00",
+   "first_fetch": "2026-12-01T08:20:01+08:00",
+   "last_update": "2026-12-01T08:16:51+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201081651683800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:16:51+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201081651683800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007692",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "【A股温度计】两市成交额回升，连续站稳均线 2026年11月30日，沪深两市成交额回升至2.32万亿元，较前一交易日放量3239.50亿元，涨幅16.20%，已连续2个交易日成交额站稳20日均线（1.65万亿元）。",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:16:04+08:00",
+   "first_fetch": "2026-12-01T08:20:01+08:00",
+   "last_update": "2026-12-01T08:16:04+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201081604913800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:16:04+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201081604913800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007693",
+   "event_type": "geo",
+   "type_conf": 0.8,
+   "summary": "特朗普关税战或再遇法律阻击！曾扳倒“解放日关税”的律所，准备再度出手 特朗普政府试图借助第301条延续关税攻势，但以产能过剩为由加税能否满足法律要求引发质疑，曾挑战白宫关税政策的律所正考虑起诉。点击查看...",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:14:34+08:00",
+   "first_fetch": "2026-12-01T08:20:01+08:00",
+   "last_update": "2026-12-01T08:14:34+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201081434150800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:14:34+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201081434150800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007694",
+   "event_type": "macro",
+   "type_conf": 0.7,
+   "summary": "【高盛预测2027年新兴市场本币债券回报率将达10%】高盛指出，在全球经济增长保持平稳、通胀降温的背景下，新兴市场本币债券在2027年有望实现“建设性回报”。不过，各类资产的表现可能出现分化，整体回报预计将由收益率驱动。分析师 Mambun",
+   "entities": [
+    {
+     "name": "高盛",
+     "conf": 0.9
+    }
+   ],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:24:20+08:00",
+   "first_fetch": "2026-12-01T08:25:00+08:00",
+   "last_update": "2026-12-01T08:24:20+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249022",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:24:20+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249022"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007695",
+   "event_type": "policy",
+   "type_conf": 0.7,
+   "summary": "【中信证券：纺织制造板块边际改善初现 低估值高股息托底】中信证券研报称，2026年纺织制造板块受Nike订单疲软、成本与关税分摊等影响普遍承压，压力上半年集中兑现。进入2026年四季度，Nike传统代工链降幅收窄，户外/专业跑鞋链维持高景气",
+   "entities": [],
+   "countries": [],
+   "industries": [
+    {
+     "name": "铜",
+     "conf": 0.9
+    }
+   ],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:23:36+08:00",
+   "first_fetch": "2026-12-01T08:25:00+08:00",
+   "last_update": "2026-12-01T08:23:36+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 1,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249016",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:23:36+08:00"
+    },
+    {
+     "news_id": "ths:5791551",
+     "relation": "repost",
+     "in_window": true,
+     "source": "ths",
+     "publish_time": "2026-12-01T08:23:44+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249016",
+    "ths:5791551"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007696",
+   "event_type": "tech",
+   "type_conf": 0.8,
+   "summary": "【中国银河证券：电网设备板块聚焦AIDC、电力设备、液冷三大方向】中国银河证券研报表示，2026年电网设备先扬后抑，1—3月在“十五五”规划落地、算电协同写入政府工作报告、海外投资上修催化下最高上涨36.1%，此后受地缘冲突与核准节奏拖累回",
+   "entities": [],
+   "countries": [
+    {
+     "name": "中国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "电力",
+     "conf": 0.9
+    },
+    {
+     "name": "算力",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:23:14+08:00",
+   "first_fetch": "2026-12-01T08:25:00+08:00",
+   "last_update": "2026-12-01T08:23:14+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249013",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:23:14+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249013"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007697",
+   "event_type": "commodity",
+   "type_conf": 0.7,
+   "summary": "泛美白银公司宣布剥离非核心资产，总现金对价最高达3亿美元。",
+   "entities": [],
+   "countries": [],
+   "industries": [
+    {
+     "name": "白银",
+     "conf": 0.9
+    }
+   ],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:22:19+08:00",
+   "first_fetch": "2026-12-01T08:25:00+08:00",
+   "last_update": "2026-12-01T08:22:19+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249008",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:22:19+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249008"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007698",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "5年期日本国债收益率上升2.0个基点，至2.085%。 …/ 日本5年期国债收益率上涨2.0个基点，至2.085%。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "日本",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:22:04+08:00",
+   "first_fetch": "2026-12-01T08:25:00+08:00",
+   "last_update": "2026-12-01T08:22:30+08:00",
+   "source_cross_check": "multi_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 1,
+   "related_news": [
+    {
+     "news_id": "sina:5249005",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:22:04+08:00"
+    },
+    {
+     "news_id": "jin10:20261201082230061800",
+     "relation": "update",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:22:30+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249005",
+    "jin10:20261201082230061800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007699",
+   "event_type": "company",
+   "type_conf": 0.7,
+   "summary": "【中国银河证券：2027年银行业将呈现改善与分化并存的格局】中国银河证券表示，相较于基本面持续修复的市场预期，2027年银行业将呈现改善与分化并存的格局。总量增长延续放缓，贷款降速提质与融资结构变迁叠加。息差在负债成本优化下进一步企稳但力度",
+   "entities": [],
+   "countries": [
+    {
+     "name": "中国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "银行",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:21:08+08:00",
+   "first_fetch": "2026-12-01T08:25:00+08:00",
+   "last_update": "2026-12-01T08:21:08+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5248998",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:21:08+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5248998"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007700",
+   "event_type": "tech",
+   "type_conf": 0.9,
+   "summary": "【穆迪预计明年科技巨头的AI支出超过1万亿美元 贷款机构料面临更大风险】穆迪预计，美国五大科技巨头以及CoreWeave明年的资本支出将超过1万亿美元，对债务融资的依赖料进一步加深，这将导致为人工智能(AI)热潮提供资金的贷款机构面临更大的",
+   "entities": [
+    {
+     "name": "微软",
+     "conf": 0.9
+    },
+    {
+     "name": "Meta",
+     "conf": 0.9
+    },
+    {
+     "name": "亚马逊",
+     "conf": 0.9
+    }
+   ],
+   "countries": [
+    {
+     "name": "美国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "银行",
+     "conf": 0.9
+    },
+    {
+     "name": "基金",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:20:28+08:00",
+   "first_fetch": "2026-12-01T08:25:00+08:00",
+   "last_update": "2026-12-01T08:20:28+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5248989",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:20:28+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5248989"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007701",
+   "event_type": "tech",
+   "type_conf": 0.7,
+   "summary": "穆迪：美国六大云服务商明年AI支出或超1万亿美元，融资风险向贷款机构转移 【穆迪：美国六大云服务商明年AI支出或超1万亿美元，融资风险向贷款机构转移】当地时间11月30日，穆迪评级预计，亚马逊、微软、谷歌母公司Alphabet、Meta、甲",
+   "entities": [
+    {
+     "name": "谷歌",
+     "conf": 0.9
+    },
+    {
+     "name": "微软",
+     "conf": 0.9
+    },
+    {
+     "name": "Meta",
+     "conf": 0.9
+    },
+    {
+     "name": "亚马逊",
+     "conf": 0.9
+    }
+   ],
+   "countries": [
+    {
+     "name": "美国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "银行",
+     "conf": 0.9
+    },
+    {
+     "name": "基金",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:22:10+08:00",
+   "first_fetch": "2026-12-01T08:25:00+08:00",
+   "last_update": "2026-12-01T08:22:10+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943631431",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:22:10+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943631431"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007702",
+   "event_type": "company",
+   "type_conf": 0.7,
+   "summary": "中国银河证券：2027年银行业将呈现改善与分化并存的格局 【中国银河证券：2027年银行业将呈现改善与分化并存的格局】中国银河证券表示，相较于基本面持续修复的市场预期，2027年银行业将呈现改善与分化并存的格局。总量增长延续放缓，贷款降速提",
+   "entities": [],
+   "countries": [
+    {
+     "name": "中国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "银行",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:21:59+08:00",
+   "first_fetch": "2026-12-01T08:25:00+08:00",
+   "last_update": "2026-12-01T08:21:59+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943630028",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:21:59+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943630028"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007703",
+   "event_type": "company",
+   "type_conf": 0.7,
+   "summary": "百亿基金经理光环失灵？去年斩获亚军 今年新基金发行失败 【百亿基金经理光环失灵？去年斩获亚军 今年新基金发行失败】11月27日，中航基金公告，由韩浩拟任的中航周期研选领航募集期满宣告失利，没有选择延期募集。去年，他曾凭借“代表作”拿下168",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "基金",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:21:00+08:00",
+   "first_fetch": "2026-12-01T08:25:00+08:00",
+   "last_update": "2026-12-01T08:21:00+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "official": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202611303943235264",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:21:00+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202611303943235264"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007704",
+   "event_type": "tech",
+   "type_conf": 0.8,
+   "summary": "Hugging Face最新报告：中国模型领跑全球开源AI 性能落后闭源模型2-5个月 【Hugging Face最新报告：中国模型领跑全球开源AI 性能落后闭源模型2-5个月】北京时间12月1日，全球知名AI开源社区Hugging Fac",
+   "entities": [],
+   "countries": [
+    {
+     "name": "中国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:19:55+08:00",
+   "first_fetch": "2026-12-01T08:25:00+08:00",
+   "last_update": "2026-12-01T08:19:55+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943628464",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:19:55+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943628464"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007705",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "【A股温度计】交投活跃度连续2个交易日回暖 2026年11月30日，换手率均线显示交投活跃度连续2个交易日回暖。A股换手率高于5%的股票占比的9日均线升至15.89%，较前一交易日上升1.22个百分点。A股换手率低于3%的股票占比的9日均线",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:22:18+08:00",
+   "first_fetch": "2026-12-01T08:25:00+08:00",
+   "last_update": "2026-12-01T08:22:18+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201082218394800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:22:18+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201082218394800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007706",
+   "event_type": "policy",
+   "type_conf": 0.8,
+   "summary": "金十数据整理：每日期货市场要闻速递（2026-12-01） 1. 据Mysteel统计，自5月23日以来山西出现过停产现象的煤矿共计214座，产能共计2.89亿吨。截至11月30日当天仍处于停产状态的煤矿共计48座，周环比减少1座；产能共计",
+   "entities": [],
+   "countries": [
+    {
+     "name": "中国",
+     "conf": 0.9
+    },
+    {
+     "name": "美国",
+     "conf": 0.9
+    },
+    {
+     "name": "巴西",
+     "conf": 0.9
+    },
+    {
+     "name": "印尼",
+     "conf": 0.9
+    }
+   ],
+   "industries": [
+    {
+     "name": "大豆",
+     "conf": 0.9
+    },
+    {
+     "name": "铜",
+     "conf": 0.9
+    }
+   ],
+   "commodities": [
+    {
+     "name": "农业",
+     "conf": 0.9
+    },
+    {
+     "name": "期货",
+     "conf": 0.9
+    },
+    {
+     "name": "港口",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:19:33+08:00",
+   "first_fetch": "2026-12-01T08:25:00+08:00",
+   "last_update": "2026-12-01T08:19:33+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201081933272800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:19:33+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201081933272800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007707",
+   "event_type": "geo",
+   "type_conf": 0.7,
+   "summary": "【中信证券：调整后布局“杠铃中段”的行业龙头】中信证券研报称，12月亮马组合优先布局“杠铃中段”的行业龙头。前期交易资金偏好科技成长，配置资金集中于高股息，两端之间，一批医药、消费和制造业龙头盈利有支撑，长期现金流的价值却未在估值中充分体现",
+   "entities": [],
+   "countries": [],
+   "industries": [
+    {
+     "name": "黄金",
+     "conf": 0.9
+    }
+   ],
+   "commodities": [
+    {
+     "name": "医药",
+     "conf": 0.9
+    },
+    {
+     "name": "航空",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:29:15+08:00",
+   "first_fetch": "2026-12-01T08:30:00+08:00",
+   "last_update": "2026-12-01T08:29:15+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249039",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:29:15+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249039"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007708",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "DoorDash：将暂时暂停在洛杉矶部分地区的运营，这些地区正处于疏散令或警告之下。",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:28:25+08:00",
+   "first_fetch": "2026-12-01T08:30:00+08:00",
+   "last_update": "2026-12-01T08:28:25+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249038",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:28:25+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249038"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007709",
+   "event_type": "geo",
+   "type_conf": 0.7,
+   "summary": "【美国南方司令部：对加勒比海一艘船只发动袭击 造成六人死亡】美国南方司令部：11月30日，在美国南方司令部的指挥下，西半球联合特遣部队在加勒比海既定贩毒路线上，对一艘快艇实施了致命打击。经证实的情报显示，该船只积极参与贩毒活动。此次行动打死",
+   "entities": [],
+   "countries": [
+    {
+     "name": "美国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:27:24+08:00",
+   "first_fetch": "2026-12-01T08:30:00+08:00",
+   "last_update": "2026-12-01T08:27:24+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249037",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:27:24+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249037"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007710",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "【韩国KOSPI指数涨幅收窄至不足0.5%】韩国KOSPI指数冲高回落，涨幅收窄至0.5%以内，此前一度涨近2%。 …/ 韩国KOSPI指数涨幅收窄至不足0.5% 韩国KOSPI指数冲高回落，涨幅收窄至0.5%以内，此前一度涨近2%。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "韩国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:26:27+08:00",
+   "first_fetch": "2026-12-01T08:30:00+08:00",
+   "last_update": "2026-12-01T08:26:27+08:00",
+   "source_cross_check": "multi_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 1,
+   "related_news": [
+    {
+     "news_id": "em:202612013943633716",
+     "relation": "update",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:26:27+08:00"
+    },
+    {
+     "news_id": "sina:5249036",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:26:27+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943633716",
+    "sina:5249036"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007711",
+   "event_type": "macro",
+   "type_conf": 0.7,
+   "summary": "小鹏汽车：11 月交付 60,041 辆汽车，同比增长 63%。",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "汽车",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:25:39+08:00",
+   "first_fetch": "2026-12-01T08:30:00+08:00",
+   "last_update": "2026-12-01T08:25:39+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249029",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:25:39+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249029"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007712",
+   "event_type": "geo",
+   "type_conf": 0.7,
+   "summary": "美国南方司令部称，对加勒比海一艘船只发动袭击，造成六人死亡。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "美国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:25:32+08:00",
+   "first_fetch": "2026-12-01T08:30:00+08:00",
+   "last_update": "2026-12-01T08:25:32+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249028",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:25:32+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249028"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007713",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "小鹏集团 11月交付量60041辆。",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:25:15+08:00",
+   "first_fetch": "2026-12-01T08:30:00+08:00",
+   "last_update": "2026-12-01T08:25:15+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249027",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:25:15+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249027"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007714",
+   "event_type": "policy",
+   "type_conf": 0.7,
+   "summary": "高盛：我们的偏好总体倾向于那些高收益率有财政状况改善和经济改革故事支撑的市场，例如南非兰特、匈牙利福林和哥伦比亚比索的利率资产。巴西雷亚尔的收益率再次具备吸引力，但需要财政前景明朗和汇率稳定才能实现收益；在亚洲，菲律宾比索和印度卢比的利率资",
+   "entities": [
+    {
+     "name": "高盛",
+     "conf": 0.9
+    }
+   ],
+   "countries": [
+    {
+     "name": "印度",
+     "conf": 0.9
+    },
+    {
+     "name": "巴西",
+     "conf": 0.9
+    },
+    {
+     "name": "南非",
+     "conf": 0.9
+    },
+    {
+     "name": "匈牙利",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:25:09+08:00",
+   "first_fetch": "2026-12-01T08:30:00+08:00",
+   "last_update": "2026-12-01T08:25:09+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249025",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:25:09+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249025"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007715",
+   "event_type": "tech",
+   "type_conf": 0.8,
+   "summary": "韩国出口额首次突破1万亿美元 芯片出货激增 【韩国出口额首次突破1万亿美元 芯片出货激增】由于人工智能芯片的需求推动11月芯片出货再度激增，韩国今年出口额首次突破1万亿美元。周二公布的初步数据显示，韩国11月出口额同比增长一倍，至1,216",
+   "entities": [],
+   "countries": [
+    {
+     "name": "韩国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:24:39+08:00",
+   "first_fetch": "2026-12-01T08:30:00+08:00",
+   "last_update": "2026-12-01T08:24:39+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943633666",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:24:39+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943633666"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007716",
+   "event_type": "company",
+   "type_conf": 0.8,
+   "summary": "具身智能上市分化：港股整机扎堆 多只新股破发 【具身智能上市分化：港股整机扎堆 多只新股破发】年内已有39家具身智能及上下游企业完成挂牌。但板块表现冷热不均：港股26只相关新股中19只跌破发行价，同期创业板、北交所6家核心零部件企业全部上涨",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:24:00+08:00",
+   "first_fetch": "2026-12-01T08:30:00+08:00",
+   "last_update": "2026-12-01T08:24:00+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202611303943266669",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:24:00+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202611303943266669"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007717",
+   "event_type": "policy",
+   "type_conf": 0.7,
+   "summary": "中信证券：纺织制造板块边际改善初现 低估值高股息托底 【中信证券：纺织制造板块边际改善初现 低估值高股息托底】中信证券研报称，2026年纺织制造板块受Nike订单疲软、成本与关税分摊等影响普遍承压，压力上半年集中兑现。进入2026年四季度，",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:23:00+08:00",
+   "first_fetch": "2026-12-01T08:30:00+08:00",
+   "last_update": "2026-12-01T08:23:00+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943633278",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:23:00+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943633278"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007718",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "中信证券：调整后布局“杠铃中段”的行业龙头 【中信证券：调整后布局“杠铃中段”的行业龙头】中信证券研报称，12月亮马组合优先布局“杠铃中段”的行业龙头。前期交易资金偏好科技成长，配置资金集中于高股息，两端之间，一批医药、消费和制造业龙头盈利",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "医药",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:23:00+08:00",
+   "first_fetch": "2026-12-01T08:30:00+08:00",
+   "last_update": "2026-12-01T08:23:00+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943633135",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:23:00+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943633135"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007719",
+   "event_type": "tech",
+   "type_conf": 0.7,
+   "summary": "中国银河证券：电网设备板块聚焦AIDC、电力设备、液冷三大方向 【中国银河证券：电网设备板块聚焦AIDC、电力设备、液冷三大方向】中国银河证券研报表示，2026年电网设备先扬后抑，1—3月在“十五五”规划落地、算电协同写入政府工作报告、海外",
+   "entities": [],
+   "countries": [
+    {
+     "name": "中国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "电力",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:22:27+08:00",
+   "first_fetch": "2026-12-01T08:30:00+08:00",
+   "last_update": "2026-12-01T08:22:27+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943633024",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:22:27+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943633024"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007720",
+   "event_type": "geo",
+   "type_conf": 0.7,
+   "summary": "特朗普考虑对古巴发动空中突击，同时准备加大军事压力 据美媒报道，美国军方已评估一项针对古巴涉及数千名美军的行动，并询问能否调动预备役、医务人员和宪兵。特朗普仍对谈判持开放态度，但希望在卸任前迫使古巴政权更迭。特朗普正在权衡针对古巴的多种军事",
+   "entities": [],
+   "countries": [
+    {
+     "name": "美国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:29:37+08:00",
+   "first_fetch": "2026-12-01T08:30:01+08:00",
+   "last_update": "2026-12-01T08:29:37+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201082937908800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:29:37+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201082937908800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007721",
+   "event_type": "geo",
+   "type_conf": 0.7,
+   "summary": "【期货热点追踪】乌克兰大饥荒纪念日当天，俄军空袭摧毁敖德萨州一座大型粮仓及周边能源设施，尽管全球其他主产区丰产压制，黑海粮食走廊的运费与战争险却再度拉响警报，区域贸易流将迎何种重构？",
+   "entities": [],
+   "countries": [
+    {
+     "name": "乌克兰",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "期货",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:28:10+08:00",
+   "first_fetch": "2026-12-01T08:30:01+08:00",
+   "last_update": "2026-12-01T08:28:10+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201082810562800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:28:10+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201082810562800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007722",
+   "event_type": "macro",
+   "type_conf": 0.7,
+   "summary": "小鹏汽车(09868.HK)11月交付60,041辆汽车，同比增长63%，单月交付量首次突破60,000辆，连续第二个月刷新交付纪录。",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "汽车",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:26:13+08:00",
+   "first_fetch": "2026-12-01T08:30:01+08:00",
+   "last_update": "2026-12-01T08:26:13+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201082613600800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:26:13+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201082613600800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007723",
+   "event_type": "tech",
+   "type_conf": 0.9,
+   "summary": "【韩国出口额首次突破1万亿美元，芯片出货激增】金十数据12月1日讯，由于人工智能芯片的需求推动11月芯片出货再度激增，韩国今年出口额首次突破1万亿美元。周二公布的初步数据显示，韩国11月出口额同比增长一倍，至1,216.0亿美元，较10月份",
+   "entities": [],
+   "countries": [
+    {
+     "name": "韩国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "半导体",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:23:43+08:00",
+   "first_fetch": "2026-12-01T08:30:01+08:00",
+   "last_update": "2026-12-01T08:23:43+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201082343232800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:23:43+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201082343232800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007724",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "昨日ETF资金整体净流出397.71亿元 同花顺iFinD数据显示，2026年11月30日，ETF资金整体净流出397.71亿元，股票型净流出211.51亿元，宽基型净流出165.88亿元。当日ETF资金净流出榜单排名前3依次为：银华日利（",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:26:46+08:00",
+   "first_fetch": "2026-12-01T08:30:01+08:00",
+   "last_update": "2026-12-01T08:26:46+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "ths:5791565",
+     "relation": "original",
+     "in_window": true,
+     "source": "ths",
+     "publish_time": "2026-12-01T08:26:46+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "ths:5791565"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007725",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "三井化学：分拆基础材料和移动出行业务，预计2028年4月启动。",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:34:49+08:00",
+   "first_fetch": "2026-12-01T08:35:01+08:00",
+   "last_update": "2026-12-01T08:34:49+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249073",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:34:49+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249073"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007726",
+   "event_type": "tech",
+   "type_conf": 0.7,
+   "summary": "【OpenAI称ChatGPT部分服务出现错误，故障目前已恢复】12月1日，OpenAI状态页面显示，ChatGPT对话及ChatGPT Work等服务一度出现错误，部分语音对话可能无法保存至聊天记录。OpenAI于凌晨4时47分开始调查相",
+   "entities": [
+    {
+     "name": "OpenAI",
+     "conf": 0.9
+    }
+   ],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:34:21+08:00",
+   "first_fetch": "2026-12-01T08:35:01+08:00",
+   "last_update": "2026-12-01T08:34:21+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 1,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "ths:5791619",
+     "relation": "repost",
+     "in_window": true,
+     "source": "ths",
+     "publish_time": "2026-12-01T08:34:06+08:00"
+    },
+    {
+     "news_id": "sina:5249071",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:34:21+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "ths:5791619",
+    "sina:5249071"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007727",
+   "event_type": "tech",
+   "type_conf": 0.8,
+   "summary": "【英国首相推动全球AI安全协议 Anthropic首席执行官表示支持】Anthropic PBC首席执行官Dario Amodei支持英国首相安迪·伯纳姆推动建立全球人工智能(AI)安全监管机制的倡议，称“没有任何一家公司或国家能够独自完成",
+   "entities": [
+    {
+     "name": "OpenAI",
+     "conf": 0.9
+    },
+    {
+     "name": "Anthropic",
+     "conf": 0.9
+    },
+    {
+     "name": "DeepMind",
+     "conf": 0.9
+    }
+   ],
+   "countries": [
+    {
+     "name": "英国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:32:49+08:00",
+   "first_fetch": "2026-12-01T08:35:01+08:00",
+   "last_update": "2026-12-01T08:32:49+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249064",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:32:49+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249064"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007728",
+   "event_type": "macro",
+   "type_conf": 0.8,
+   "summary": "【印度首席经济顾问：即使下半财年增速放缓 全年经济增速仍将达到7%】印度首席经济顾问周一表示，即使在截至2027年3月的本财年下半年经济增长放缓，整个财年国内生产总值(GDP)仍将实现7%的增长率。此前，印度政府周一公布的数据显示，第三季经",
+   "entities": [],
+   "countries": [
+    {
+     "name": "印度",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:32:11+08:00",
+   "first_fetch": "2026-12-01T08:35:01+08:00",
+   "last_update": "2026-12-01T08:32:11+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249058",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:32:11+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249058"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007729",
+   "event_type": "tech",
+   "type_conf": 0.9,
+   "summary": "【银河证券：人工智能仍为2027年通信行业投资主线】 银河证券发布通信行业2027年度策略研报称，展望2027年，人工智能仍为行业投资主线，软硬协同拓宽叙事边界，卫星互联网或将贡献弹性。与市场不同的观点在于，银河证券不认为AI资本开支增速的",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "通信",
+     "conf": 0.9
+    },
+    {
+     "name": "算力",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:31:52+08:00",
+   "first_fetch": "2026-12-01T08:35:01+08:00",
+   "last_update": "2026-12-01T08:31:52+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249056",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:31:52+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249056"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007730",
+   "event_type": "policy",
+   "type_conf": 0.7,
+   "summary": "【大型海缆敷设船交付启航 刷新全球同类船舶载缆量纪录 】 昨天，大型海缆敷设船“弗莱明·詹金”号经南通海关监管，在江苏正式交付启航，将驶往欧洲开展深海敷缆作业。该船总长215米，电缆承载能力2.8万吨，刷新全球同类船舶载缆量纪录，可在300",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:31:45+08:00",
+   "first_fetch": "2026-12-01T08:35:01+08:00",
+   "last_update": "2026-12-01T08:31:45+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249055",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:31:45+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249055"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007731",
+   "event_type": "policy",
+   "type_conf": 0.8,
+   "summary": "【 交通运输部召开部务会 】 11月27日，交通运输部党组书记、部长刘伟主持召开部务会，传达学习习近平总书记重要指示精神，研究部署交通运输促进服务业扩能提质工作，审议《交通运输突发事件应急预案管理办法》《铁路专用设备制造企业失信管理办法》《",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:31:22+08:00",
+   "first_fetch": "2026-12-01T08:35:01+08:00",
+   "last_update": "2026-12-01T08:31:22+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249053",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:31:22+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249053"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007732",
+   "event_type": "macro",
+   "type_conf": 0.7,
+   "summary": "日本11月制造业PMI终值 53.6，初值 53.7。 越南11月制造业PMI 52.1，前值 52.3。 越南11月制造业PMI 52.1，前值 52.3。 …/ 日本11月制造业PMI终值 53.6，前值53.7。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "日本",
+     "conf": 0.9
+    },
+    {
+     "name": "越南",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:30:02+08:00",
+   "first_fetch": "2026-12-01T08:35:01+08:00",
+   "last_update": "2026-12-01T08:30:15+08:00",
+   "source_cross_check": "multi_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 1,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201083002139800",
+     "relation": "update",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:30:02+08:00"
+    },
+    {
+     "news_id": "sina:5249045",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:30:15+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201083002139800",
+    "sina:5249045"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007733",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "2027-28年有望成为特高压开工建设大年 核心设备企业有望持续受益 【2027-28年有望成为特高压开工建设大年 核心设备企业有望持续受益】江西新型电网建设重点项目——赣江至赣南1000千伏交流输变电工程11月28日开工建设。作为“十五五",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:34:13+08:00",
+   "first_fetch": "2026-12-01T08:35:01+08:00",
+   "last_update": "2026-12-01T08:34:13+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943589847",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:34:13+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943589847"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007734",
+   "event_type": "tech",
+   "type_conf": 0.7,
+   "summary": "11月共205款国产游戏获批 出海+AI降本推动行业盈利中枢上升 【11月共205款国产游戏获批 出海+AI降本推动行业盈利中枢上升】11月30日，国家新闻出版署公布11月份网络游戏审批信息，共205款国产游戏、7款进口网络游戏获批。其中获",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "游戏",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:33:09+08:00",
+   "first_fetch": "2026-12-01T08:35:01+08:00",
+   "last_update": "2026-12-01T08:33:09+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943589920",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:33:09+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943589920"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007735",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "LV将更换中国内地CEO？知情人士：系CEO出于个人考虑 【LV将更换中国内地CEO？知情人士：系CEO出于个人考虑】11月30日，根据媒体报道，DanielDiCicco将要卸任LV路易威登中国内地首席执行官一职，这距离其上任不到两年。有",
+   "entities": [],
+   "countries": [
+    {
+     "name": "中国",
+     "conf": 0.9
+    },
+    {
+     "name": "日本",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:31:23+08:00",
+   "first_fetch": "2026-12-01T08:35:01+08:00",
+   "last_update": "2026-12-01T08:31:23+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202611303943221850",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:31:23+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202611303943221850"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007736",
+   "event_type": "company",
+   "type_conf": 0.7,
+   "summary": "突发数据安全事件！六福集团：客户记录是否外泄尚未确定 【突发数据安全事件！六福集团：客户记录是否外泄尚未确定】11月30日，六福集团（00590.HK）发布公告称，大约在2026年11月27日前后，集团发现一篇由威胁行为者在流行的“暗网”（",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:31:00+08:00",
+   "first_fetch": "2026-12-01T08:35:01+08:00",
+   "last_update": "2026-12-01T08:31:00+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "official": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202611303943223630",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:31:00+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202611303943223630"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007737",
+   "event_type": "macro",
+   "type_conf": 0.7,
+   "summary": "小鹏汽车11月交付60041辆汽车 同比增长63% 小鹏汽车11月交付60,041辆汽车，同比增长63%。",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "汽车",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:26:23+08:00",
+   "first_fetch": "2026-12-01T08:35:01+08:00",
+   "last_update": "2026-12-01T08:26:23+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943634019",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:26:23+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943634019"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007738",
+   "event_type": "macro",
+   "type_conf": 0.7,
+   "summary": "机构：中东和非洲智能手机市场Q3暴跌25% 【机构：中东和非洲智能手机市场Q3暴跌25%】CounterPoint Research发布数据显示，2026年第三季度，中东和非洲智能手机市场出货量同比暴跌25%，跌幅较今年第二季度的10%进一",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "存储",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:26:17+08:00",
+   "first_fetch": "2026-12-01T08:35:01+08:00",
+   "last_update": "2026-12-01T08:26:17+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943633826",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:26:17+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943633826"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007739",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "什么信号？高盛：“聪明钱”一个月来首次净买入美股 【什么信号？高盛：“聪明钱”一个月来首次净买入美股】在标普500指数上周录得2025年4月以来最佳单周表现的强劲反弹行情下，号称“聪明钱”的对冲基金一个月来首次成为美股净买家。高盛集团主经纪",
+   "entities": [
+    {
+     "name": "高盛",
+     "conf": 0.9
+    }
+   ],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "基金",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:12:52+08:00",
+   "first_fetch": "2026-12-01T08:35:01+08:00",
+   "last_update": "2026-12-01T08:12:52+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943632732",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:12:52+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943632732"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007740",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "澳大利亚10月季调私营营建许可年率 5.5%，前值9.6%。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "澳大利亚",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:32:33+08:00",
+   "first_fetch": "2026-12-01T08:35:01+08:00",
+   "last_update": "2026-12-01T08:32:33+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201083233203800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:32:33+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201083233203800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007741",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "澳大利亚10月季调营建许可年率 5.1%，前值-0.8%。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "澳大利亚",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:31:25+08:00",
+   "first_fetch": "2026-12-01T08:35:01+08:00",
+   "last_update": "2026-12-01T08:31:25+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201083125108800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:31:25+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201083125108800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007742",
+   "event_type": "macro",
+   "type_conf": 0.7,
+   "summary": "澳大利亚第三季度经常帐 -377亿澳元，预期-255亿澳元，前值-272亿澳元。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "澳大利亚",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:30:49+08:00",
+   "first_fetch": "2026-12-01T08:35:01+08:00",
+   "last_update": "2026-12-01T08:30:49+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201083049836800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:30:49+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201083049836800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007743",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "澳大利亚10月季调私营营建许可月率 -2.5%，前值-5.3%。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "澳大利亚",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:30:03+08:00",
+   "first_fetch": "2026-12-01T08:35:01+08:00",
+   "last_update": "2026-12-01T08:30:03+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201083003779800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:30:03+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201083003779800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007744",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "澳大利亚10月季调营建许可月率 -1.1%，预期-3.6%，前值5.10%。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "澳大利亚",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:30:03+08:00",
+   "first_fetch": "2026-12-01T08:35:01+08:00",
+   "last_update": "2026-12-01T08:30:03+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201083003123800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:30:03+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201083003123800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007745",
+   "event_type": "macro",
+   "type_conf": 0.7,
+   "summary": "中国台湾11月日经制造业PMI 55.7，前值54.9。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "中国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:30:02+08:00",
+   "first_fetch": "2026-12-01T08:35:01+08:00",
+   "last_update": "2026-12-01T08:30:02+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201083002137800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:30:02+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201083002137800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007746",
+   "event_type": "macro",
+   "type_conf": 0.7,
+   "summary": "越南11月标普全球越南制造业PMI 52.1，前值52.3。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "越南",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:30:02+08:00",
+   "first_fetch": "2026-12-01T08:35:01+08:00",
+   "last_update": "2026-12-01T08:30:02+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201083002141800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:30:02+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201083002141800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007747",
+   "event_type": "macro",
+   "type_conf": 0.7,
+   "summary": "韩国11月汇丰制造业PMI 52.4，前值51.3。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "韩国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:30:02+08:00",
+   "first_fetch": "2026-12-01T08:35:01+08:00",
+   "last_update": "2026-12-01T08:30:02+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201083002143800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:30:02+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201083002143800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007748",
+   "event_type": "tech",
+   "type_conf": 0.9,
+   "summary": "银河证券：人工智能仍为2027年通信行业投资主线 银河证券发布通信行业2027年度策略研报称，展望2027年，人工智能仍为行业投资主线，软硬协同拓宽叙事边界，卫星互联网或将贡献弹性。与市场不同的观点在于，银河证券不认为AI资本开支增速的边际",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "通信",
+     "conf": 0.9
+    },
+    {
+     "name": "算力",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:32:31+08:00",
+   "first_fetch": "2026-12-01T08:35:01+08:00",
+   "last_update": "2026-12-01T08:32:31+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "ths:5791611",
+     "relation": "original",
+     "in_window": true,
+     "source": "ths",
+     "publish_time": "2026-12-01T08:32:31+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "ths:5791611"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007749",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "【特朗普将于周二在白宫椭圆形办公室会见阿塞拜疆总统】根据白宫公布的官方日程，特朗普总统将于美国东部时间周二上午11点15分，在椭圆形办公室与阿塞拜疆总统伊利哈姆·阿利耶夫举行双边会晤。随后，特朗普将于上午11点45分与阿利耶夫共同出席双边签",
+   "entities": [],
+   "countries": [
+    {
+     "name": "美国",
+     "conf": 0.9
+    },
+    {
+     "name": "阿塞拜疆",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:39:49+08:00",
+   "first_fetch": "2026-12-01T08:40:00+08:00",
+   "last_update": "2026-12-01T08:39:49+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249096",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:39:49+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249096"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007750",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "【南方降雨有所增多气温持续偏高 弱冷空气将影响北方】今天（12月1日）起，西南地区东部、江南、华南西部等地降雨有所增多，雨势总体不强，在北方，新疆和东北地区雨雪依然频繁。与此同时，冷空气实力较弱，主要会给北方地区带来降温和大风天气，南方大部",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:39:36+08:00",
+   "first_fetch": "2026-12-01T08:40:00+08:00",
+   "last_update": "2026-12-01T08:39:36+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249095",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:39:36+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249095"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007751",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "特朗普将于周二在椭圆形办公室会见阿塞拜疆总统。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "阿塞拜疆",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:39:08+08:00",
+   "first_fetch": "2026-12-01T08:40:00+08:00",
+   "last_update": "2026-12-01T08:39:08+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249092",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:39:08+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249092"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007752",
+   "event_type": "tech",
+   "type_conf": 0.7,
+   "summary": "【联合国贸发会议：中国是世界经济增长的稳定器】11月30日，联合国贸易和发展会议在京发布《2026年贸易与发展报告》。报告显示，虽然全球经济增长放缓，亚洲将贡献2026年全球增长的59%，人工智能相关产品成为货物贸易增长主要引擎。报告显示，",
+   "entities": [],
+   "countries": [
+    {
+     "name": "中国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:39:00+08:00",
+   "first_fetch": "2026-12-01T08:40:00+08:00",
+   "last_update": "2026-12-01T08:39:00+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249091",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:39:00+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249091"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007753",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "力劲科技集团有限公司在香港暂停交易。",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:38:19+08:00",
+   "first_fetch": "2026-12-01T08:40:00+08:00",
+   "last_update": "2026-12-01T08:38:19+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249086",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:38:19+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249086"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007754",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "恒益控股有限公司在香港暂停交易。",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:38:14+08:00",
+   "first_fetch": "2026-12-01T08:40:00+08:00",
+   "last_update": "2026-12-01T08:38:14+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249083",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:38:14+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249083"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007755",
+   "event_type": "tech",
+   "type_conf": 0.8,
+   "summary": "【博通取代英伟达 成为大摩半导体行业“首选股”】博通股价今年表现不佳，但摩根士丹利认为其有望从当前水平反弹逾55%，并将其列为该行半导体领域新的首选股，取代了此前英伟达的位置。美东时间周一，摩根士丹利分析师约瑟夫·摩尔（Joseph Moo",
+   "entities": [
+    {
+     "name": "英伟达",
+     "conf": 0.9
+    }
+   ],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "半导体",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:38:06+08:00",
+   "first_fetch": "2026-12-01T08:40:00+08:00",
+   "last_update": "2026-12-01T08:38:06+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 1,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943627450",
+     "relation": "repost",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:35:04+08:00"
+    },
+    {
+     "news_id": "sina:5249082",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:38:06+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943627450",
+    "sina:5249082"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007756",
+   "event_type": "tech",
+   "type_conf": 0.8,
+   "summary": "【环旭电子投资xPower讯湃科技，加码AI数据中心电源生态布局】12月1日，环旭电子宣布，公司参与xPower讯湃科技（XPOWER TECHNOLOGY SINGAPORE PTE. LTD.，简称“xPower”）的A轮融资，已签署投",
+   "entities": [],
+   "countries": [
+    {
+     "name": "越南",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:35:31+08:00",
+   "first_fetch": "2026-12-01T08:40:00+08:00",
+   "last_update": "2026-12-01T08:35:31+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 1,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943635692",
+     "relation": "repost",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:35:00+08:00"
+    },
+    {
+     "news_id": "sina:5249079",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:35:31+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943635692",
+    "sina:5249079"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007757",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "【美军在加勒比海打击一艘“贩毒船” 致6人死亡】美军南方司令部当地时间11月30日发表声明称，美军当天在加勒比海打击一艘所谓“贩毒船”，打死船上6人。声明称，美军“西半球联合特遣部队”对一艘在加勒比海“既定贩毒路线上活动的快艇”实施打击，打",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:35:07+08:00",
+   "first_fetch": "2026-12-01T08:40:00+08:00",
+   "last_update": "2026-12-01T08:35:07+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249074",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:35:07+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249074"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007758",
+   "event_type": "tech",
+   "type_conf": 0.7,
+   "summary": "OpenAI称ChatGPT部分服务出现错误，故障目前已恢复 【OpenAI称ChatGPT部分服务出现错误，故障目前已恢复】12月1日，OpenAI状态页面显示，ChatGPT对话及ChatGPT Work等服务一度出现错误，部分语音对话",
+   "entities": [
+    {
+     "name": "OpenAI",
+     "conf": 0.9
+    }
+   ],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:33:35+08:00",
+   "first_fetch": "2026-12-01T08:40:00+08:00",
+   "last_update": "2026-12-01T08:33:35+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943635844",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:33:35+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943635844"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007759",
+   "event_type": "tech",
+   "type_conf": 0.7,
+   "summary": "银河证券：人工智能仍为2027年通信行业投资主线 【银河证券：人工智能仍为2027年通信行业投资主线】银河证券发布通信行业2027年度策略研报称，展望2027年，人工智能仍为行业投资主线，软硬协同拓宽叙事边界，卫星互联网或将贡献弹性。",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "通信",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:30:48+08:00",
+   "first_fetch": "2026-12-01T08:40:00+08:00",
+   "last_update": "2026-12-01T08:30:48+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943635560",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:30:48+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943635560"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007760",
+   "event_type": "macro",
+   "type_conf": 0.7,
+   "summary": "【A股温度计】沪深300ERP温和下降 2026年11月30日，巴菲特指数（A股总市值/上年度全年GDP）为83.88%。沪深300指数股权风险溢价（ERP）为5.71%，较前值温和下降0.02个百分点，仍低于6%参考线。",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:33:11+08:00",
+   "first_fetch": "2026-12-01T08:40:00+08:00",
+   "last_update": "2026-12-01T08:33:11+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201083311197800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:33:11+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201083311197800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007761",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "PAG 为亚洲信贷基金募集了 25 亿美元。",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "基金",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:43:11+08:00",
+   "first_fetch": "2026-12-01T08:45:00+08:00",
+   "last_update": "2026-12-01T08:43:11+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249107",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:43:11+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249107"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007762",
+   "event_type": "tech",
+   "type_conf": 0.7,
+   "summary": "【OpenAI提出超级智能发展原则：人类必须掌握未来主导权】当地时间11月30日，OpenAI首席执行官萨姆·奥特曼、总裁格雷格·布罗克曼及OpenAI联合发表文章，提出发展超级智能应以增强人类自主权、确保人类掌握未来主导权为核心，并呼吁A",
+   "entities": [
+    {
+     "name": "OpenAI",
+     "conf": 0.9
+    }
+   ],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:42:36+08:00",
+   "first_fetch": "2026-12-01T08:45:00+08:00",
+   "last_update": "2026-12-01T08:42:36+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249103",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:42:36+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249103"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007763",
+   "event_type": "tech",
+   "type_conf": 0.7,
+   "summary": "【美媒称超半数读者反对黄仁勋 支持者称英伟达离不开黄仁勋】《商业内幕》对读者进行了调查，询问黄仁勋是否值得获得第二次机会，重新担任英伟达CEO。结果显示，超半数读者反对他回归。一些人认为，黄仁勋是AI经济核心领域独一无二的领军人物；另一些表",
+   "entities": [
+    {
+     "name": "英伟达",
+     "conf": 0.9
+    }
+   ],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:42:20+08:00",
+   "first_fetch": "2026-12-01T08:45:00+08:00",
+   "last_update": "2026-12-01T08:42:20+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249098",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:42:20+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249098"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007764",
+   "event_type": "policy",
+   "type_conf": 0.7,
+   "summary": "北京商报侃股：稳股市重在培育价值投资生态 【北京商报侃股：稳股市重在培育价值投资生态】一系列稳股市政策陆续落地，不少投资者期待市场出现全面快速上涨。稳股市政策的目标是避免股市大起大落，培育以价值投资为主导的市场生态，并不是推动股价短期暴涨。",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:43:00+08:00",
+   "first_fetch": "2026-12-01T08:45:00+08:00",
+   "last_update": "2026-12-01T08:43:00+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202611303943269555",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:43:00+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202611303943269555"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007765",
+   "event_type": "tech",
+   "type_conf": 0.7,
+   "summary": "12月1日投资避雷针：10天8板全筑股份、5连板*ST瑞茂双双停牌核查 【12月1日投资避雷针：10天8板全筑股份、5连板*ST瑞茂双双停牌核查】国内经济信息方面包括：1）商务部、海关总署对部分腿式机器人相关物项实施出口管制，12月29日起",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "煤炭",
+     "conf": 0.9
+    },
+    {
+     "name": "机器人",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:40:45+08:00",
+   "first_fetch": "2026-12-01T08:45:00+08:00",
+   "last_update": "2026-12-01T08:40:45+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943634448",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:40:45+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943634448"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007766",
+   "event_type": "tech",
+   "type_conf": 0.7,
+   "summary": "OpenAI提出超级智能发展原则：人类必须掌握未来主导权 【OpenAI提出超级智能发展原则：人类必须掌握未来主导权】当地时间11月30日，OpenAI首席执行官萨姆·奥特曼、总裁格雷格·布罗克曼及OpenAI联合发表文章，提出发展超级智能",
+   "entities": [
+    {
+     "name": "OpenAI",
+     "conf": 0.9
+    }
+   ],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:40:03+08:00",
+   "first_fetch": "2026-12-01T08:45:00+08:00",
+   "last_update": "2026-12-01T08:40:03+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943636962",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:40:03+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943636962"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007767",
+   "event_type": "tech",
+   "type_conf": 0.8,
+   "summary": "把算力部署到水上 三星重工业瞄准全球首个大型浮式数据中心订单 【把算力部署到水上 三星重工业瞄准全球首个大型浮式数据中心订单】据彭博社今天（1 日）凌晨报道，韩国造船企业三星重工业有望拿下美国首个大型浮式数据中心项目订单。在数据中心面临的反",
+   "entities": [
+    {
+     "name": "三星",
+     "conf": 0.9
+    }
+   ],
+   "countries": [
+    {
+     "name": "美国",
+     "conf": 0.9
+    },
+    {
+     "name": "韩国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "算力",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:39:25+08:00",
+   "first_fetch": "2026-12-01T08:45:00+08:00",
+   "last_update": "2026-12-01T08:39:25+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943636748",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:39:25+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943636748"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007768",
+   "event_type": "policy",
+   "type_conf": 0.9,
+   "summary": "【流动性指标】短期利率上行，仍围绕政策利率波动 2026年11月30日，DR001收盘加权利率为1.3108%，最新成交利率为1.2776%；较上一交易日加权利率上行2.85个基点。DR007收盘加权利率为1.4262%，最新成交利率为1.",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:44:39+08:00",
+   "first_fetch": "2026-12-01T08:45:00+08:00",
+   "last_update": "2026-12-01T08:44:39+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "official": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201084439169800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:44:39+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201084439169800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007769",
+   "event_type": "macro",
+   "type_conf": 0.7,
+   "summary": "法国汽车行业协会（PFA）：法国11月新车注册量同比增长12.98%，达150,184辆。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "法国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "汽车",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:43:39+08:00",
+   "first_fetch": "2026-12-01T08:45:00+08:00",
+   "last_update": "2026-12-01T08:43:39+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201084339181800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:43:39+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201084339181800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007770",
+   "event_type": "macro",
+   "type_conf": 0.7,
+   "summary": "欢迎进入链接网页右侧下载本周财经数据与事件精美周历壁纸： 今日将公布中国11月RatingDog制造业PMI及欧美多国制造业PMI终值，黄仁勋将出席美国众议院听证会。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "中国",
+     "conf": 0.9
+    },
+    {
+     "name": "美国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:42:51+08:00",
+   "first_fetch": "2026-12-01T08:45:00+08:00",
+   "last_update": "2026-12-01T08:42:51+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201084251243800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:42:51+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201084251243800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007771",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "金十图示：2026年12月01日（周二）投机情绪指数",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:41:57+08:00",
+   "first_fetch": "2026-12-01T08:45:00+08:00",
+   "last_update": "2026-12-01T08:41:57+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201084157523800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:41:57+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201084157523800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007772",
+   "event_type": "commodity",
+   "type_conf": 0.7,
+   "summary": "金十图示：2026年12月01日（周二）白银ETF持仓报告",
+   "entities": [],
+   "countries": [],
+   "industries": [
+    {
+     "name": "白银",
+     "conf": 0.9
+    }
+   ],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:35:30+08:00",
+   "first_fetch": "2026-12-01T08:45:00+08:00",
+   "last_update": "2026-12-01T08:35:30+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201083530105800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:35:30+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201083530105800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007773",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "纽约期金失守3630美元/盎司，日内跌0.98%。",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:41:20+08:00",
+   "first_fetch": "2026-12-01T08:45:01+08:00",
+   "last_update": "2026-12-01T08:41:20+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "ths:5791623",
+     "relation": "original",
+     "in_window": true,
+     "source": "ths",
+     "publish_time": "2026-12-01T08:41:20+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "ths:5791623"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007774",
+   "event_type": "company",
+   "type_conf": 0.7,
+   "summary": "【两市融资余额增加569.83亿元】截至11月30日，上交所融资余额报11357.98亿元，较前一交易日增加296.11亿元；深交所融资余额报10282.96亿元，较前一交易日增加273.72亿元；两市合计21640.94亿元，较前一交易日",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:47:46+08:00",
+   "first_fetch": "2026-12-01T08:50:01+08:00",
+   "last_update": "2026-12-01T08:47:46+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249130",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:47:46+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249130"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007775",
+   "event_type": "macro",
+   "type_conf": 0.7,
+   "summary": "【特斯拉11月在法国注册量增长478.94%】法国汽车制造商协会（PFA）数据显示，法国11月新车注册量同比增长12.98%，至150,184辆。其中，特斯拉11月在法国注册量增长478.94%。",
+   "entities": [
+    {
+     "name": "特斯拉",
+     "conf": 0.9
+    }
+   ],
+   "countries": [
+    {
+     "name": "法国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "汽车",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:46:24+08:00",
+   "first_fetch": "2026-12-01T08:50:01+08:00",
+   "last_update": "2026-12-01T08:46:24+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249118",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:46:24+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249118"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007776",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "大型海缆敷设船交付启航 刷新全球同类船舶载缆量纪录 【大型海缆敷设船交付启航 刷新全球同类船舶载缆量纪录】该船总长215米，电缆承载能力2.8万吨，刷新全球同类船舶载缆量纪录，可在3000米超深水环境下同时敷设4根电缆，标志着我国深远海高端",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:47:44+08:00",
+   "first_fetch": "2026-12-01T08:50:01+08:00",
+   "last_update": "2026-12-01T08:47:44+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943640278",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:47:44+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943640278"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007777",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "2027年公务员国考试题“史上最难”？结构性变化出现 【2027年公务员国考试题“史上最难”？结构性变化出现】11月29日，2027年公务员国考笔试开考，图形推理题“史上最难”冲上热搜。不少考生吐槽道：“看图推第一眼，我就知道我不会”“10",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:47:19+08:00",
+   "first_fetch": "2026-12-01T08:50:01+08:00",
+   "last_update": "2026-12-01T08:47:19+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202611303943006218",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:47:19+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202611303943006218"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007778",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "婚外情不道德 美媒读者调查：超半数反对黄仁勋回归 【婚外情不道德 美媒读者调查：超半数反对黄仁勋回归】北京时间12月1日，《商业内幕》对读者进行了调查，询问黄仁勋是否值得获得第二次机会，重新担任英伟达CEO。结果显示，超半数读者反对他回归。",
+   "entities": [
+    {
+     "name": "英伟达",
+     "conf": 0.9
+    }
+   ],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:43:59+08:00",
+   "first_fetch": "2026-12-01T08:50:01+08:00",
+   "last_update": "2026-12-01T08:43:59+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943638051",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:43:59+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943638051"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007779",
+   "event_type": "company",
+   "type_conf": 0.7,
+   "summary": "【两市融资余额增加569.83亿元】金十数据12月1日讯，截至11月30日，上交所融资余额报11357.98亿元，较前一交易日增加296.11亿元；深交所融资余额报10282.96亿元，较前一交易日增加273.72亿元；两市合计21640.",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:47:42+08:00",
+   "first_fetch": "2026-12-01T08:50:01+08:00",
+   "last_update": "2026-12-01T08:47:42+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201084742284800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:47:42+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201084742284800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007780",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "特朗普高级顾问库什纳：我们正逐步就战后乌克兰稳定的安全安排达成共识，关于战后乌克兰安全前景的讨论非常积极。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "乌克兰",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:46:29+08:00",
+   "first_fetch": "2026-12-01T08:50:01+08:00",
+   "last_update": "2026-12-01T08:46:29+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201084629544800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:46:29+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201084629544800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007781",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "法国汽车行业协会（PFA）：特斯拉(TSLA.O)11月在法国的注册量增长478.94%。",
+   "entities": [
+    {
+     "name": "特斯拉",
+     "conf": 0.9
+    }
+   ],
+   "countries": [
+    {
+     "name": "法国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "汽车",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:44:50+08:00",
+   "first_fetch": "2026-12-01T08:50:01+08:00",
+   "last_update": "2026-12-01T08:44:50+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261201084450595800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-01T08:44:50+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261201084450595800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007782",
+   "event_type": "company",
+   "type_conf": 0.7,
+   "summary": "两市融资余额较上日增加569.83亿元 截至11月30日，上交所融资余额报11357.98亿元，较前一交易日增加296.11亿元；深交所融资余额报10282.96亿元，较前一交易日增加273.72亿元；两市合计21640.94亿元，较前一交",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:47:42+08:00",
+   "first_fetch": "2026-12-01T08:50:01+08:00",
+   "last_update": "2026-12-01T08:47:42+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "ths:5791647",
+     "relation": "original",
+     "in_window": true,
+     "source": "ths",
+     "publish_time": "2026-12-01T08:47:42+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "ths:5791647"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007783",
+   "event_type": "geo",
+   "type_conf": 0.7,
+   "summary": "【应对冬季天气 交通运输部加强基础设施隐患排查整治】交通运输部相关负责人昨天介绍，冬季寒潮大风、大雾、低温雨雪冰冻天气会给交通运输安全带来不利影响，交通运输部将加强气象灾害监测预警与风险研判，及早做好防范应对准备。据介绍，受厄尔尼诺影响，今",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:54:56+08:00",
+   "first_fetch": "2026-12-01T08:55:00+08:00",
+   "last_update": "2026-12-01T08:54:56+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249163",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:54:56+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249163"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007784",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "【长信科技：为H客户提供手机、可穿戴、NB和PAD中高端显示模组产品】就“公司和华为在哪些领域展开了合作？”的问题，长信科技回复表示，公司为H客户提供手机、可穿戴、NB和PAD中高端显示模组产品。公司已与众多手机品牌客户建立了长期、稳定的深",
+   "entities": [
+    {
+     "name": "华为",
+     "conf": 0.9
+    }
+   ],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:53:45+08:00",
+   "first_fetch": "2026-12-01T08:55:00+08:00",
+   "last_update": "2026-12-01T08:53:45+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249154",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:53:45+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249154"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007785",
+   "event_type": "company",
+   "type_conf": 0.7,
+   "summary": "【花旗称康方生物肿瘤药物依沃西临床数据好于预期】康方生物股价周二或有异动，隔夜公司合作伙伴Summit股价在美股大涨92%。花旗发布的研报称，康方生物海外合作伙伴Summit Therapeutics发布的肿瘤药物依沃西临床试验疗效表现好于",
+   "entities": [
+    {
+     "name": "花旗",
+     "conf": 0.9
+    }
+   ],
+   "countries": [
+    {
+     "name": "中国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:53:42+08:00",
+   "first_fetch": "2026-12-01T08:55:00+08:00",
+   "last_update": "2026-12-01T08:53:42+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "official": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249153",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:53:42+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249153"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007786",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "日本味之素将于2月1日上调家庭冷冻食品价格6%至15%。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "日本",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:52:25+08:00",
+   "first_fetch": "2026-12-01T08:55:00+08:00",
+   "last_update": "2026-12-01T08:52:25+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249144",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:52:25+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249144"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007787",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "【上海今起在全市商圈开展促消费活动，聚焦服装鞋帽、化妆品两大类】上海市商务委透露，2026年12月1日-2027年2月28日，上海将在全市开展“乐购上海·妆点新春”商圈促消费活动，聚焦服装鞋帽针纺织品、化妆品两大重点消费品类，通过消费立减、",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:52:04+08:00",
+   "first_fetch": "2026-12-01T08:55:00+08:00",
+   "last_update": "2026-12-01T08:52:04+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249139",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:52:04+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249139"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007788",
+   "event_type": "tech",
+   "type_conf": 0.9,
+   "summary": "【百川智能Baichuan-M4接入山东省级医疗AI平台，与国家超算济南中心签署战略合作】百川智能与国家超级计算济南中心近日在济南签署战略合作协议。根据协议，百川医疗增强大模型Baichuan-M4依托济南超算算力完成省级私有化部署，正式接",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "算力",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-01T08:51:09+08:00",
+   "first_fetch": "2026-12-01T08:55:00+08:00",
+   "last_update": "2026-12-01T08:51:09+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5249133",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-01T08:51:09+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5249133"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007789",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "“不让上班我也上班”：娃哈哈核心基地停工 商标博弈暗流涌动 【“不让上班我也上班”：娃哈哈核心基地停工 商标博弈暗流涌动】在娃哈哈集团工作30多年的徐丽（化名），在11月13日接到下沙基地停工的消息后，依然每天去厂区打卡拍照，“不让上班我也",
+   "entities": [
+    {
+     "name": "娃哈哈",
+     "conf": 0.9
+    }
+   ],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:50:41+08:00",
+   "first_fetch": "2026-12-01T08:55:00+08:00",
+   "last_update": "2026-12-01T08:50:41+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202611303943226841",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:50:41+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202611303943226841"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_007790",
+   "event_type": "company",
+   "type_conf": 0.7,
+   "summary": "两市融资余额增加569.83亿元 【两市融资余额增加569.83亿元】截至11月30日，上交所融资余额报11357.98亿元，较前一交易日增加296.11亿元；深交所融资余额报10282.96亿元，较前一交易日增加273.72亿元；两市合计",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-01T08:47:36+08:00",
+   "first_fetch": "2026-12-01T08:55:00+08:00",
+   "last_update": "2026-12-01T08:47:36+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013943640850",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-01T08:47:36+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013943640850"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  }
+ ]
+}
