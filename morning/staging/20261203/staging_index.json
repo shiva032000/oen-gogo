@@ -1,13 +1,28 @@
 {
  "staging_date": "20261203",
- "updated_at": "2026-12-02T10:45:05+08:00",
+ "updated_at": "2026-12-02T11:07:38+08:00",
  "shard_size": 200,
- "news_total": 0,
- "news_piece_count": 0,
- "event_piece_count": 0,
+ "news_total": 200,
+ "news_piece_count": 1,
+ "event_piece_count": 1,
  "pieces": {
-  "news": [],
-  "events": []
+  "news": [
+   {
+    "path": "news/sina_001.json",
+    "source": "sina",
+    "seq": 1,
+    "sha256": "fa02376342ceb771d08637cf3a71d7e6085cad3ee1cfc75c847a9db7dd0b8860",
+    "count": 200
+   }
+  ],
+  "events": [
+   {
+    "path": "events/event_001.json",
+    "seq": 1,
+    "sha256": "40dfa0f630dbb2584e5e8051f22159935f8d2d10c37f461f4176d12fe55ac7bc",
+    "count": 200
+   }
+  ]
  },
  "note": "staging 仅传输缓冲与盘中辅助读取；正式报告以 reports/ 与 latest.json 为准；同一 event_id 以最高 version 为准，version 最高且 status=removed 表示事件已并入他事件或撤销。"
 }
