@@ -1,6 +1,23 @@
 {
  "reports": [
   {
+   "report_date": "20261202",
+   "generated_at": "2026-12-02T09:46:33+08:00",
+   "published_at": "2026-12-02T10:31:57+08:00",
+   "zip_url": "https://raw.githubusercontent.com/shiva032000/oen-gogo/main/morning/reports/20261202/ashare_morning_20261202.zip",
+   "manifest_url": "https://raw.githubusercontent.com/shiva032000/oen-gogo/main/morning/reports/20261202/manifest.json",
+   "zip_url_api": "https://api.github.com/repos/shiva032000/oen-gogo/contents/morning/reports/20261202/ashare_morning_20261202.zip",
+   "cloud_urls": {
+    "morning_brief": "https://raw.githubusercontent.com/shiva032000/oen-gogo/main/morning/reports/20261202/cloud/morning_brief.md",
+    "news_index": "https://raw.githubusercontent.com/shiva032000/oen-gogo/main/morning/reports/20261202/cloud/news_index.json",
+    "event_index": "https://raw.githubusercontent.com/shiva032000/oen-gogo/main/morning/reports/20261202/cloud/event_index.json"
+   },
+   "sha256": "dd178015550f411908fc1a0ef4278ba0a8e23f041b570ab06b5ce72fc6759401",
+   "news_count": 5354,
+   "event_count": 4830,
+   "status": "ok"
+  },
+  {
    "report_date": "20261201",
    "generated_at": "2026-12-01T09:26:50+08:00",
    "published_at": "2026-12-01T10:15:23+08:00",
@@ -52,5 +69,5 @@
    "status": "ok"
   }
  ],
- "updated_at": "2026-12-01T10:15:23+08:00"
+ "updated_at": "2026-12-02T10:31:57+08:00"
 }
