@@ -1,0 +1,1137 @@
+{
+ "count": 30,
+ "event_range": [
+  "ev_012562",
+  "ev_012591"
+ ],
+ "events": [
+  {
+   "event_id": "ev_012562",
+   "event_type": "policy",
+   "type_conf": 0.7,
+   "summary": "欢迎进入链接网页右侧下载本周财经数据与事件精美周历壁纸：今日将公布美国11月ADP就业人数，欧洲央行行长拉加德将发表讲话。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "美国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-02T08:37:32+08:00",
+   "first_fetch": "2026-12-02T08:45:00+08:00",
+   "last_update": "2026-12-02T08:37:32+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "official": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261202083732442800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-02T08:37:32+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261202083732442800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_012563",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "日本东证指数上涨1%，至3944.26点。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "日本",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-02T08:49:28+08:00",
+   "first_fetch": "2026-12-02T08:50:00+08:00",
+   "last_update": "2026-12-02T08:49:28+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5251986",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-02T08:49:28+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5251986"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_012564",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "【日本财务大臣：如有必要已准备好在外汇市场采取果断行动】日本财务大臣片山皋月周三表示，日本在必要时准备在外汇市场采取“果断行动”的立场没有改变。她在日元兑美元汇率走弱至161附近时向记者发表了上述言论。",
+   "entities": [],
+   "countries": [
+    {
+     "name": "日本",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-02T08:48:40+08:00",
+   "first_fetch": "2026-12-02T08:50:00+08:00",
+   "last_update": "2026-12-02T08:48:40+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5251985",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-02T08:48:40+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5251985"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_012565",
+   "event_type": "company",
+   "type_conf": 0.7,
+   "summary": "【两市融资余额增加155.32亿元】截至12月1日，上交所融资余额报11433.36亿元，较前一交易日增加75.38亿元；深交所融资余额报10362.9亿元，较前一交易日增加79.94亿元；两市合计21796.26亿元，较前一交易日增加15",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-02T08:48:20+08:00",
+   "first_fetch": "2026-12-02T08:50:00+08:00",
+   "last_update": "2026-12-02T08:48:20+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5251984",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-02T08:48:20+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5251984"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_012566",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "【北方气温波动南方暖热持续 后天起中东部大范围雨雪来袭】今明两天（12月2日至3日），新疆和东北地区部分地区有较强降雪，西南地区东部、江南、华南降雨频繁，后天起中东部大范围雨雪天气过程上线。受冷空气影响，北方气温多波动，周末还可能大范围创下",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-02T08:48:08+08:00",
+   "first_fetch": "2026-12-02T08:50:00+08:00",
+   "last_update": "2026-12-02T08:48:08+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5251983",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-02T08:48:08+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5251983"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_012567",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "【力芯微推出高性能音频隔离开关ET3550】据力芯微消息，公司推出了专门为智能穿戴设备和便携式设备而设计的，低功耗、低失真的音频隔离开关ET3550。ET3550是一款4PST的耗尽型音频隔离开关，具有超低导通内阻（0.4Ω），以及优异的通",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-02T08:47:51+08:00",
+   "first_fetch": "2026-12-02T08:50:00+08:00",
+   "last_update": "2026-12-02T08:47:51+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5251982",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-02T08:47:51+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5251982"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_012568",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "【利比亚一军机坠毁 机上人员遇难 】据利比亚媒体报道，一架军用运输机1日在该国东部城市贝达附近的阿卜拉克空军基地降落时坠毁，机上人员不幸遇难。据报道，这架飞机当时正执行境内运输任务，事发时天气恶劣。目前尚不清楚遇难人数及坠机具体原因。",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-02T08:47:48+08:00",
+   "first_fetch": "2026-12-02T08:50:00+08:00",
+   "last_update": "2026-12-02T08:47:48+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5251981",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-02T08:47:48+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5251981"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_012569",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "【但斌发文悼念巴菲特：他的思想不会离开】12月2日，东方港湾创始人但斌发文悼念巴菲特。“人这一辈子，能像他这样，把简单的道理坚持到底，活得朴素、走得从容，已经是一种圆满。他走了，但奥马哈那栋普通的房子还在，那些致股东信还在，他讲过的话还在。",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-02T08:46:31+08:00",
+   "first_fetch": "2026-12-02T08:50:00+08:00",
+   "last_update": "2026-12-02T08:46:31+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5251980",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-02T08:46:31+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5251980"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_012570",
+   "event_type": "macro",
+   "type_conf": 0.9,
+   "summary": "麦格理：澳大利亚利率似乎越来越可能已经见顶。9月份消费者物价同比上涨4.3%，高于8月份4.0%的涨幅。这令判断利率周期顶部变得复杂。但就业正在走弱，而且尽管11月份利率上调至4.85%，澳大利亚债券收益率仍下跌。我们认为澳大利亚央行将在1",
+   "entities": [],
+   "countries": [
+    {
+     "name": "澳大利亚",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "期货",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-02T08:46:09+08:00",
+   "first_fetch": "2026-12-02T08:50:00+08:00",
+   "last_update": "2026-12-02T08:46:09+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "official": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5251979",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-02T08:46:09+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5251979"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_012571",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "香港特区政府：将于2028年以人民币支付东江水费 【香港特区政府：将于2028年以人民币支付东江水费】目前，香港特区政府正持续拓宽人民币在政府开支中的应用场景。12月1日，香港特区政府发展局向特区立法会发展事务委员会提交资料文件，简介202",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-02T08:48:17+08:00",
+   "first_fetch": "2026-12-02T08:50:00+08:00",
+   "last_update": "2026-12-02T08:48:17+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612023944587266",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-02T08:48:17+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612023944587266"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_012572",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "加班猝死后无法认定工伤？工伤认定不能一刀切 【加班猝死后无法认定工伤？工伤认定不能一刀切】加班猝死，到底算不算工伤？近日，“看看新闻”报道中的几起案例，把这个问题推到了公众面前。",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-02T08:47:00+08:00",
+   "first_fetch": "2026-12-02T08:50:00+08:00",
+   "last_update": "2026-12-02T08:47:00+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013944469468",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-02T08:47:00+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013944469468"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_012573",
+   "event_type": "tech",
+   "type_conf": 0.8,
+   "summary": "欧盟AI内容强制“打标”今起生效 未标记最高罚全球营收3% 【欧盟AI内容强制“打标”今起生效 未标记最高罚全球营收3%】据欧盟委员会AI法案服务台及法案官方文本，当地时间12月2日零时，欧盟《人工智能法案》的两项关键时间节点正式生效：今年",
+   "entities": [],
+   "countries": [
+    {
+     "name": "欧盟",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-02T08:46:06+08:00",
+   "first_fetch": "2026-12-02T08:50:00+08:00",
+   "last_update": "2026-12-02T08:46:06+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612023944895519",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-02T08:46:06+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612023944895519"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_012574",
+   "event_type": "tech",
+   "type_conf": 0.7,
+   "summary": "国产中端机“压力大” 但内外部环境出现新变化 【国产中端机“压力大” 但内外部环境出现新变化】一方面，随着手机配置的硬件性能趋于完备，手机厂商需要进一步挖掘产品体验创新的空间；另一方面，今年以来存储芯片、SoC芯片（系统级芯片）持续涨价，也",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "存储",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-02T08:44:00+08:00",
+   "first_fetch": "2026-12-02T08:50:00+08:00",
+   "last_update": "2026-12-02T08:44:00+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612013944088562",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-02T08:44:00+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612013944088562"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_012575",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "美国参议院银行委员会主席：准备强制美国商务部长卢特尼克就英伟达(NVDA.O)事件作证。",
+   "entities": [
+    {
+     "name": "英伟达",
+     "conf": 0.9
+    }
+   ],
+   "countries": [
+    {
+     "name": "美国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "银行",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-02T08:49:07+08:00",
+   "first_fetch": "2026-12-02T08:50:00+08:00",
+   "last_update": "2026-12-02T08:49:07+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261202084907718800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-02T08:49:07+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261202084907718800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_012576",
+   "event_type": "company",
+   "type_conf": 0.7,
+   "summary": "【两市融资余额增加155.32亿元】金十数据12月2日讯，截至12月1日，上交所融资余额报11433.36亿元，较前一交易日增加75.38亿元；深交所融资余额报10362.9亿元，较前一交易日增加79.94亿元；两市合计21796.26亿元",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-02T08:47:33+08:00",
+   "first_fetch": "2026-12-02T08:50:00+08:00",
+   "last_update": "2026-12-02T08:47:33+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261202084733777800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-02T08:47:33+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261202084733777800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_012577",
+   "event_type": "tech",
+   "type_conf": 0.7,
+   "summary": "【抄底资金重新涌入美股，VIX恐慌指数持续回落】金十数据12月2日讯，随着抄底投资者持续涌入美国股市，同时人工智能投资乐观情绪全面回暖，恐慌指数VIX进一步下跌近3点，降至19点上方。这是该指数自11月12日以来的最低收盘水平。投资者正在大",
+   "entities": [],
+   "countries": [
+    {
+     "name": "美国",
+     "conf": 0.9
+    }
+   ],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-02T08:46:03+08:00",
+   "first_fetch": "2026-12-02T08:50:00+08:00",
+   "last_update": "2026-12-02T08:46:03+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "jin10:20261202084603578800",
+     "relation": "original",
+     "in_window": true,
+     "source": "jin10",
+     "publish_time": "2026-12-02T08:46:03+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "jin10:20261202084603578800"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_012578",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "力芯微推出高性能音频隔离开关ET3550 据力芯微消息，公司推出了专门为智能穿戴设备和便携式设备而设计的，低功耗、低失真的音频隔离开关ET3550。ET3550是一款4PST的耗尽型音频隔离开关，具有超低导通内阻（0.4Ω），以及优异的通道",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-02T08:47:46+08:00",
+   "first_fetch": "2026-12-02T08:50:01+08:00",
+   "last_update": "2026-12-02T08:47:46+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "ths:5802505",
+     "relation": "original",
+     "in_window": true,
+     "source": "ths",
+     "publish_time": "2026-12-02T08:47:46+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "ths:5802505"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_012579",
+   "event_type": "company",
+   "type_conf": 0.7,
+   "summary": "两市融资余额较上日增加155.31亿元 截至12月1日，上交所融资余额报11433.36亿元，较前一交易日增加75.38亿元；深交所融资余额报10362.90亿元，较前一交易日增加79.93亿元；两市合计21796.26亿元，较前一交易日增",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-02T08:47:04+08:00",
+   "first_fetch": "2026-12-02T08:50:01+08:00",
+   "last_update": "2026-12-02T08:47:04+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "ths:5802503",
+     "relation": "original",
+     "in_window": true,
+     "source": "ths",
+     "publish_time": "2026-12-02T08:47:04+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "ths:5802503"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_012580",
+   "event_type": "tech",
+   "type_conf": 0.9,
+   "summary": "OpenAI正洽谈将其“JALAPEÑO”人工智能芯片部署于SB能源数据中心。",
+   "entities": [
+    {
+     "name": "OpenAI",
+     "conf": 0.9
+    }
+   ],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-02T08:54:22+08:00",
+   "first_fetch": "2026-12-02T08:55:01+08:00",
+   "last_update": "2026-12-02T08:54:22+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5251990",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-02T08:54:22+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5251990"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_012581",
+   "event_type": "tech",
+   "type_conf": 0.9,
+   "summary": "据The Information报道，OpenAI正讨论在SB能源数据中心部署300兆瓦的Jalapeño芯片。",
+   "entities": [
+    {
+     "name": "OpenAI",
+     "conf": 0.9
+    }
+   ],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-02T08:54:07+08:00",
+   "first_fetch": "2026-12-02T08:55:01+08:00",
+   "last_update": "2026-12-02T08:54:07+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5251989",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-02T08:54:07+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5251989"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_012582",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "【新宙邦、宇新股份合资成立电子材料新公司】企查查APP显示，近日，惠州新宇邦电子材料有限公司成立，经营范围包含：电子专用材料研发；电子专用材料制造；电子专用材料销售；新材料技术研发等。企查查股权穿透显示，该公司由新宙邦、宇新股份共同持股。",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-02T08:53:34+08:00",
+   "first_fetch": "2026-12-02T08:55:01+08:00",
+   "last_update": "2026-12-02T08:53:34+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5251988",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-02T08:53:34+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5251988"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_012583",
+   "event_type": "company",
+   "type_conf": 0.8,
+   "summary": "【邵阳液压：购买资产并募资事项获深交所审核通过】邵阳液压(301079)12月2日早间公告，公司拟发行股份及支付现金向凌俊、邓红新等33名股东购买重庆新承航锐科技股份有限公司（简称“新承航锐”）100%股份并募集配套资金。本次交易获得深圳证",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-02T08:52:46+08:00",
+   "first_fetch": "2026-12-02T08:55:01+08:00",
+   "last_update": "2026-12-02T08:52:46+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "official": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "sina:5251987",
+     "relation": "original",
+     "in_window": true,
+     "source": "sina",
+     "publish_time": "2026-12-02T08:52:46+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "sina:5251987"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_012584",
+   "event_type": "tech",
+   "type_conf": 0.8,
+   "summary": "从汽车到医疗器械领域 十余家产业资本押注智元机器人 【从汽车到医疗器械领域 十余家产业资本押注智元机器人】12月1日，智元机器人称近期已经完成新一轮融资，融资规模达数十亿元，公司最新估值已超过600亿元。通过新一轮融资，智元的股东阵容进一步",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [
+    {
+     "name": "汽车",
+     "conf": 0.9
+    },
+    {
+     "name": "机器人",
+     "conf": 0.9
+    },
+    {
+     "name": "基金",
+     "conf": 0.9
+    }
+   ],
+   "first_publish": "2026-12-02T08:53:54+08:00",
+   "first_fetch": "2026-12-02T08:55:01+08:00",
+   "last_update": "2026-12-02T08:53:54+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "institution": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612023944811463",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-02T08:53:54+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612023944811463"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_012585",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "新宙邦、宇新股份合资成立电子材料新公司 【新宙邦、宇新股份合资成立电子材料新公司】企查查APP显示，近日，惠州新宇邦电子材料有限公司成立，经营范围包含：电子专用材料研发；电子专用材料制造；电子专用材料销售；新材料技术研发等。企查查股权穿透显",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-02T08:50:34+08:00",
+   "first_fetch": "2026-12-02T08:55:01+08:00",
+   "last_update": "2026-12-02T08:50:34+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612023944899076",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-02T08:50:34+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612023944899076"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_012586",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "北方气温波动南方暖热持续 后天起中东部大范围雨雪来袭 【北方气温波动南方暖热持续 后天起中东部大范围雨雪来袭】据央视新闻，今明两天（12月2日至3日），新疆和东北地区部分地区有较强降雪，西南地区东部、江南、华南降雨频繁，后天起中东部大范围雨",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-02T08:50:07+08:00",
+   "first_fetch": "2026-12-02T08:55:01+08:00",
+   "last_update": "2026-12-02T08:50:07+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612023944898669",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-02T08:50:07+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612023944898669"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_012587",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "山姆开始卖奶茶了 9.9元一杯 【山姆开始卖奶茶了 9.9元一杯】山姆开始卖奶茶了，9.9元一杯。消息一出，外界的关注接踵而至。12月1日记者注意到，多家山姆门店的餐吧小程序里，出现了一款名为“MM茉莉鲜乳茶”的新品。据介绍，该产品“每日原",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-02T08:49:20+08:00",
+   "first_fetch": "2026-12-02T08:55:01+08:00",
+   "last_update": "2026-12-02T08:49:20+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612023944566824",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-02T08:49:20+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612023944566824"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_012588",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "四川成渝等成立企管咨询企业 出资额150亿 【四川成渝等成立企管咨询企业 出资额150亿】企查查APP显示，近日，四川蜀兴远达企业管理咨询合伙企业（有限合伙）成立，出资额150亿元，经营范围包含：企业管理咨询；企业管理。企查查股权穿透显示，",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-02T08:49:14+08:00",
+   "first_fetch": "2026-12-02T08:55:01+08:00",
+   "last_update": "2026-12-02T08:49:14+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612023944898811",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-02T08:49:14+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612023944898811"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_012589",
+   "event_type": "company",
+   "type_conf": 0.7,
+   "summary": "两市融资余额增加155.32亿元 【两市融资余额增加155.32亿元】截至12月1日，上交所融资余额报11433.36亿元，较前一交易日增加75.38亿元；深交所融资余额报10362.9亿元，较前一交易日增加79.94亿元；两市合计2179",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-02T08:48:03+08:00",
+   "first_fetch": "2026-12-02T08:55:01+08:00",
+   "last_update": "2026-12-02T08:48:03+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612023944898546",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-02T08:48:03+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612023944898546"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_012590",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "力芯微推出高性能音频隔离开关ET3550 【力芯微推出高性能音频隔离开关ET3550】据力芯微消息，公司推出了专门为智能穿戴设备和便携式设备而设计的，低功耗、低失真的音频隔离开关ET3550。ET3550是一款4PST的耗尽型音频隔离开关，",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-02T08:47:00+08:00",
+   "first_fetch": "2026-12-02T08:55:01+08:00",
+   "last_update": "2026-12-02T08:47:00+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "em:202612023944898766",
+     "relation": "original",
+     "in_window": true,
+     "source": "em",
+     "publish_time": "2026-12-02T08:47:00+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "em:202612023944898766"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  },
+  {
+   "event_id": "ev_012591",
+   "event_type": "unknown",
+   "type_conf": 0.3,
+   "summary": "新宙邦、宇新股份合资成立电子材料新公司 企查查APP显示，近日，惠州新宇邦电子材料有限公司成立，经营范围包含：电子专用材料研发；电子专用材料制造；电子专用材料销售；新材料技术研发等。企查查股权穿透显示，该公司由新宙邦、宇新股份共同持股。(人",
+   "entities": [],
+   "countries": [],
+   "industries": [],
+   "commodities": [],
+   "first_publish": "2026-12-02T08:53:57+08:00",
+   "first_fetch": "2026-12-02T08:55:02+08:00",
+   "last_update": "2026-12-02T08:53:57+08:00",
+   "source_cross_check": "single_source",
+   "fact_verification": "not_verified",
+   "contains_rumor": false,
+   "source_types": {
+    "media": 1
+   },
+   "repost_count": 0,
+   "update_count": 0,
+   "related_news": [
+    {
+     "news_id": "ths:5802525",
+     "relation": "original",
+     "in_window": true,
+     "source": "ths",
+     "publish_time": "2026-12-02T08:53:57+08:00"
+    }
+   ],
+   "related_news_ids": [
+    "ths:5802525"
+   ],
+   "out_of_window_related": 0,
+   "analyzer_version": "rule-v1"
+  }
+ ]
+}
