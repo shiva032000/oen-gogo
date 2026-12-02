@@ -1,10 +1,10 @@
 {
  "staging_date": "20261203",
- "updated_at": "2026-12-02T12:15:03+08:00",
+ "updated_at": "2026-12-02T12:21:25+08:00",
  "shard_size": 200,
  "news_total": 200,
  "news_piece_count": 1,
- "event_piece_count": 1,
+ "event_piece_count": 2,
  "pieces": {
   "news": [
    {
@@ -20,6 +20,12 @@
     "path": "events/event_001.json",
     "seq": 1,
     "sha256": "40dfa0f630dbb2584e5e8051f22159935f8d2d10c37f461f4176d12fe55ac7bc",
+    "count": 200
+   },
+   {
+    "path": "events/event_002.json",
+    "seq": 2,
+    "sha256": "9afa9c77d294b6a3d2adb2f7aec4d16c136149bc8475bc5445d1f8e17ea0d0f9",
     "count": 200
    }
   ]
