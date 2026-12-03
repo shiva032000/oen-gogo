@@ -1,0 +1,6549 @@
+{
+ "source": "jin10",
+ "count": 200,
+ "time_range": [
+  "2026-12-03T00:18:25+08:00",
+  "2026-12-03T08:25:31+08:00"
+ ],
+ "items": [
+  {
+   "id": "jin10:20261203001825846800",
+   "source": "jin10",
+   "title": "",
+   "content": "北约秘书长吕特：俄罗斯目前未参与和平进程。",
+   "publish_time": "2026-12-03T00:18:25+08:00",
+   "fetch_time": "2026-12-03T00:20:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203001825846800",
+    "time": "2026-12-03 00:18:25",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "北约秘书长吕特：俄罗斯目前未参与和平进程。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203001921571800",
+   "source": "jin10",
+   "title": "",
+   "content": "沙特民防部门：沙特阿拉伯吉赞和海米斯穆谢特发生爆炸。",
+   "publish_time": "2026-12-03T00:19:21+08:00",
+   "fetch_time": "2026-12-03T00:20:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203001921571800",
+    "time": "2026-12-03 00:19:21",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "沙特民防部门：沙特阿拉伯吉赞和海米斯穆谢特发生爆炸。",
+     "vip_level": 0,
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203002135533800",
+   "source": "jin10",
+   "title": "",
+   "content": "北约秘书长吕特：我认为人们不必担心第三次世界大战，因为这正是我们拥有北约的原因。我们捍卫我们的生活方式，这不仅是为了生存，也是为了保持自由。",
+   "publish_time": "2026-12-03T00:21:35+08:00",
+   "fetch_time": "2026-12-03T00:25:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203002135533800",
+    "time": "2026-12-03 00:21:35",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "北约秘书长吕特：我认为人们不必担心第三次世界大战，因为这正是我们拥有北约的原因。我们捍卫我们的生活方式，这不仅是为了生存，也是为了保持自由。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203002823358800",
+   "source": "jin10",
+   "title": "",
+   "content": "英国能源安全与净零排放大臣米利班德：今天基辅出现的惨状令人震惊，再次令人痛苦地意识到，普京每天都在对乌克兰民众的住宅和城市发动持续不断的袭击。俄罗斯的行动不会动摇我们的决心。我们与德国站在一起，并坚定支持乌克兰，直到乌克兰取得胜利。",
+   "publish_time": "2026-12-03T00:28:23+08:00",
+   "fetch_time": "2026-12-03T00:30:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203002823358800",
+    "time": "2026-12-03 00:28:23",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "英国能源安全与净零排放大臣米利班德：今天基辅出现的惨状令人震惊，再次令人痛苦地意识到，普京每天都在对乌克兰民众的住宅和城市发动持续不断的袭击。俄罗斯的行动不会动摇我们的决心。我们与德国站在一起，并坚定支持乌克兰，直到乌克兰取得胜利。",
+     "source_link": "",
+     "exclusive_to": [
+      "plus"
+     ]
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     9,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203002921419800",
+   "source": "jin10",
+   "title": "",
+   "content": "基辅市长：基辅受伤人数已增至47人，目前有26名伤者在市属医院住院治疗。",
+   "publish_time": "2026-12-03T00:29:21+08:00",
+   "fetch_time": "2026-12-03T00:30:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203002921419800",
+    "time": "2026-12-03 00:29:21",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "基辅市长：基辅受伤人数已增至47人，目前有26名伤者在市属医院住院治疗。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203003020770800",
+   "source": "jin10",
+   "title": "",
+   "content": "美国总统特朗普：美国商务部长卢特尼克想作证，他会表现良好。",
+   "publish_time": "2026-12-03T00:30:20+08:00",
+   "fetch_time": "2026-12-03T00:35:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203003020770800",
+    "time": "2026-12-03 00:30:20",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "美国总统特朗普：美国商务部长卢特尼克想作证，他会表现良好。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203003117646800",
+   "source": "jin10",
+   "title": "",
+   "content": "美国总统特朗普：市场一直在上涨，我们所做的一切堪称非凡。",
+   "publish_time": "2026-12-03T00:31:17+08:00",
+   "fetch_time": "2026-12-03T00:35:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203003117646800",
+    "time": "2026-12-03 00:31:17",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "美国总统特朗普：市场一直在上涨，我们所做的一切堪称非凡。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203003245750800",
+   "source": "jin10",
+   "title": "",
+   "content": "美国至12月2日4个月国债竞拍-得标利率 4.315%，前值4.25%。",
+   "publish_time": "2026-12-03T00:32:45+08:00",
+   "fetch_time": "2026-12-03T00:35:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203003245750800",
+    "time": "2026-12-03 00:32:45",
+    "type": 0,
+    "data": {
+     "content": "美国至12月2日4个月国债竞拍-得标利率 4.315%，前值4.25%。",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": null,
+    "channel": [
+     1,
+     3
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203003253246800",
+   "source": "jin10",
+   "title": "",
+   "content": "美国至12月2日4个月国债竞拍-得标利率配置百分比 35.43%，前值34.91%。",
+   "publish_time": "2026-12-03T00:32:53+08:00",
+   "fetch_time": "2026-12-03T00:35:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203003253246800",
+    "time": "2026-12-03 00:32:53",
+    "type": 0,
+    "data": {
+     "content": "美国至12月2日4个月国债竞拍-得标利率配置百分比 35.43%，前值34.91%。",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": null,
+    "channel": [
+     1,
+     3
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203003258149800",
+   "source": "jin10",
+   "title": "",
+   "content": "美国至12月2日4个月国债竞拍-投标倍数 2.9，前值3.01。",
+   "publish_time": "2026-12-03T00:32:58+08:00",
+   "fetch_time": "2026-12-03T00:35:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203003258149800",
+    "time": "2026-12-03 00:32:58",
+    "type": 0,
+    "data": {
+     "content": "美国至12月2日4个月国债竞拍-投标倍数 2.9，前值3.01。",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": null,
+    "channel": [
+     1,
+     3
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203003424860800",
+   "source": "jin10",
+   "title": "",
+   "content": "美国总统特朗普：俄罗斯将参加二十国集团峰会。",
+   "publish_time": "2026-12-03T00:34:24+08:00",
+   "fetch_time": "2026-12-03T00:35:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203003424860800",
+    "time": "2026-12-03 00:34:24",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "美国总统特朗普：俄罗斯将参加二十国集团峰会。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203003446917800",
+   "source": "jin10",
+   "title": "",
+   "content": "美国总统特朗普：但不确定俄罗斯总统普京是否会来。",
+   "publish_time": "2026-12-03T00:34:46+08:00",
+   "fetch_time": "2026-12-03T00:35:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203003446917800",
+    "time": "2026-12-03 00:34:46",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "美国总统特朗普：但不确定俄罗斯总统普京是否会来。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203003614019800",
+   "source": "jin10",
+   "title": "以色列拆除约旦河西岸8处“非法定居点”",
+   "content": "【以色列拆除约旦河西岸8处“非法定居点”】金十数据12月3日讯，以色列国防军、以国家安全总局（辛贝特）和以警方2日发表联合声明称，对约旦河西岸的8处“非法定居点”开展行动。有以方消息称这8处定居点均被“拆除”。",
+   "publish_time": "2026-12-03T00:36:14+08:00",
+   "fetch_time": "2026-12-03T00:40:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203003614019800",
+    "time": "2026-12-03 00:36:14",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "央视",
+     "content": "【以色列拆除约旦河西岸8处“非法定居点”】金十数据12月3日讯，以色列国防军、以国家安全总局（辛贝特）和以警方2日发表联合声明称，对约旦河西岸的8处“非法定居点”开展行动。有以方消息称这8处定居点均被“拆除”。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203003628891800",
+   "source": "jin10",
+   "title": "",
+   "content": "冈比亚总统巴罗承诺若连任将重启推动新宪法进程。",
+   "publish_time": "2026-12-03T00:36:28+08:00",
+   "fetch_time": "2026-12-03T00:40:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203003628891800",
+    "time": "2026-12-03 00:36:28",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "冈比亚总统巴罗承诺若连任将重启推动新宪法进程。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203010501193800",
+   "source": "jin10",
+   "title": "",
+   "content": "德国DAX30指数12月2日（周三）收盘上涨256.67点，涨幅1.00%，报25815.47点； 英国富时100指数12月2日（周三）收盘上涨138.71点，涨幅1.29%，报10924.10点； 法国CAC40指数12月2日（周三）收盘上涨141.40点，涨幅1.72%，报8,359.09点； 欧洲斯托克50指数12月2日（周三）收盘上涨75.39点，涨幅1.23%，报6,212.75点； 西班牙IBEX35指数12月2日（周三）收盘上涨177.80点，涨幅0.91%，报19,647.10点； 意大利富时MIB指数12月2日（周三）收盘下跌491.74点，涨幅0.98%，报50,428.15点。",
+   "publish_time": "2026-12-03T00:43:47+08:00",
+   "fetch_time": "2026-12-03T01:10:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203010501193800",
+    "time": "2026-12-03 00:43:47",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "德国DAX30指数12月2日（周三）收盘上涨256.67点，涨幅1.00%，报25815.47点；<br/>英国富时100指数12月2日（周三）收盘上涨138.71点，涨幅1.29%，报10924.10点；<br/>法国CAC40指数12月2日（周三）收盘上涨141.40点，涨幅1.72%，报8,359.09点；<br/>欧洲斯托克50指数12月2日（周三）收盘上涨75.39点，涨幅1.23%，报6,212.75点；<br/>西班牙IBEX35指数12月2日（周三）收盘上涨177.80点，涨幅0.91%，报19,647.10点；<br/>意大利富时MIB指数12月2日（周三）收盘下跌491.74点，涨幅0.98%，报50,428.15点。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203004535157800",
+   "source": "jin10",
+   "title": "",
+   "content": "据The Information：英伟达(NVDA.O)一直在开发一种可容纳256颗RTX Pro 5500芯片的专用服务器，但近期已告知部分供应商该项目暂停。",
+   "publish_time": "2026-12-03T00:45:35+08:00",
+   "fetch_time": "2026-12-03T00:50:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203004535157800",
+    "time": "2026-12-03 00:45:35",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "据The Information：英伟达(NVDA.O)一直在开发一种可容纳256颗RTX Pro 5500芯片的专用服务器，但近期已告知部分供应商该项目暂停。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203004831039800",
+   "source": "jin10",
+   "title": "",
+   "content": "美国参议院一致通过法案，强制公布更多爱泼斯坦案文件，并送交总统签署。",
+   "publish_time": "2026-12-03T00:48:31+08:00",
+   "fetch_time": "2026-12-03T00:50:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203004831039800",
+    "time": "2026-12-03 00:48:31",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "美国参议院一致通过法案，强制公布更多爱泼斯坦案文件，并送交总统签署。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203004944377800",
+   "source": "jin10",
+   "title": "",
+   "content": "英国警方：两人因涉嫌违反《国家安全法》相关规定被捕，案件涉及伊朗。",
+   "publish_time": "2026-12-03T00:49:44+08:00",
+   "fetch_time": "2026-12-03T00:50:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203004944377800",
+    "time": "2026-12-03 00:49:44",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "英国警方：两人因涉嫌违反《国家安全法》相关规定被捕，案件涉及伊朗。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203004951584800",
+   "source": "jin10",
+   "title": "",
+   "content": "英国警方：此次逮捕行动与其他近期国家安全调查无关，包括费尔福德皇家空军基地相关调查。",
+   "publish_time": "2026-12-03T00:49:51+08:00",
+   "fetch_time": "2026-12-03T00:50:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203004951584800",
+    "time": "2026-12-03 00:49:51",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "英国警方：此次逮捕行动与其他近期国家安全调查无关，包括费尔福德皇家空军基地相关调查。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203005146397800",
+   "source": "jin10",
+   "title": "",
+   "content": "美国交通部长达菲：特朗普政府将在年底前敲定航空公司家庭座位规则。",
+   "publish_time": "2026-12-03T00:51:46+08:00",
+   "fetch_time": "2026-12-03T00:55:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203005146397800",
+    "time": "2026-12-03 00:51:46",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "美国交通部长达菲：特朗普政府将在年底前敲定航空公司家庭座位规则。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203005644807800",
+   "source": "jin10",
+   "title": "",
+   "content": "英镑兑美元GBP/USD失守1.30，日内跌幅0.12%。",
+   "publish_time": "2026-12-03T00:56:44+08:00",
+   "fetch_time": "2026-12-03T01:00:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203005644807800",
+    "time": "2026-12-03 00:56:44",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "英镑兑美元GBP/USD失守1.30，日内跌幅0.12%。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     1
+    ],
+    "remark": [
+     {
+      "id": 49109291,
+      "type": "quotes",
+      "title": "英镑/美元",
+      "symbol": "GBPUSD.FXCM",
+      "content": "请升级APP后查看"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203010030626800",
+   "source": "jin10",
+   "title": "",
+   "content": "也门政府代表：我们始终坚持和平与对话的选择。胡塞武装的袭击波及也门的民用设施；塔伊兹因胡塞武装的围困和袭击面临灾难性人道主义局势；胡塞武装阻止各种形式的援助进入塔伊兹；必须立即全面解除对塔伊兹的封锁。同时，必须停止伊朗向胡塞武装走私的武器，我们要求伊朗对也门发生的一切承担全部责任。",
+   "publish_time": "2026-12-03T01:00:30+08:00",
+   "fetch_time": "2026-12-03T01:05:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203010030626800",
+    "time": "2026-12-03 01:00:30",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "也门政府代表：我们始终坚持和平与对话的选择。胡塞武装的袭击波及也门的民用设施；塔伊兹因胡塞武装的围困和袭击面临灾难性人道主义局势；胡塞武装阻止各种形式的援助进入塔伊兹；必须立即全面解除对塔伊兹的封锁。同时，必须停止伊朗向胡塞武装走私的武器，我们要求伊朗对也门发生的一切承担全部责任。",
+     "source_link": "",
+     "exclusive_to": [
+      "plus"
+     ]
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     9,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203010200819800",
+   "source": "jin10",
+   "title": "",
+   "content": "欧洲央行管委穆兰：建立真正的欧洲财政部早已迫在眉睫。",
+   "publish_time": "2026-12-03T01:02:00+08:00",
+   "fetch_time": "2026-12-03T01:05:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203010200819800",
+    "time": "2026-12-03 01:02:00",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "欧洲央行管委穆兰：建立真正的欧洲财政部早已迫在眉睫。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203010227113800",
+   "source": "jin10",
+   "title": "",
+   "content": "欧洲央行管委穆兰：支持欧盟联合举债用于项目建设。",
+   "publish_time": "2026-12-03T01:02:27+08:00",
+   "fetch_time": "2026-12-03T01:05:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203010227113800",
+    "time": "2026-12-03 01:02:27",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "欧洲央行管委穆兰：支持欧盟联合举债用于项目建设。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     1,
+     2,
+     3
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203010624003800",
+   "source": "jin10",
+   "title": "",
+   "content": "金十图示：2026年12月2日（周三）全球股市指数-欧洲市场",
+   "publish_time": "2026-12-03T01:06:24+08:00",
+   "fetch_time": "2026-12-03T01:10:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203010624003800",
+    "time": "2026-12-03 01:06:24",
+    "type": 0,
+    "data": {
+     "pic": "https://flash-scdn.jin10.com/01a237b7-c1e6-758d-a3e3-8a662986d426.jpg",
+     "title": "",
+     "source": "",
+     "content": "金十图示：2026年12月2日（周三）全球股市指数-欧洲市场",
+     "vip_level": 0,
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     1,
+     3
+    ],
+    "remark": [
+     {
+      "id": 75439117,
+      "pic": "https://flash-scdn.jin10.com/01a237b7-c1e6-758d-a3e3-8a662986d426.jpg",
+      "url": "https://miniprogram.jin10.com?path=/pages/redirect/redirect&attr_id=3&category=StockIndex_3&data=%5Bobject%20Object%5D&id=68606&type=1",
+      "icon": "https://cdn.jin10.com/assets/minipro/icons/longPic.png",
+      "name": "全球股市指数-欧洲市场",
+      "time": "2026-12-03 01:05:00",
+      "type": "miniProgram",
+      "thumb": "https://img.jin10.com/mp/2026/12/03/vy6nShlK3B2OHZixkLmoK.jpg",
+      "title": "",
+      "status": -1,
+      "attr_id": 3,
+      "secType": 1,
+      "category": "StockIndex_3",
+      "fantiPic": "https://flash-scdn.jin10.com/01a237b7-c1e6-758d-a3e3-8a662986d426.jpg",
+      "objectID": 68606,
+      "thumb_sm": "https://img.jin10.com/mp/2026/12/03/vy6nShlK3B2OHZixkLmoK.jpg/lite",
+      "category_name": "全球股市指数-欧洲市场"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203010858572800",
+   "source": "jin10",
+   "title": "",
+   "content": "据华尔街日报：星巴克(SBUX.O)对并购持开放态度，以扩大其业务范围。",
+   "publish_time": "2026-12-03T01:08:58+08:00",
+   "fetch_time": "2026-12-03T01:10:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203010858572800",
+    "time": "2026-12-03 01:08:58",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "据华尔街日报：星巴克(SBUX.O)对并购持开放态度，以扩大其业务范围。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203011054197800",
+   "source": "jin10",
+   "title": "美参议院通过法案 要求公开更多爱泼斯坦相关档案",
+   "content": "【美参议院通过法案 要求公开更多爱泼斯坦相关档案】金十数据12月3日讯，当地时间12月2日，美国参议院一致通过一项法案，要求公开更多杰弗里·爱泼斯坦相关档案。法案随后被提交至总统办公桌，等待签署。2025年11月，美国国会以压倒性多数通过《爱泼斯坦档案透明法》，要求司法部在12月19日前公开爱泼斯坦案相关文件。特朗普随后签署该法案。司法部于截止日期（2025年12月19日）起分批公布了总计约350万页爱泼斯坦案相关文件。",
+   "publish_time": "2026-12-03T01:10:54+08:00",
+   "fetch_time": "2026-12-03T01:15:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203011054197800",
+    "time": "2026-12-03 01:10:54",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "央视",
+     "content": "【美参议院通过法案 要求公开更多爱泼斯坦相关档案】金十数据12月3日讯，当地时间12月2日，美国参议院一致通过一项法案，要求公开更多杰弗里·爱泼斯坦相关档案。法案随后被提交至总统办公桌，等待签署。2025年11月，美国国会以压倒性多数通过《爱泼斯坦档案透明法》，要求司法部在12月19日前公开爱泼斯坦案相关文件。特朗普随后签署该法案。司法部于截止日期（2025年12月19日）起分批公布了总计约350万页爱泼斯坦案相关文件。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203011252627800",
+   "source": "jin10",
+   "title": "",
+   "content": "谷歌(GOOG.O)：推出Gemini 4 Live和Gemini 4实时翻译。",
+   "publish_time": "2026-12-03T01:12:52+08:00",
+   "fetch_time": "2026-12-03T01:15:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203011252627800",
+    "time": "2026-12-03 01:12:52",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "谷歌(GOOG.O)：推出Gemini 4 Live和Gemini 4实时翻译。",
+     "vip_level": 0,
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203011322051800",
+   "source": "jin10",
+   "title": "",
+   "content": "谷歌(GOOG.O)：Gemini 4 实时翻译功能正在谷歌翻译和Google Meet中逐步推出。",
+   "publish_time": "2026-12-03T01:13:22+08:00",
+   "fetch_time": "2026-12-03T01:15:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203011322051800",
+    "time": "2026-12-03 01:13:22",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "谷歌(GOOG.O)：Gemini 4 实时翻译功能正在谷歌翻译和Google Meet中逐步推出。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203011334228800",
+   "source": "jin10",
+   "title": "",
+   "content": "谷歌(GOOG.O)：已在Google AI Studio和Gemini实时API中为开发者新增逾2000种预设语音。",
+   "publish_time": "2026-12-03T01:13:34+08:00",
+   "fetch_time": "2026-12-03T01:20:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203011334228800",
+    "time": "2026-12-03 01:13:34",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "谷歌(GOOG.O)：已在Google AI Studio和Gemini实时API中为开发者新增逾2000种预设语音。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203011507351800",
+   "source": "jin10",
+   "title": "",
+   "content": "据伊拉克半自治库尔德斯坦地区的一位官员称，伊拉克霍尔莫尔天然气田在无人机袭击导致其停产三周多后，预计将在未来几天内恢复生产。",
+   "publish_time": "2026-12-03T01:15:07+08:00",
+   "fetch_time": "2026-12-03T01:20:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203011507351800",
+    "time": "2026-12-03 01:15:07",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "据伊拉克半自治库尔德斯坦地区的一位官员称，伊拉克霍尔莫尔天然气田在无人机袭击导致其停产三周多后，预计将在未来几天内恢复生产。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203011613481800",
+   "source": "jin10",
+   "title": "巴拿马运河或将下调船舶通行量",
+   "content": "【巴拿马运河或将下调船舶通行量】金十数据12月3日讯，当地时间12月2日，巴拿马运河管理局表示或将于2027年1月至2月期间将每日船舶通行量从34艘减少到32艘。巴拿马运河管理局局长马洛塔表示，该项举措会在2027年1月至2月期间实施，将会向海运公司发出正式通知确认。",
+   "publish_time": "2026-12-03T01:16:13+08:00",
+   "fetch_time": "2026-12-03T01:20:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203011613481800",
+    "time": "2026-12-03 01:16:13",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "央视",
+     "content": "【巴拿马运河或将下调船舶通行量】金十数据12月3日讯，当地时间12月2日，巴拿马运河管理局表示或将于2027年1月至2月期间将每日船舶通行量从34艘减少到32艘。巴拿马运河管理局局长马洛塔表示，该项举措会在2027年1月至2月期间实施，将会向海运公司发出正式通知确认。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203011716711800",
+   "source": "jin10",
+   "title": "",
+   "content": "美国最高法院保守派大法官似乎对各州禁止AR-15等半自动“攻击性”武器的禁令持怀疑态度。",
+   "publish_time": "2026-12-03T01:17:16+08:00",
+   "fetch_time": "2026-12-03T01:20:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203011716711800",
+    "time": "2026-12-03 01:17:16",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "美国最高法院保守派大法官似乎对各州禁止AR-15等半自动“攻击性”武器的禁令持怀疑态度。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203012156510800",
+   "source": "jin10",
+   "title": "",
+   "content": "据以色列媒体：以色列正直党领导人埃森科特表示，昨日会见了以色列看守总理内塔尼亚胡，但他无意组建联合政府。",
+   "publish_time": "2026-12-03T01:21:56+08:00",
+   "fetch_time": "2026-12-03T01:25:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203012156510800",
+    "time": "2026-12-03 01:21:56",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "据以色列媒体：以色列正直党领导人埃森科特表示，昨日会见了以色列看守总理内塔尼亚胡，但他无意组建联合政府。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203012419661800",
+   "source": "jin10",
+   "title": "",
+   "content": "美国法官驳回司法部就缅因州允许跨性别学生参加体育运动提起的诉讼。",
+   "publish_time": "2026-12-03T01:24:19+08:00",
+   "fetch_time": "2026-12-03T01:25:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203012419661800",
+    "time": "2026-12-03 01:24:19",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "美国法官驳回司法部就缅因州允许跨性别学生参加体育运动提起的诉讼。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203012530069800",
+   "source": "jin10",
+   "title": "",
+   "content": "哥伦比亚政府修订法规，简化石油、采矿和能源项目的环境许可流程。",
+   "publish_time": "2026-12-03T01:25:30+08:00",
+   "fetch_time": "2026-12-03T01:30:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203012530069800",
+    "time": "2026-12-03 01:25:30",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "哥伦比亚政府修订法规，简化石油、采矿和能源项目的环境许可流程。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203012543885800",
+   "source": "jin10",
+   "title": "阿尔巴尼亚再次否认俄舰遭袭与阿有关",
+   "content": "【阿尔巴尼亚再次否认俄舰遭袭与阿有关】金十数据12月3日讯，当地时间12月2日，阿尔巴尼亚外交部发表声明表示，针对当天再次出现的相关指控，阿尔巴尼亚欧洲事务和外交部重申其于11月23日公开阐明的立场，即阿尔巴尼亚没有参与11月22日在班加西港发生的俄罗斯护卫舰遭袭事件。",
+   "publish_time": "2026-12-03T01:25:43+08:00",
+   "fetch_time": "2026-12-03T01:30:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203012543885800",
+    "time": "2026-12-03 01:25:43",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "央视",
+     "content": "【阿尔巴尼亚再次否认俄舰遭袭与阿有关】金十数据12月3日讯，当地时间12月2日，阿尔巴尼亚外交部发表声明表示，针对当天再次出现的相关指控，阿尔巴尼亚欧洲事务和外交部重申其于11月23日公开阐明的立场，即阿尔巴尼亚没有参与11月22日在班加西港发生的俄罗斯护卫舰遭袭事件。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203012944936800",
+   "source": "jin10",
+   "title": "",
+   "content": "沙特联军：我们摧毁了位于哈杰省的一处弹道导弹发射平台。胡塞武装今天利用该平台，企图袭击吉赞地区。",
+   "publish_time": "2026-12-03T01:29:44+08:00",
+   "fetch_time": "2026-12-03T01:30:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203012944936800",
+    "time": "2026-12-03 01:29:44",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "沙特联军：我们摧毁了位于哈杰省的一处弹道导弹发射平台。胡塞武装今天利用该平台，企图袭击吉赞地区。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203013036455800",
+   "source": "jin10",
+   "title": "",
+   "content": "金十图示：2026年12月02日（周三）热门中概股行情一览（美股盘中）",
+   "publish_time": "2026-12-03T01:30:36+08:00",
+   "fetch_time": "2026-12-03T01:35:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203013036455800",
+    "time": "2026-12-03 01:30:36",
+    "type": 0,
+    "data": {
+     "pic": "https://flash-scdn.jin10.com/01a237ce-830f-741b-aa9c-93a017d08167.jpg",
+     "title": "",
+     "source": "",
+     "content": "金十图示：2026年12月02日（周三）热门中概股行情一览（美股盘中）",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     1,
+     3
+    ],
+    "remark": [
+     {
+      "id": 12629913,
+      "pic": "https://flash-scdn.jin10.com/01a237ce-830f-741b-aa9c-93a017d08167.jpg",
+      "url": "https://miniprogram.jin10.com?path=/pages/redirect/redirect&attr_id=1&category=ChinaConceptsStock_1&data=%5Bobject%20Object%5D&id=68609&type=1",
+      "icon": "https://cdn.jin10.com/assets/minipro/icons/longPic.png",
+      "name": "热门中概股行情一览",
+      "time": "2026-12-03 01:30:00",
+      "type": "miniProgram",
+      "thumb": "https://img.jin10.com/mp/2026/12/03/XOYwoYOPdP8HQGOo8O3df.jpg",
+      "title": "",
+      "status": -1,
+      "attr_id": 1,
+      "secType": 1,
+      "category": "ChinaConceptsStock_1",
+      "fantiPic": "https://flash-scdn.jin10.com/01a237ce-830f-741b-aa9c-93a017d08167.jpg",
+      "objectID": 68609,
+      "thumb_sm": "https://img.jin10.com/mp/2026/12/03/XOYwoYOPdP8HQGOo8O3df.jpg/lite",
+      "category_name": "热门中概股行情一览"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203013131059800",
+   "source": "jin10",
+   "title": "",
+   "content": "金十图示：2026年12月02日（周三）美股热门股票行情一览（美股盘中）",
+   "publish_time": "2026-12-03T01:31:31+08:00",
+   "fetch_time": "2026-12-03T01:35:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203013131059800",
+    "time": "2026-12-03 01:31:31",
+    "type": 0,
+    "data": {
+     "pic": "https://flash-scdn.jin10.com/01a237cf-6acc-74c0-b62b-d4bee75d69af.jpg",
+     "title": "",
+     "source": "",
+     "content": "金十图示：2026年12月02日（周三）美股热门股票行情一览（美股盘中）",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     1,
+     3
+    ],
+    "remark": [
+     {
+      "id": 64029788,
+      "pic": "https://flash-scdn.jin10.com/01a237cf-6acc-74c0-b62b-d4bee75d69af.jpg",
+      "url": "https://miniprogram.jin10.com?path=/pages/redirect/redirect&attr_id=2&category=ChinaConceptsStock_2&data=%5Bobject%20Object%5D&id=68610&type=1",
+      "icon": "https://cdn.jin10.com/assets/minipro/icons/longPic.png",
+      "name": "美股热门股票行情一览",
+      "time": "2026-12-03 01:31:00",
+      "type": "miniProgram",
+      "thumb": "https://img.jin10.com/mp/2026/12/03/7xKVVfVtsjJlW1nvhK_A8.jpg",
+      "title": "",
+      "status": -1,
+      "attr_id": 2,
+      "secType": 1,
+      "category": "ChinaConceptsStock_2",
+      "fantiPic": "https://flash-scdn.jin10.com/01a237cf-6acc-74c0-b62b-d4bee75d69af.jpg",
+      "objectID": 68610,
+      "thumb_sm": "https://img.jin10.com/mp/2026/12/03/7xKVVfVtsjJlW1nvhK_A8.jpg/lite",
+      "category_name": "美股热门股票行情一览"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203013337661800",
+   "source": "jin10",
+   "title": "以色列反对派领导人埃森科特指责内塔尼亚胡借团结之名制造分裂",
+   "content": "【以色列反对派领导人埃森科特指责内塔尼亚胡借团结之名制造分裂】金十数据12月3日讯，以色列议会议员、正直党主席加迪·埃森科特表示，他近日再次与看守总理内塔尼亚胡会面，讨论组建团结政府的可能性，但内塔尼亚胡拒绝就核心议题展开实质性讨论。埃森科特还指责内塔尼亚胡一边在会谈中强调团结与民族和解，一边在议会外发表煽动性言论、散布谎言，加深社会分裂。他表示，以色列需要能够团结社会、推动共同价值观的领导层，并称自己决心领导以色列实现这一目标。",
+   "publish_time": "2026-12-03T01:33:37+08:00",
+   "fetch_time": "2026-12-03T01:35:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203013337661800",
+    "time": "2026-12-03 01:33:37",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "【以色列反对派领导人埃森科特指责内塔尼亚胡借团结之名制造分裂】金十数据12月3日讯，以色列议会议员、正直党主席加迪·埃森科特表示，他近日再次与看守总理内塔尼亚胡会面，讨论组建团结政府的可能性，但内塔尼亚胡拒绝就核心议题展开实质性讨论。埃森科特还指责内塔尼亚胡一边在会谈中强调团结与民族和解，一边在议会外发表煽动性言论、散布谎言，加深社会分裂。他表示，以色列需要能够团结社会、推动共同价值观的领导层，并称自己决心领导以色列实现这一目标。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203013640354800",
+   "source": "jin10",
+   "title": "",
+   "content": "欧洲央行行长候选人德科斯：欧洲央行目前的应对措施是适当的。",
+   "publish_time": "2026-12-03T01:36:40+08:00",
+   "fetch_time": "2026-12-03T01:40:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203013640354800",
+    "time": "2026-12-03 01:36:40",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "欧洲央行行长候选人德科斯：欧洲央行目前的应对措施是适当的。",
+     "vip_level": 0,
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203013937336800",
+   "source": "jin10",
+   "title": "",
+   "content": "欧洲央行行长候选人德科斯：现阶段欧洲央行无需采取强硬措施。",
+   "publish_time": "2026-12-03T01:39:37+08:00",
+   "fetch_time": "2026-12-03T01:40:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203013937336800",
+    "time": "2026-12-03 01:39:37",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "欧洲央行行长候选人德科斯：现阶段欧洲央行无需采取强硬措施。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203013951652800",
+   "source": "jin10",
+   "title": "",
+   "content": "欧洲央行行长候选人德科斯：欧洲央行的货币政策工具箱范围广泛且有效。",
+   "publish_time": "2026-12-03T01:39:51+08:00",
+   "fetch_time": "2026-12-03T01:40:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203013951652800",
+    "time": "2026-12-03 01:39:51",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "欧洲央行行长候选人德科斯：欧洲央行的货币政策工具箱范围广泛且有效。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203014015066800",
+   "source": "jin10",
+   "title": "",
+   "content": "欧洲央行行长候选人德科斯：支持欧洲央行逐次会议决策的方式。",
+   "publish_time": "2026-12-03T01:40:15+08:00",
+   "fetch_time": "2026-12-03T01:55:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203014015066800",
+    "time": "2026-12-03 01:40:15",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "欧洲央行行长候选人德科斯：支持欧洲央行逐次会议决策的方式。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203014229764800",
+   "source": "jin10",
+   "title": "",
+   "content": "美国总统承认叙利亚有资格获得军事援助的决定于今日生效。",
+   "publish_time": "2026-12-03T01:42:29+08:00",
+   "fetch_time": "2026-12-03T01:55:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203014229764800",
+    "time": "2026-12-03 01:42:29",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "美国总统承认叙利亚有资格获得军事援助的决定于今日生效。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203014420596800",
+   "source": "jin10",
+   "title": "",
+   "content": "德国外长部长：基辅大使馆外发生爆炸，造成严重财产损失，包括使馆建筑受损。",
+   "publish_time": "2026-12-03T01:44:20+08:00",
+   "fetch_time": "2026-12-03T01:55:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203014420596800",
+    "time": "2026-12-03 01:44:20",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "德国外长部长：基辅大使馆外发生爆炸，造成严重财产损失，包括使馆建筑受损。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203014433913800",
+   "source": "jin10",
+   "title": "",
+   "content": "德国外交部长：这显示出俄罗斯总统普京行事的冷酷无情。",
+   "publish_time": "2026-12-03T01:44:33+08:00",
+   "fetch_time": "2026-12-03T01:55:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203014433913800",
+    "time": "2026-12-03 01:44:33",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "德国外交部长：这显示出俄罗斯总统普京行事的冷酷无情。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203014527115800",
+   "source": "jin10",
+   "title": "",
+   "content": "德国外交部长：我们将继续支持乌克兰，不会因此退缩。",
+   "publish_time": "2026-12-03T01:45:27+08:00",
+   "fetch_time": "2026-12-03T01:55:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203014527115800",
+    "time": "2026-12-03 01:45:27",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "德国外交部长：我们将继续支持乌克兰，不会因此退缩。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203014619529800",
+   "source": "jin10",
+   "title": "",
+   "content": "苏丹外交部：如果阿联酋退出苏丹问题四方机制（Sudan Quad），苏丹将能够与其余成员开展积极接触。希望阿联酋撤出后采取切实步骤，结束对苏丹事务的干涉。",
+   "publish_time": "2026-12-03T01:46:19+08:00",
+   "fetch_time": "2026-12-03T01:55:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203014619529800",
+    "time": "2026-12-03 01:46:19",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "苏丹外交部：如果阿联酋退出苏丹问题四方机制（Sudan Quad），苏丹将能够与其余成员开展积极接触。希望阿联酋撤出后采取切实步骤，结束对苏丹事务的干涉。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203015023228800",
+   "source": "jin10",
+   "title": "",
+   "content": "欧洲央行首席经济学家候选人布鲁纳迈尔：通货膨胀是最紧迫的挑战。",
+   "publish_time": "2026-12-03T01:50:23+08:00",
+   "fetch_time": "2026-12-03T01:55:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203015023228800",
+    "time": "2026-12-03 01:50:23",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "欧洲央行首席经济学家候选人布鲁纳迈尔：通货膨胀是最紧迫的挑战。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203015040630800",
+   "source": "jin10",
+   "title": "",
+   "content": "欧洲央行首席经济学家候选人布鲁纳迈尔：我们在审视供给冲击时要更加谨慎。",
+   "publish_time": "2026-12-03T01:50:40+08:00",
+   "fetch_time": "2026-12-03T01:55:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203015040630800",
+    "time": "2026-12-03 01:50:40",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "欧洲央行首席经济学家候选人布鲁纳迈尔：我们在审视供给冲击时要更加谨慎。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203015053843800",
+   "source": "jin10",
+   "title": "",
+   "content": "欧洲央行首席经济学家候选人布鲁纳迈尔：政府可能会越来越倾向于向欧洲央行施压。",
+   "publish_time": "2026-12-03T01:50:53+08:00",
+   "fetch_time": "2026-12-03T01:55:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203015053843800",
+    "time": "2026-12-03 01:50:53",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "欧洲央行首席经济学家候选人布鲁纳迈尔：政府可能会越来越倾向于向欧洲央行施压。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203015544711800",
+   "source": "jin10",
+   "title": "",
+   "content": "也门胡塞武装：沙特战机在过去24小时内发动了124次空袭和导弹袭击，目标是首都萨那以及焦夫、塔伊兹、阿姆兰、拉赫季、萨达、伊卜、荷台达和马里卜省的民用设施。袭击由从海米斯穆谢特和塔伊夫基地起飞的“F-15”和“台风”战机实施，导弹袭击则来自奈季兰和吉赞，造成包括儿童和妇女在内的平民死伤。自沙特对我国升级军事行动以来，袭击总数已达6504次空袭和导弹袭击。",
+   "publish_time": "2026-12-03T01:55:44+08:00",
+   "fetch_time": "2026-12-03T02:15:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203015544711800",
+    "time": "2026-12-03 01:55:44",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "也门胡塞武装：沙特战机在过去24小时内发动了124次空袭和导弹袭击，目标是首都萨那以及焦夫、塔伊兹、阿姆兰、拉赫季、萨达、伊卜、荷台达和马里卜省的民用设施。袭击由从海米斯穆谢特和塔伊夫基地起飞的“F-15”和“台风”战机实施，导弹袭击则来自奈季兰和吉赞，造成包括儿童和妇女在内的平民死伤。自沙特对我国升级军事行动以来，袭击总数已达6504次空袭和导弹袭击。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203015735928800",
+   "source": "jin10",
+   "title": "",
+   "content": "据MSNOW：美国总统特朗普与英伟达(NVDA.O)CEO黄仁勋正考虑于周五在亚利桑那州共同亮相。",
+   "publish_time": "2026-12-03T01:57:35+08:00",
+   "fetch_time": "2026-12-03T02:15:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203015735928800",
+    "time": "2026-12-03 01:57:35",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "<b>据MSNOW：美国总统特朗普与英伟达(NVDA.O)CEO黄仁勋正考虑于周五在亚利桑那州共同亮相。</b>",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203015825271800",
+   "source": "jin10",
+   "title": "",
+   "content": "据MSNOW：特朗普与黄仁勋的同台亮相计划尚未敲定。",
+   "publish_time": "2026-12-03T01:58:25+08:00",
+   "fetch_time": "2026-12-03T02:15:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203015825271800",
+    "time": "2026-12-03 01:58:25",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "据MSNOW：特朗普与黄仁勋的同台亮相计划尚未敲定。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203020049831800",
+   "source": "jin10",
+   "title": "",
+   "content": "美国能源部长赖特：美国总统特朗普实施的极限施压行动‘经济孤立行动’已开展100天，并取得成效。自8月25日以来，伊朗没有将一桶石油装上油轮。这就是美国以实力发挥领导作用所取得的成果。解除制裁、缓解压力的路径十分明确，伊朗必须放弃其不计后果的核武器追求，并停止威胁地区商业航运。",
+   "publish_time": "2026-12-03T02:00:49+08:00",
+   "fetch_time": "2026-12-03T02:15:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203020049831800",
+    "time": "2026-12-03 02:00:49",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "美国能源部长赖特：美国总统特朗普实施的极限施压行动‘经济孤立行动’已开展100天，并取得成效。自8月25日以来，伊朗没有将一桶石油装上油轮。这就是美国以实力发挥领导作用所取得的成果。解除制裁、缓解压力的路径十分明确，伊朗必须放弃其不计后果的核武器追求，并停止威胁地区商业航运。",
+     "source_link": "",
+     "exclusive_to": [
+      "plus"
+     ]
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     9,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203020154422800",
+   "source": "jin10",
+   "title": "",
+   "content": "据MSNOW：美国总统特朗普和英伟达CEO黄仁勋露面的相关安排取决于黄仁勋周四出席参议院公开听证会的情况。",
+   "publish_time": "2026-12-03T02:01:54+08:00",
+   "fetch_time": "2026-12-03T02:15:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203020154422800",
+    "time": "2026-12-03 02:01:54",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "据MSNOW：美国总统特朗普和英伟达CEO黄仁勋露面的相关安排取决于黄仁勋周四出席参议院公开听证会的情况。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203020218330800",
+   "source": "jin10",
+   "title": "",
+   "content": "Meta Platforms(META.O)：Facebook Dating现允许用户添加Instagram照片，并根据Facebook和Instagram活动推荐兴趣。",
+   "publish_time": "2026-12-03T02:02:18+08:00",
+   "fetch_time": "2026-12-03T02:15:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203020218330800",
+    "time": "2026-12-03 02:02:18",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "Meta Platforms(META.O)：Facebook Dating现允许用户添加Instagram照片，并根据Facebook和Instagram活动推荐兴趣。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203020235386800",
+   "source": "jin10",
+   "title": "",
+   "content": "联合健康(UNH.N)扩大承诺，继续助力佐治亚州医疗队伍建设。",
+   "publish_time": "2026-12-03T02:02:35+08:00",
+   "fetch_time": "2026-12-03T02:15:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203020235386800",
+    "time": "2026-12-03 02:02:35",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "联合健康(UNH.N)扩大承诺，继续助力佐治亚州医疗队伍建设。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203020311734800",
+   "source": "jin10",
+   "title": "",
+   "content": "Meta Platforms(META.O)：很快你将能与Meta AI约会助手进行语音对话，分享更多关于你自己以及你所寻找对象的信息。",
+   "publish_time": "2026-12-03T02:03:11+08:00",
+   "fetch_time": "2026-12-03T02:15:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203020311734800",
+    "time": "2026-12-03 02:03:11",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "Meta Platforms(META.O)：很快你将能与Meta AI约会助手进行语音对话，分享更多关于你自己以及你所寻找对象的信息。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203020328316800",
+   "source": "jin10",
+   "title": "",
+   "content": "Meta Platforms(META.O)：为AI约会助手推出测验、语音对话和长期记忆功能。",
+   "publish_time": "2026-12-03T02:03:28+08:00",
+   "fetch_time": "2026-12-03T02:15:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203020328316800",
+    "time": "2026-12-03 02:03:28",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "Meta Platforms(META.O)：为AI约会助手推出测验、语音对话和长期记忆功能。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203020338483800",
+   "source": "jin10",
+   "title": "",
+   "content": "Meta Platforms(META.O)：Facebook Dating是Facebook应用内的一项免费约会体验，目前已在美国和50多个国家上线。",
+   "publish_time": "2026-12-03T02:03:38+08:00",
+   "fetch_time": "2026-12-03T02:15:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203020338483800",
+    "time": "2026-12-03 02:03:38",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "Meta Platforms(META.O)：Facebook Dating是Facebook应用内的一项免费约会体验，目前已在美国和50多个国家上线。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203020746990800",
+   "source": "jin10",
+   "title": "",
+   "content": "欧洲央行执委候选人布恩：欧洲央行面临的核心挑战是将通胀稳定在2%。",
+   "publish_time": "2026-12-03T02:07:46+08:00",
+   "fetch_time": "2026-12-03T02:15:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203020746990800",
+    "time": "2026-12-03 02:07:46",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "欧洲央行执委候选人布恩：欧洲央行面临的核心挑战是将通胀稳定在2%。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203020757190800",
+   "source": "jin10",
+   "title": "",
+   "content": "欧洲央行执委候选人布恩：任何有关传输保护工具（TPI）的决定，都应考虑欧洲央行目标的实现需求。",
+   "publish_time": "2026-12-03T02:07:57+08:00",
+   "fetch_time": "2026-12-03T02:15:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203020757190800",
+    "time": "2026-12-03 02:07:57",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "欧洲央行执委候选人布恩：任何有关传输保护工具（TPI）的决定，都应考虑欧洲央行目标的实现需求。",
+     "vip_level": 0,
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203021556552800",
+   "source": "jin10",
+   "title": "报道：特朗普与黄仁勋或将于周五同台出席台积电工厂奠基仪式",
+   "content": "【报道：特朗普与黄仁勋或将于周五同台出席台积电工厂奠基仪式】金十数据12月3日讯，据MS NOW援引知情人士报道，美国总统特朗普与英伟达(NVDA.O) CEO黄仁勋正考虑于周五在亚利桑那州凤凰城共同出席台积电(TSM.N)半导体工厂奠基仪式，并可能举行私人会面。相关安排尚未敲定，取决于黄仁勋周四出席参议院公开听证会的情况。此次同台将进一步体现特朗普对黄仁勋的支持。特朗普此前曾公开为黄仁勋辩护，称其是必须得到保护的AI领域天才。",
+   "publish_time": "2026-12-03T02:15:56+08:00",
+   "fetch_time": "2026-12-03T02:20:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203021556552800",
+    "time": "2026-12-03 02:15:56",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "【报道：特朗普与黄仁勋或将于周五同台出席台积电工厂奠基仪式】金十数据12月3日讯，据MS NOW援引知情人士报道，美国总统特朗普与英伟达(NVDA.O) CEO黄仁勋正考虑于周五在亚利桑那州凤凰城共同出席台积电(TSM.N)半导体工厂奠基仪式，并可能举行私人会面。相关安排尚未敲定，取决于黄仁勋周四出席参议院公开听证会的情况。此次同台将进一步体现特朗普对黄仁勋的支持。特朗普此前曾公开为黄仁勋辩护，称其是必须得到保护的AI领域天才。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203021744193800",
+   "source": "jin10",
+   "title": "",
+   "content": "美联储在固定利率逆回购操作中总计接纳了17个对手方的8.76亿美元。",
+   "publish_time": "2026-12-03T02:17:44+08:00",
+   "fetch_time": "2026-12-03T02:20:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203021744193800",
+    "time": "2026-12-03 02:17:44",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "美联储在固定利率逆回购操作中总计接纳了17个对手方的8.76亿美元。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     1,
+     3
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203022301471800",
+   "source": "jin10",
+   "title": "伊朗外交部：伊朗有权采取一切必要措施应对美国海上封锁和经济制裁",
+   "content": "【伊朗外交部：伊朗有权采取一切必要措施应对美国海上封锁和经济制裁】金十数据12月3日讯，伊朗外交部发表声明称，美国对伊朗实施海上封锁、限制船舶进出伊朗港口及阻碍石油出口，严重侵犯伊朗国家主权和人民合法权益，相关行为违反《联合国宪章》，构成侵略行为。声明强调，波斯湾、阿曼湾及霍尔木兹海峡的航行自由和石油出口安全不应受到选择性对待，所有国家均有责任谴责美国的相关行动，并避免参与或协助封锁措施。伊朗依据《联合国宪章》第五十一条享有自卫权，有权采取一切适当措施维护国家利益和安全。",
+   "publish_time": "2026-12-03T02:23:01+08:00",
+   "fetch_time": "2026-12-03T02:25:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203022301471800",
+    "time": "2026-12-03 02:23:01",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "【伊朗外交部：伊朗有权采取一切必要措施应对美国海上封锁和经济制裁】金十数据12月3日讯，伊朗外交部发表声明称，美国对伊朗实施海上封锁、限制船舶进出伊朗港口及阻碍石油出口，严重侵犯伊朗国家主权和人民合法权益，相关行为违反《联合国宪章》，构成侵略行为。声明强调，波斯湾、阿曼湾及霍尔木兹海峡的航行自由和石油出口安全不应受到选择性对待，所有国家均有责任谴责美国的相关行动，并避免参与或协助封锁措施。伊朗依据《联合国宪章》第五十一条享有自卫权，有权采取一切适当措施维护国家利益和安全。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203022611145800",
+   "source": "jin10",
+   "title": "",
+   "content": "伊朗外交部发言人巴加埃：这是一场非法的选择性战争，公然严重违反《联合国宪章》第2条第4款。战争由赤裸裸的恐怖暴力和暗杀行为推动，造成骇人听闻的战争罪行，并破坏国际和平与安全。对此必须予以明确谴责，绝不能将其轻描淡写地归结为一次单纯的“误判”。",
+   "publish_time": "2026-12-03T02:26:11+08:00",
+   "fetch_time": "2026-12-03T02:30:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203022611145800",
+    "time": "2026-12-03 02:26:11",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "伊朗外交部发言人巴加埃：这是一场非法的选择性战争，公然严重违反《联合国宪章》第2条第4款。战争由赤裸裸的恐怖暴力和暗杀行为推动，造成骇人听闻的战争罪行，并破坏国际和平与安全。对此必须予以明确谴责，绝不能将其轻描淡写地归结为一次单纯的“误判”。",
+     "source_link": "",
+     "exclusive_to": [
+      "plus"
+     ]
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     9,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203022641889800",
+   "source": "jin10",
+   "title": "",
+   "content": "美国交通部长达菲要求美国运输部监察长调查L3哈里斯对联邦航空管理局电信网络的管理以及联邦航空管理局的监管。",
+   "publish_time": "2026-12-03T02:26:41+08:00",
+   "fetch_time": "2026-12-03T02:30:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203022641889800",
+    "time": "2026-12-03 02:26:41",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "美国交通部长达菲要求美国运输部监察长调查L3哈里斯对联邦航空管理局电信网络的管理以及联邦航空管理局的监管。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203023005864800",
+   "source": "jin10",
+   "title": "欧洲央行行长候选人德科斯：当前应对伊朗战争冲击的货币政策是适当的",
+   "content": "【欧洲央行行长候选人德科斯：当前应对伊朗战争冲击的货币政策是适当的】金十数据12月3日讯，欧洲央行下任行长候选人、国际清算银行行长德科斯表示，欧洲央行目前应对伊朗战争影响的货币政策是适当的。德科斯指出，对于规模较大但持续时间有限的冲击，适度调整利率足以推动通胀回归目标水平。他预计明年初接替拉加德出任欧洲央行行长，任内将面临通胀远高于2%目标、主权债务风险上升等挑战。他还表示，欧洲央行应保留调整所有政策工具的空间，包括在必要时调整前瞻指引，以确保通胀中期内稳定回归目标，并维护货币政策传导机制正常运行。",
+   "publish_time": "2026-12-03T02:30:05+08:00",
+   "fetch_time": "2026-12-03T02:35:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203023005864800",
+    "time": "2026-12-03 02:30:05",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "【欧洲央行行长候选人德科斯：当前应对伊朗战争冲击的货币政策是适当的】金十数据12月3日讯，欧洲央行下任行长候选人、国际清算银行行长德科斯表示，欧洲央行目前应对伊朗战争影响的货币政策是适当的。德科斯指出，对于规模较大但持续时间有限的冲击，适度调整利率足以推动通胀回归目标水平。他预计明年初接替拉加德出任欧洲央行行长，任内将面临通胀远高于2%目标、主权债务风险上升等挑战。他还表示，欧洲央行应保留调整所有政策工具的空间，包括在必要时调整前瞻指引，以确保通胀中期内稳定回归目标，并维护货币政策传导机制正常运行。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     1,
+     2,
+     3
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203023008879800",
+   "source": "jin10",
+   "title": "",
+   "content": "上海黄金交易所黄金T+D 12月2日（周三）晚盘收盘上涨1.43%报782.5元/克； 上海黄金交易所白银T+D 12月2日（周三）晚盘收盘上涨4.25%报10558.0元/千克。",
+   "publish_time": "2026-12-03T02:30:08+08:00",
+   "fetch_time": "2026-12-03T02:35:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203023008879800",
+    "time": "2026-12-03 02:30:08",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "上海黄金交易所黄金T+D 12月2日（周三）晚盘收盘上涨1.43%报782.5元/克；<br/>上海黄金交易所白银T+D 12月2日（周三）晚盘收盘上涨4.25%报10558.0元/千克。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     1
+    ],
+    "remark": [
+     {
+      "id": 63786986,
+      "type": "quotes",
+      "title": "黄金延期",
+      "symbol": "Au(T+D).ICBCM",
+      "content": "请升级APP后查看"
+     },
+     {
+      "id": 47956685,
+      "type": "quotes",
+      "title": "白银延期",
+      "symbol": "Ag(T+D).ICBCM",
+      "content": "请升级APP后查看"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203023045444800",
+   "source": "jin10",
+   "title": "",
+   "content": "沙特联军：拦截并摧毁了一枚胡塞武装向西部地区发射的巡航导弹。",
+   "publish_time": "2026-12-03T02:30:45+08:00",
+   "fetch_time": "2026-12-03T02:35:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203023045444800",
+    "time": "2026-12-03 02:30:45",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "沙特联军：拦截并摧毁了一枚胡塞武装向西部地区发射的巡航导弹。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203023114063800",
+   "source": "jin10",
+   "title": "夜盘主力合约收盘",
+   "content": "【夜盘主力合约收盘】金十数据12月3日讯，截至2:30收盘，沪金主力合约收涨1.06%，报785元/克，沪银主力合约收涨3.26%，报10558元/千克，SC原油主力合约收涨0.47%，报622元/桶。",
+   "publish_time": "2026-12-03T02:31:14+08:00",
+   "fetch_time": "2026-12-03T02:35:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203023114063800",
+    "time": "2026-12-03 02:31:14",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "【夜盘主力合约收盘】金十数据12月3日讯，截至2:30收盘，沪金主力合约收涨1.06%，报785元/克，沪银主力合约收涨3.26%，报10558元/千克，SC原油主力合约收涨0.47%，报622元/桶。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203023707796800",
+   "source": "jin10",
+   "title": "据称内塔尼亚胡再次向埃森科特提议组建联合政府 轮流担任总理",
+   "content": "【据称内塔尼亚胡再次向埃森科特提议组建联合政府 轮流担任总理】金十数据12月3日讯，据《以色列时报》援引第12频道报道，以色列看守政府总理内塔尼亚胡周二与正直党主席埃森科特会面时，再次提出组建联合政府的方案，建议双方轮流担任总理，各执政一年，但内塔尼亚胡将首先留任，直至伊朗局势缓和，且联合政府将纳入现任执政联盟中的极端正统派和极右翼政党。埃森科特此前已拒绝类似提议，认为缺乏实质内容。报道还称，内塔尼亚胡在会谈中再次游说埃森科特支持立即打击伊朗，但遭到拒绝。埃森科特认为，内塔尼亚胡试图利用伊朗局势谋取政治利益。",
+   "publish_time": "2026-12-03T02:37:07+08:00",
+   "fetch_time": "2026-12-03T02:40:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203023707796800",
+    "time": "2026-12-03 02:37:07",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "【据称内塔尼亚胡再次向埃森科特提议组建联合政府 轮流担任总理】金十数据12月3日讯，据《以色列时报》援引第12频道报道，以色列看守政府总理内塔尼亚胡周二与正直党主席埃森科特会面时，再次提出组建联合政府的方案，建议双方轮流担任总理，各执政一年，但内塔尼亚胡将首先留任，直至伊朗局势缓和，且联合政府将纳入现任执政联盟中的极端正统派和极右翼政党。埃森科特此前已拒绝类似提议，认为缺乏实质内容。报道还称，内塔尼亚胡在会谈中再次游说埃森科特支持立即打击伊朗，但遭到拒绝。埃森科特认为，内塔尼亚胡试图利用伊朗局势谋取政治利益。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203024436319800",
+   "source": "jin10",
+   "title": "",
+   "content": "乌克兰总统泽连斯基：与加拿大总理卡尼通话，通报当天俄罗斯袭击造成的情况，并讨论对乌支持及双边合作。",
+   "publish_time": "2026-12-03T02:44:36+08:00",
+   "fetch_time": "2026-12-03T02:45:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203024436319800",
+    "time": "2026-12-03 02:44:36",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "乌克兰总统泽连斯基：与加拿大总理卡尼通话，通报当天俄罗斯袭击造成的情况，并讨论对乌支持及双边合作。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203024446771800",
+   "source": "jin10",
+   "title": "",
+   "content": "美国天然气期货日内涨超3.00%，现报3.590美元/百万英热。",
+   "publish_time": "2026-12-03T02:44:46+08:00",
+   "fetch_time": "2026-12-03T02:45:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203024446771800",
+    "time": "2026-12-03 02:44:46",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "美国天然气期货日内涨超3.00%，现报3.590美元/百万英热。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     2,
+     1
+    ],
+    "remark": [
+     {
+      "id": 84722454,
+      "type": "quotes",
+      "title": "天然气期货",
+      "symbol": "NGc1.NYM",
+      "content": "请升级APP后查看"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203030314906800",
+   "source": "jin10",
+   "title": "",
+   "content": "据福克斯新闻：美国司法部长布兰奇表示，正在对非法芯片销售展开多项调查，但这些调查不包括对英伟达的调查。英伟达是一家良好的企业公民。但这并不意味着他们没有涉及其中一些案件，我们也需要向其了解情况，就像向其他企业取证一样。",
+   "publish_time": "2026-12-03T03:03:14+08:00",
+   "fetch_time": "2026-12-03T03:05:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203030314906800",
+    "time": "2026-12-03 03:03:14",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "据福克斯新闻：美国司法部长布兰奇表示，正在对非法芯片销售展开多项调查，但这些调查不包括对英伟达的调查。英伟达是一家良好的企业公民。但这并不意味着他们没有涉及其中一些案件，我们也需要向其了解情况，就像向其他企业取证一样。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203030703332800",
+   "source": "jin10",
+   "title": "",
+   "content": "市场消息：Meta Platforms(META.O)接近与Crux AI达成数十亿美元芯片租赁协议。",
+   "publish_time": "2026-12-03T03:07:03+08:00",
+   "fetch_time": "2026-12-03T03:10:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203030703332800",
+    "time": "2026-12-03 03:07:03",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "市场消息：Meta Platforms(META.O)接近与Crux AI达成数十亿美元芯片租赁协议。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     1,
+     3
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203030821559800",
+   "source": "jin10",
+   "title": "",
+   "content": "恒指期货夜盘收涨0.04%，报22702点，高水7439点。",
+   "publish_time": "2026-12-03T03:08:21+08:00",
+   "fetch_time": "2026-12-03T03:10:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203030821559800",
+    "time": "2026-12-03 03:08:21",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "恒指期货夜盘收涨0.04%，报22702点，高水7439点。",
+     "vip_level": 0,
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     1,
+     3
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203030852250800",
+   "source": "jin10",
+   "title": "",
+   "content": "市场消息：Meta Platforms(META.O)同时接近与谷歌云敲定算力协议。",
+   "publish_time": "2026-12-03T03:08:52+08:00",
+   "fetch_time": "2026-12-03T03:10:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203030852250800",
+    "time": "2026-12-03 03:08:52",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "市场消息：Meta Platforms(META.O)同时接近与谷歌云敲定算力协议。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     1,
+     3
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203031635646800",
+   "source": "jin10",
+   "title": "",
+   "content": "消息人士：埃克森美孚石油(XOM.N)在签署谅解备忘录后考察委内瑞拉大型重油项目。",
+   "publish_time": "2026-12-03T03:16:35+08:00",
+   "fetch_time": "2026-12-03T03:20:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203031635646800",
+    "time": "2026-12-03 03:16:35",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "消息人士：埃克森美孚石油(XOM.N)在签署谅解备忘录后考察委内瑞拉大型重油项目。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203031652273800",
+   "source": "jin10",
+   "title": "",
+   "content": "据福克斯新闻：众议院议长约翰逊表示，共和党人正准备于下周提出一项新的国会股票交易禁令法案，该法案还将适用于行政和司法部门——此前的法案因力度不够且未涵盖政府其他部门，遭到两党反对。约翰逊表示，在将新法案提交全院表决前，他需要先与议员们讨论其中的条款。当被问及是否认为特朗普总统会签署一项涵盖行政部门的法案，他回答“会”。",
+   "publish_time": "2026-12-03T03:16:52+08:00",
+   "fetch_time": "2026-12-03T03:20:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203031652273800",
+    "time": "2026-12-03 03:16:52",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "据福克斯新闻：众议院议长约翰逊表示，共和党人正准备于下周提出一项新的国会股票交易禁令法案，该法案还将适用于行政和司法部门——此前的法案因力度不够且未涵盖政府其他部门，遭到两党反对。约翰逊表示，在将新法案提交全院表决前，他需要先与议员们讨论其中的条款。当被问及是否认为特朗普总统会签署一项涵盖行政部门的法案，他回答“会”。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203032042479800",
+   "source": "jin10",
+   "title": "消息人士：以情报部门长官反对由以方单独打击伊朗",
+   "content": "【消息人士：以情报部门长官反对由以方单独打击伊朗】金十数据12月3日讯，有多名消息人士透露，在以色列看守政府总理内塔尼亚胡据称正密集游说重启对伊朗军事行动之际，以色列情报和特勤局（摩萨德）局长戈夫曼在近期的内部安全讨论中表示，以色列不应在没有美国参与的情况下单独打击伊朗。消息称，戈夫曼虽然认为伊朗构成的威胁严重且迫在眉睫，但仍主张这一局势不足以支撑以色列单方面采取军事行动。他认为，在缺乏美方参与的情况下发动打击，所带来的战略损害将超过军事行动可能取得的潜在收益。此前，以色列国防军总参谋长扎米尔一直被外界视为唯一反对立即对伊朗动武的以方高级安全官员，戈夫曼的表态表明两人在“对伊动武必须与美方充分协调”这一立场上趋于一致。",
+   "publish_time": "2026-12-03T03:20:42+08:00",
+   "fetch_time": "2026-12-03T03:25:01+08:00",
+   "important": false,
+   "url": "https://content-static.cctvnews.cctv.com/snow-book/index.html?item_id=6948693222010274486&channelId=1017&toc_style_id=feeds_default&module=ccnews%3A%2F%2Fappclient%2Fpage%2Ffeeds%2Fdetail%3Furl%3Dhttps%253A%252F%252Fcontent-static.cctvnews.cctv.com%252Fsnow-book%252Findex.html%253Fitem_id%253D6948693222010274486%2526channelId%253D1017%2526toc_style_id%253Dfeeds_default",
+   "raw": {
+    "id": "20261203032042479800",
+    "time": "2026-12-03 03:20:42",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "央视",
+     "content": "【消息人士：以情报部门长官反对由以方单独打击伊朗】金十数据12月3日讯，有多名消息人士透露，在以色列看守政府总理内塔尼亚胡据称正密集游说重启对伊朗军事行动之际，以色列情报和特勤局（摩萨德）局长戈夫曼在近期的内部安全讨论中表示，以色列不应在没有美国参与的情况下单独打击伊朗。消息称，戈夫曼虽然认为伊朗构成的威胁严重且迫在眉睫，但仍主张这一局势不足以支撑以色列单方面采取军事行动。他认为，在缺乏美方参与的情况下发动打击，所带来的战略损害将超过军事行动可能取得的潜在收益。此前，以色列国防军总参谋长扎米尔一直被外界视为唯一反对立即对伊朗动武的以方高级安全官员，戈夫曼的表态表明两人在“对伊动武必须与美方充分协调”这一立场上趋于一致。",
+     "source_link": "https://content-static.cctvnews.cctv.com/snow-book/index.html?item_id=6948693222010274486&channelId=1017&toc_style_id=feeds_default&module=ccnews%3A%2F%2Fappclient%2Fpage%2Ffeeds%2Fdetail%3Furl%3Dhttps%253A%252F%252Fcontent-static.cctvnews.cctv.com%252Fsnow-book%252Findex.html%253Fitem_id%253D6948693222010274486%2526channelId%253D1017%2526toc_style_id%253Dfeeds_default",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203032134001800",
+   "source": "jin10",
+   "title": "",
+   "content": "Perplexity：发现并控制了一个自主AI代理，该代理试图探测Perplexity系统以获取云服务和AI服务凭证。我们拦截了所有攻击尝试，并将探测行为追踪至攻击者的服务器，在那里我们发现另有两家公司正遭受攻击。",
+   "publish_time": "2026-12-03T03:21:34+08:00",
+   "fetch_time": "2026-12-03T03:25:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203032134001800",
+    "time": "2026-12-03 03:21:34",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "Perplexity：发现并控制了一个自主AI代理，该代理试图探测Perplexity系统以获取云服务和AI服务凭证。我们拦截了所有攻击尝试，并将探测行为追踪至攻击者的服务器，在那里我们发现另有两家公司正遭受攻击。",
+     "vip_level": 0,
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203032216965800",
+   "source": "jin10",
+   "title": "",
+   "content": "Perplexity：10月底至11月初，一名攻击者操控由大语言模型驱动的自主智能体对公司的基础设施发动攻击，以窃取云服务和人工智能服务的访问凭证。",
+   "publish_time": "2026-12-03T03:22:16+08:00",
+   "fetch_time": "2026-12-03T03:25:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203032216965800",
+    "time": "2026-12-03 03:22:16",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "Perplexity：10月底至11月初，一名攻击者操控由大语言模型驱动的自主智能体对公司的基础设施发动攻击，以窃取云服务和人工智能服务的访问凭证。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203032530176800",
+   "source": "jin10",
+   "title": "",
+   "content": "巴基斯坦联合银行：在美国财政部因伊朗交易对该行采取行动后，该行承诺与巴基斯坦国家银行、阿联酋中央银行和美国当局进行接触。",
+   "publish_time": "2026-12-03T03:25:30+08:00",
+   "fetch_time": "2026-12-03T03:30:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203032530176800",
+    "time": "2026-12-03 03:25:30",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "巴基斯坦联合银行：在美国财政部因伊朗交易对该行采取行动后，该行承诺与巴基斯坦国家银行、阿联酋中央银行和美国当局进行接触。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203032533506800",
+   "source": "jin10",
+   "title": "",
+   "content": "巴基斯坦联合银行：拟在适用咨询期内提交全面回应。",
+   "publish_time": "2026-12-03T03:25:33+08:00",
+   "fetch_time": "2026-12-03T03:30:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203032533506800",
+    "time": "2026-12-03 03:25:33",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "巴基斯坦联合银行：拟在适用咨询期内提交全面回应。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203032534829800",
+   "source": "jin10",
+   "title": "",
+   "content": "巴基斯坦联合银行：继续支持其阿联酋分行的运营。",
+   "publish_time": "2026-12-03T03:25:34+08:00",
+   "fetch_time": "2026-12-03T03:30:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203032534829800",
+    "time": "2026-12-03 03:25:34",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "巴基斯坦联合银行：继续支持其阿联酋分行的运营。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203032545973800",
+   "source": "jin10",
+   "title": "",
+   "content": "Perplexity：此次行动的目标是获取能够通过Amazon Bedrock调用前沿模型的云凭证或服务令牌。",
+   "publish_time": "2026-12-03T03:25:45+08:00",
+   "fetch_time": "2026-12-03T03:30:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203032545973800",
+    "time": "2026-12-03 03:25:45",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "Perplexity：此次行动的目标是获取能够通过Amazon Bedrock调用前沿模型的云凭证或服务令牌。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203033142455800",
+   "source": "jin10",
+   "title": "",
+   "content": "据阿拉比亚电视台：也门消息人士称，荷台达以南的胡凯哈（Al-Khokha）地区遭袭，袭击目标为胡塞武装阵地。",
+   "publish_time": "2026-12-03T03:31:42+08:00",
+   "fetch_time": "2026-12-03T03:35:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203033142455800",
+    "time": "2026-12-03 03:31:42",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "据阿拉比亚电视台：也门消息人士称，荷台达以南的胡凯哈（Al-Khokha）地区遭袭，袭击目标为胡塞武装阵地。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203033143572800",
+   "source": "jin10",
+   "title": "",
+   "content": "WTI原油期货收于每桶86.99美元，上涨58美分，涨幅0.67%。",
+   "publish_time": "2026-12-03T03:31:43+08:00",
+   "fetch_time": "2026-12-03T03:35:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203033143572800",
+    "time": "2026-12-03 03:31:43",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "WTI原油期货收于每桶86.99美元，上涨58美分，涨幅0.67%。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": [
+     {
+      "id": 16883073,
+      "type": "quotes",
+      "title": "WTI原油",
+      "symbol": "USOIL.GOODS",
+      "content": "请升级APP后查看"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203033545327800",
+   "source": "jin10",
+   "title": "",
+   "content": "伊朗革命卫队：若美国声称霍尔木兹海峡开放 应邀请国际记者现场见证 伊朗革命卫队发言人侯赛因·莫赫比表示，伊朗正与美国及其他国家进行直接或间接交战，双方同时在军事、安全、经济及舆论领域展开较量。他指责美国利用认知战制造霍尔木兹海峡仍保持开放的假象，称美方曾出动20架战斗机为试图通过海峡的违规船只护航，但相关船只最终遭到伊朗火力打击。莫赫比表示，如果美国声称能够控制霍尔木兹海峡，就应邀请国际记者前往现场，拍摄违规船只起火的画面。",
+   "publish_time": "2026-12-03T03:35:45+08:00",
+   "fetch_time": "2026-12-03T03:40:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203033545327800",
+    "time": "2026-12-03 03:35:45",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "伊朗革命卫队：若美国声称霍尔木兹海峡开放 应邀请国际记者现场见证",
+     "source": "",
+     "content": "伊朗革命卫队发言人侯赛因·莫赫比表示，伊朗正与美国及其他国家进行直接或间接交战，双方同时在军事、安全、经济及舆论领域展开较量。他指责美国利用认知战制造霍尔木兹海峡仍保持开放的假象，称美方曾出动20架战斗机为试图通过海峡的违规船只护航，但相关船只最终遭到伊朗火力打击。莫赫比表示，如果美国声称能够控制霍尔木兹海峡，就应邀请国际记者前往现场，拍摄违规船只起火的画面。",
+     "source_link": "",
+     "exclusive_to": [
+      "plus"
+     ]
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     9,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203033607924800",
+   "source": "jin10",
+   "title": "",
+   "content": "美国总统特朗普敦促国会不要削减1.5万亿美元的军费开支。",
+   "publish_time": "2026-12-03T03:36:07+08:00",
+   "fetch_time": "2026-12-03T03:40:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203033607924800",
+    "time": "2026-12-03 03:36:07",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "美国总统特朗普敦促国会不要削减1.5万亿美元的军费开支。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203034223711800",
+   "source": "jin10",
+   "title": "",
+   "content": "据美国财经媒体Semafor：一位知情人士表示，“目前没有计划”让黄仁勋随总统前往亚利桑那州参加本周晚些时候的访问。",
+   "publish_time": "2026-12-03T03:42:23+08:00",
+   "fetch_time": "2026-12-03T03:45:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203034223711800",
+    "time": "2026-12-03 03:42:23",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "据美国财经媒体Semafor：一位知情人士表示，“目前没有计划”让黄仁勋随总统前往亚利桑那州参加本周晚些时候的访问。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": [
+     {
+      "id": 94901306,
+      "link": "https://flash.jin10.com/detail/20261203021556552800",
+      "type": "link",
+      "title": "此前报道称两人将于周五同台出席台积电工厂奠基仪式",
+      "content": "",
+      "vip_level": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203034846335800",
+   "source": "jin10",
+   "title": "",
+   "content": "布伦特原油期货结算价报每桶95.33美元，上涨54美分，涨幅0.57%。",
+   "publish_time": "2026-12-03T03:48:46+08:00",
+   "fetch_time": "2026-12-03T03:50:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203034846335800",
+    "time": "2026-12-03 03:48:46",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "布伦特原油期货结算价报每桶95.33美元，上涨54美分，涨幅0.57%。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": [
+     {
+      "id": 53760221,
+      "type": "quotes",
+      "title": "布伦特原油",
+      "symbol": "UKOIL.GOODS",
+      "content": "请升级APP后查看"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203034928510800",
+   "source": "jin10",
+   "title": "",
+   "content": "据以色列媒体：以色列“团结”联盟主席纳夫塔利·贝内特拒绝参与由联合名单支持的政府。",
+   "publish_time": "2026-12-03T03:49:28+08:00",
+   "fetch_time": "2026-12-03T03:50:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203034928510800",
+    "time": "2026-12-03 03:49:28",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "据以色列媒体：以色列“团结”联盟主席纳夫塔利·贝内特拒绝参与由联合名单支持的政府。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203035743358800",
+   "source": "jin10",
+   "title": "",
+   "content": "英伟达(NVDA.O)CEO黄仁勋出席GTC华盛顿大会“智能体安全”专题小组讨论。",
+   "publish_time": "2026-12-03T03:57:43+08:00",
+   "fetch_time": "2026-12-03T04:00:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203035743358800",
+    "time": "2026-12-03 03:57:43",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "英伟达(NVDA.O)CEO黄仁勋出席GTC华盛顿大会“智能体安全”专题小组讨论。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203040344885800",
+   "source": "jin10",
+   "title": "叙利亚驻土耳其大使馆关闭14年后重新开放",
+   "content": "【叙利亚驻土耳其大使馆关闭14年后重新开放】金十数据12月3日讯，叙利亚驻土耳其大使馆在关闭14年后，于2日重新开放。叙过渡政府外交部长希巴尼参加了当天的使馆开放仪式，并在社交媒体平台上发文称，此次重新开放使馆是“迈向和平进程中的一个重要里程碑”。",
+   "publish_time": "2026-12-03T04:03:44+08:00",
+   "fetch_time": "2026-12-03T04:05:00+08:00",
+   "important": false,
+   "url": "https://baijiahao.baidu.com/s?id=1883495874673834127",
+   "raw": {
+    "id": "20261203040344885800",
+    "time": "2026-12-03 04:03:44",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "新华社",
+     "content": "【叙利亚驻土耳其大使馆关闭14年后重新开放】金十数据12月3日讯，叙利亚驻土耳其大使馆在关闭14年后，于2日重新开放。叙过渡政府外交部长希巴尼参加了当天的使馆开放仪式，并在社交媒体平台上发文称，此次重新开放使馆是“迈向和平进程中的一个重要里程碑”。",
+     "source_link": "https://baijiahao.baidu.com/s?id=1883495874673834127",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203042235131800",
+   "source": "jin10",
+   "title": "",
+   "content": "美参议员桑德斯称AI已构成国家紧急状态 呼吁暂停开发并禁止超级智能 美国联邦参议员伯尼·桑德斯表示，人工智能快速发展已对就业、隐私、儿童身心健康及民主制度构成重大威胁，甚至可能危及人类生存，呼吁国会立即采取行动。他援引多名AI领域专家及企业高管的警告称，先进AI可能迅速超越人类理解和控制能力，带来网络攻击、金融系统及关键基础设施瘫痪等风险。桑德斯表示，AI在适当监管下可以造福社会，但目前缺乏基本安全保障。他计划未来几周与国会议员推动立法，暂停先进AI开发并禁止超级智能技术（Superintelligence），强调不能将人类未来寄托于大型科技公司的自我监管。",
+   "publish_time": "2026-12-03T04:22:35+08:00",
+   "fetch_time": "2026-12-03T04:30:01+08:00",
+   "important": true,
+   "url": "",
+   "raw": {
+    "id": "20261203042235131800",
+    "time": "2026-12-03 04:22:35",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "美参议员桑德斯称AI已构成国家紧急状态 呼吁暂停开发并禁止超级智能",
+     "source": "",
+     "content": "美国联邦参议员伯尼·桑德斯表示，人工智能快速发展已对就业、隐私、儿童身心健康及民主制度构成重大威胁，甚至可能危及人类生存，呼吁国会立即采取行动。他援引多名AI领域专家及企业高管的警告称，先进AI可能迅速超越人类理解和控制能力，带来网络攻击、金融系统及关键基础设施瘫痪等风险。桑德斯表示，AI在适当监管下可以造福社会，但目前缺乏基本安全保障。他计划未来几周与国会议员推动立法，暂停先进AI开发并禁止超级智能技术（Superintelligence），强调不能将人类未来寄托于大型科技公司的自我监管。",
+     "source_link": "",
+     "exclusive_to": [
+      "plus"
+     ]
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     9,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203042714774800",
+   "source": "jin10",
+   "title": "",
+   "content": "据以色列i24News：作为回应，以色列阿拉伯联合名单党领袖艾哈迈德·提比指责“团结”联盟主席贝内特反对埃森科特：“联合名单只是借口——总理职位才是他的执念。”",
+   "publish_time": "2026-12-03T04:27:14+08:00",
+   "fetch_time": "2026-12-03T04:30:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203042714774800",
+    "time": "2026-12-03 04:27:14",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "据以色列i24News：作为回应，以色列阿拉伯联合名单党领袖艾哈迈德·提比指责“团结”联盟主席贝内特反对埃森科特：“联合名单只是借口——总理职位才是他的执念。”",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203042728764800",
+   "source": "jin10",
+   "title": "",
+   "content": "市场消息：苹果(AAPL.O)因屏幕裂痕问题面临iPhone Duo屏幕及零部件短缺。目前，苹果新款iPhone Duo机型的零售库存已有所改善。",
+   "publish_time": "2026-12-03T04:27:28+08:00",
+   "fetch_time": "2026-12-03T04:30:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203042728764800",
+    "time": "2026-12-03 04:27:28",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "市场消息：苹果(AAPL.O)因屏幕裂痕问题面临iPhone Duo屏幕及零部件短缺。目前，苹果新款iPhone Duo机型的零售库存已有所改善。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203043303484800",
+   "source": "jin10",
+   "title": "iPhone Duo屏幕开裂问题持续 苹果维修零部件供应告急",
+   "content": "【iPhone Duo屏幕开裂问题持续 苹果维修零部件供应告急】金十数据12月3日讯，苹果(AAPL.O)零售门店目前面临新款iPhone Duo替换屏幕及其他维修零部件短缺的问题，进一步加剧了这款产品上市以来遭遇的困境。自发布以来，iPhone Duo一直受到屏幕开裂和供应不足等问题困扰。知情人士透露，苹果本周通过内部备忘录通知零售员工，目前维修零部件供应受限的问题预计将于“不久后”得到解决。与此同时，可供消费者购买的新机供应情况已有所改善。苹果零售店员工表示，仍有消费者陆续将屏幕开裂的iPhone Duo送回门店。苹果此前曾表示，在该设备上市销售的首周，只有少数产品受到屏幕开裂问题影响。",
+   "publish_time": "2026-12-03T04:33:03+08:00",
+   "fetch_time": "2026-12-03T04:35:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203043303484800",
+    "time": "2026-12-03 04:33:03",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "【iPhone Duo屏幕开裂问题持续 苹果维修零部件供应告急】金十数据12月3日讯，苹果(AAPL.O)零售门店目前面临新款iPhone Duo替换屏幕及其他维修零部件短缺的问题，进一步加剧了这款产品上市以来遭遇的困境。自发布以来，iPhone Duo一直受到屏幕开裂和供应不足等问题困扰。知情人士透露，苹果本周通过内部备忘录通知零售员工，目前维修零部件供应受限的问题预计将于“不久后”得到解决。与此同时，可供消费者购买的新机供应情况已有所改善。苹果零售店员工表示，仍有消费者陆续将屏幕开裂的iPhone Duo送回门店。苹果此前曾表示，在该设备上市销售的首周，只有少数产品受到屏幕开裂问题影响。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     1,
+     3
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203043305042800",
+   "source": "jin10",
+   "title": "",
+   "content": "伊拉克总理与伊朗总统通电话，讨论地区事态发展及加强稳定的努力。",
+   "publish_time": "2026-12-03T04:33:05+08:00",
+   "fetch_time": "2026-12-03T04:35:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203043305042800",
+    "time": "2026-12-03 04:33:05",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "伊拉克总理与伊朗总统通电话，讨论地区事态发展及加强稳定的努力。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203043330919800",
+   "source": "jin10",
+   "title": "",
+   "content": "亚马逊(AMZN.O)：亚马逊LEO将在普吉特海湾投资近20亿美元，支持超过1400个岗位。",
+   "publish_time": "2026-12-03T04:33:30+08:00",
+   "fetch_time": "2026-12-03T04:35:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203043330919800",
+    "time": "2026-12-03 04:33:30",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "亚马逊(AMZN.O)：亚马逊LEO将在普吉特海湾投资近20亿美元，支持超过1400个岗位。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203043439199800",
+   "source": "jin10",
+   "title": "",
+   "content": "亚马逊(AMZN.O)：西雅图港卫星工厂预计2028年投入运营。",
+   "publish_time": "2026-12-03T04:34:39+08:00",
+   "fetch_time": "2026-12-03T04:35:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203043439199800",
+    "time": "2026-12-03 04:34:39",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "亚马逊(AMZN.O)：西雅图港卫星工厂预计2028年投入运营。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203044410718800",
+   "source": "jin10",
+   "title": "我国首艘全自主巡航AI探鱼无人艇正式发布",
+   "content": "【我国首艘全自主巡航AI探鱼无人艇正式发布】金十数据12月3日讯，我国首艘适配极地、远洋复杂海域的高精自主导航人工智能（AI）探鱼无人艇日前正式发布。该装备把过去“广撒网式”捕捞转变为“精准定位、靶向作业”的智能化捕鱼模式，标志着我国远洋渔业在智能化、低碳化作业领域又迈出关键一步。AI探鱼无人艇由上海海洋大学与中国农业发展集团所属中水集团远洋股份有限公司联合攻关。无人艇长5.7米，续航时间48小时，最大航速25节，可在4级海况下安全航行。",
+   "publish_time": "2026-12-03T04:44:10+08:00",
+   "fetch_time": "2026-12-03T04:45:01+08:00",
+   "important": false,
+   "url": "https://content-static.cctvnews.cctv.com/snow-book/index.html?item_id=5985533881258558835&channelId=1119&toc_style_id=feeds_default&module=ccnews%3A%2F%2Fappclient%2Fpage%2Ffeeds%2Fdetail%3Furl%3Dhttps%253A%252F%252Fcontent-static.cctvnews.cctv.com%252Fsnow-book%252Findex.html%253Fitem_id%253D5985533881258558835%2526channelId%253D1119%2526toc_style_id%253Dfeeds_default",
+   "raw": {
+    "id": "20261203044410718800",
+    "time": "2026-12-03 04:44:10",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "央视",
+     "content": "【我国首艘全自主巡航AI探鱼无人艇正式发布】金十数据12月3日讯，我国首艘适配极地、远洋复杂海域的高精自主导航人工智能（AI）探鱼无人艇日前正式发布。该装备把过去“广撒网式”捕捞转变为“精准定位、靶向作业”的智能化捕鱼模式，标志着我国远洋渔业在智能化、低碳化作业领域又迈出关键一步。AI探鱼无人艇由上海海洋大学与中国农业发展集团所属中水集团远洋股份有限公司联合攻关。无人艇长5.7米，续航时间48小时，最大航速25节，可在4级海况下安全航行。",
+     "source_link": "https://content-static.cctvnews.cctv.com/snow-book/index.html?item_id=5985533881258558835&channelId=1119&toc_style_id=feeds_default&module=ccnews%3A%2F%2Fappclient%2Fpage%2Ffeeds%2Fdetail%3Furl%3Dhttps%253A%252F%252Fcontent-static.cctvnews.cctv.com%252Fsnow-book%252Findex.html%253Fitem_id%253D5985533881258558835%2526channelId%253D1119%2526toc_style_id%253Dfeeds_default",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203045020615800",
+   "source": "jin10",
+   "title": "",
+   "content": "墨西哥驻美国大使拉泽里：美国与墨西哥“始终有可能”达成一项临时贸易协议，供美国总统特朗普和墨西哥总统辛鲍姆在二十国集团峰会上签署。",
+   "publish_time": "2026-12-03T04:50:20+08:00",
+   "fetch_time": "2026-12-03T04:55:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203045020615800",
+    "time": "2026-12-03 04:50:20",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "墨西哥驻美国大使拉泽里：美国与墨西哥“始终有可能”达成一项临时贸易协议，供美国总统特朗普和墨西哥总统辛鲍姆在二十国集团峰会上签署。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203045059295800",
+   "source": "jin10",
+   "title": "",
+   "content": "墨西哥驻美国大使拉泽里：只要美国同意降低“232条款”关税，并给予未来“301条款”关税豁免，双方就仍有达成协议的空间。",
+   "publish_time": "2026-12-03T04:50:59+08:00",
+   "fetch_time": "2026-12-03T04:55:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203045059295800",
+    "time": "2026-12-03 04:50:59",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "墨西哥驻美国大使拉泽里：只要美国同意降低“232条款”关税，并给予未来“301条款”关税豁免，双方就仍有达成协议的空间。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203045131878800",
+   "source": "jin10",
+   "title": "国际油价2日上涨",
+   "content": "【国际油价2日上涨】金十数据12月3日讯，截至当天收盘，纽约商品交易所1月交货的轻质原油期货价格上涨58美分，收于每桶86.99美元，涨幅为0.67%；2月交货的伦敦布伦特原油期货价格上涨54美分，收于每桶95.33美元，涨幅为0.57%。",
+   "publish_time": "2026-12-03T04:51:31+08:00",
+   "fetch_time": "2026-12-03T04:55:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203045131878800",
+    "time": "2026-12-03 04:51:31",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "【国际油价2日上涨】金十数据12月3日讯，截至当天收盘，纽约商品交易所1月交货的轻质原油期货价格上涨58美分，收于每桶86.99美元，涨幅为0.67%；2月交货的伦敦布伦特原油期货价格上涨54美分，收于每桶95.33美元，涨幅为0.57%。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": [
+     {
+      "id": 81511990,
+      "type": "quotes",
+      "title": "布伦特原油",
+      "symbol": "UKOIL.GOODS",
+      "content": "请升级APP后查看"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203045205821800",
+   "source": "jin10",
+   "title": "",
+   "content": "据纽约时报：据直接了解冲突情况的美国官员称，美国和伊朗在霍尔木兹海峡的冲突已达到夏季以来的最高强度，美军遭受的损失比五角大楼公布的要大。",
+   "publish_time": "2026-12-03T04:52:05+08:00",
+   "fetch_time": "2026-12-03T04:55:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203045205821800",
+    "time": "2026-12-03 04:52:05",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "据纽约时报：据直接了解冲突情况的美国官员称，美国和伊朗在霍尔木兹海峡的冲突已达到夏季以来的最高强度，美军遭受的损失比五角大楼公布的要大。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203045656828800",
+   "source": "jin10",
+   "title": "美元指数2日上涨",
+   "content": "【美元指数2日上涨】金十数据12月3日讯，衡量美元对六种主要货币的美元指数当天上涨0.11%，在汇市尾市收于104.839。截至纽约汇市尾市，1欧元兑换1.0838美元，低于前一交易日的1.0860美元；1英镑兑换1.3015美元，高于前一交易日的1.3014美元。1美元兑换160.84日元，和前一交易日持平；1美元兑换0.8493瑞士法郎，高于前一交易日的0.8469瑞士法郎；1美元兑换1.4233加元，低于前一交易日的1.4275加元；1美元兑换10.3232瑞典克朗，高于前一交易日的10.3129瑞典克朗。",
+   "publish_time": "2026-12-03T04:56:56+08:00",
+   "fetch_time": "2026-12-03T05:00:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203045656828800",
+    "time": "2026-12-03 04:56:56",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "【美元指数2日上涨】金十数据12月3日讯，衡量美元对六种主要货币的美元指数当天上涨0.11%，在汇市尾市收于104.839。截至纽约汇市尾市，1欧元兑换1.0838美元，低于前一交易日的1.0860美元；1英镑兑换1.3015美元，高于前一交易日的1.3014美元。1美元兑换160.84日元，和前一交易日持平；1美元兑换0.8493瑞士法郎，高于前一交易日的0.8469瑞士法郎；1美元兑换1.4233加元，低于前一交易日的1.4275加元；1美元兑换10.3232瑞典克朗，高于前一交易日的10.3129瑞典克朗。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": [
+     {
+      "id": 89526828,
+      "type": "quotes",
+      "title": "美元指数",
+      "symbol": "DXY.NYF",
+      "content": "请升级APP后查看"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203050041390800",
+   "source": "jin10",
+   "title": "",
+   "content": "韩国11月外汇储备 4492.6亿美元，前值4431.6亿美元。",
+   "publish_time": "2026-12-03T05:00:41+08:00",
+   "fetch_time": "2026-12-03T05:05:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203050041390800",
+    "time": "2026-12-03 05:00:41",
+    "type": 0,
+    "data": {
+     "content": "韩国11月外汇储备 4492.6亿美元，前值4431.6亿美元。",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": null,
+    "channel": [
+     1,
+     3
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203050154350800",
+   "source": "jin10",
+   "title": "美股收盘：三大股指涨跌不一 英伟达跌3%",
+   "content": "【美股收盘：三大股指涨跌不一 英伟达跌3%】金十数据12月3日讯，美股周三收盘，道指初步收涨0.63%，标普500指数跌0.04%，纳指跌0.45%。伯克希尔哈撒韦(BRK.A.N、BRK.B.N)涨0.79%，英伟达(NVDA.O)跌3%，SK海力士(SKHY.O)跌近2%。量子计算概念股SEALSQ涨35%，实现连续五个交易日大涨。纳斯达克中国金龙指数涨0.73%，爱奇艺(IQ.O)涨5%。",
+   "publish_time": "2026-12-03T05:01:54+08:00",
+   "fetch_time": "2026-12-03T05:05:01+08:00",
+   "important": true,
+   "url": "",
+   "raw": {
+    "id": "20261203050154350800",
+    "time": "2026-12-03 05:01:54",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "【美股收盘：三大股指涨跌不一 英伟达跌3%】金十数据12月3日讯，美股周三收盘，道指初步收涨0.63%，标普500指数跌0.04%，纳指跌0.45%。伯克希尔哈撒韦(BRK.A.N、BRK.B.N)涨0.79%，英伟达(NVDA.O)跌3%，SK海力士(SKHY.O)跌近2%。量子计算概念股SEALSQ涨35%，实现连续五个交易日大涨。纳斯达克中国金龙指数涨0.73%，爱奇艺(IQ.O)涨5%。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 1,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203050518240800",
+   "source": "jin10",
+   "title": "",
+   "content": "金十图示：2026年12月02日（周三）热门中概股行情一览（美股收盘）",
+   "publish_time": "2026-12-03T05:05:18+08:00",
+   "fetch_time": "2026-12-03T05:10:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203050518240800",
+    "time": "2026-12-03 05:05:18",
+    "type": 0,
+    "data": {
+     "pic": "https://flash-scdn.jin10.com/01a23893-61b7-7a36-83b7-d91f0465d531.jpg",
+     "title": "",
+     "source": "",
+     "content": "金十图示：2026年12月02日（周三）热门中概股行情一览（美股收盘）",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     1,
+     3
+    ],
+    "remark": [
+     {
+      "id": 58474460,
+      "pic": "https://flash-scdn.jin10.com/01a23893-61b7-7a36-83b7-d91f0465d531.jpg",
+      "url": "https://miniprogram.jin10.com?path=/pages/redirect/redirect&attr_id=1&category=ChinaConceptsStock_1&data=%5Bobject%20Object%5D&id=68611&type=1",
+      "icon": "https://cdn.jin10.com/assets/minipro/icons/longPic.png",
+      "name": "热门中概股行情一览",
+      "time": "2026-12-03 05:05:00",
+      "type": "miniProgram",
+      "thumb": "https://img.jin10.com/mp/2026/12/03/BYR5AH0xUQ25EazRdNqlT.jpg",
+      "title": "",
+      "status": -1,
+      "attr_id": 1,
+      "secType": 1,
+      "category": "ChinaConceptsStock_1",
+      "fantiPic": "https://flash-scdn.jin10.com/01a23893-61b7-7a36-83b7-d91f0465d531.jpg",
+      "objectID": 68611,
+      "thumb_sm": "https://img.jin10.com/mp/2026/12/03/BYR5AH0xUQ25EazRdNqlT.jpg/lite",
+      "category_name": "热门中概股行情一览"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203050531011800",
+   "source": "jin10",
+   "title": "",
+   "content": "道琼斯指数12月2日（周三）收盘上涨322.05点，涨幅0.63%，报51257.38点； 标普500指数12月2日（周三）收盘下跌2.79点，跌幅0.04%，报7401.41点； 纳斯达克综合指数12月2日（周三）收盘下跌111.03点，跌幅0.45%，报24689.01点。",
+   "publish_time": "2026-12-03T05:05:31+08:00",
+   "fetch_time": "2026-12-03T05:10:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203050531011800",
+    "time": "2026-12-03 05:05:31",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "道琼斯指数12月2日（周三）收盘上涨322.05点，涨幅0.63%，报51257.38点；<br/>标普500指数12月2日（周三）收盘下跌2.79点，跌幅0.04%，报7401.41点；<br/>纳斯达克综合指数12月2日（周三）收盘下跌111.03点，跌幅0.45%，报24689.01点。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203050612707800",
+   "source": "jin10",
+   "title": "",
+   "content": "金十图示：2026年12月02日（周三）美股热门股票行情一览（美股收盘）",
+   "publish_time": "2026-12-03T05:06:12+08:00",
+   "fetch_time": "2026-12-03T05:10:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203050612707800",
+    "time": "2026-12-03 05:06:12",
+    "type": 0,
+    "data": {
+     "pic": "https://flash-scdn.jin10.com/01a23893-9a4e-70a9-aad4-661ff7072da5.jpg",
+     "title": "",
+     "source": "",
+     "content": "金十图示：2026年12月02日（周三）美股热门股票行情一览（美股收盘）",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     1,
+     3
+    ],
+    "remark": [
+     {
+      "id": 91231953,
+      "pic": "https://flash-scdn.jin10.com/01a23893-9a4e-70a9-aad4-661ff7072da5.jpg",
+      "url": "https://miniprogram.jin10.com?path=/pages/redirect/redirect&attr_id=2&category=ChinaConceptsStock_2&data=%5Bobject%20Object%5D&id=68613&type=1",
+      "icon": "https://cdn.jin10.com/assets/minipro/icons/longPic.png",
+      "name": "美股热门股票行情一览",
+      "time": "2026-12-03 05:05:00",
+      "type": "miniProgram",
+      "thumb": "https://img.jin10.com/mp/2026/12/03/Y90M-z23tLo1hcvlMTPtD.jpg",
+      "title": "",
+      "status": -1,
+      "attr_id": 2,
+      "secType": 1,
+      "category": "ChinaConceptsStock_2",
+      "fantiPic": "https://flash-scdn.jin10.com/01a23893-9a4e-70a9-aad4-661ff7072da5.jpg",
+      "objectID": 68613,
+      "thumb_sm": "https://img.jin10.com/mp/2026/12/03/Y90M-z23tLo1hcvlMTPtD.jpg/lite",
+      "category_name": "美股热门股票行情一览"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203050618573800",
+   "source": "jin10",
+   "title": "",
+   "content": "金十图示：2026年12月02日（周三）全球股市指数-美洲市场（收盘）",
+   "publish_time": "2026-12-03T05:06:18+08:00",
+   "fetch_time": "2026-12-03T05:10:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203050618573800",
+    "time": "2026-12-03 05:06:18",
+    "type": 0,
+    "data": {
+     "pic": "https://flash-scdn.jin10.com/01a23893-ba12-7783-9a82-4d810e16d333.jpg",
+     "title": "",
+     "source": "",
+     "content": "金十图示：2026年12月02日（周三）全球股市指数-美洲市场（收盘）",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     1,
+     3
+    ],
+    "remark": [
+     {
+      "id": 81537532,
+      "pic": "https://flash-scdn.jin10.com/01a23893-ba12-7783-9a82-4d810e16d333.jpg",
+      "url": "https://miniprogram.jin10.com?path=/pages/redirect/redirect&attr_id=2&category=StockIndex_2&data=%5Bobject%20Object%5D&id=68615&type=1",
+      "icon": "https://cdn.jin10.com/assets/minipro/icons/longPic.png",
+      "name": "全球股市指数-美洲市场",
+      "time": "2026-12-03 05:05:00",
+      "type": "miniProgram",
+      "thumb": "https://img.jin10.com/mp/2026/12/03/XOryLEfBI6lePRqaDesS8.jpg",
+      "title": "",
+      "status": -1,
+      "attr_id": 2,
+      "secType": 1,
+      "category": "StockIndex_2",
+      "fantiPic": "https://flash-scdn.jin10.com/01a23893-ba12-7783-9a82-4d810e16d333.jpg",
+      "objectID": 68615,
+      "thumb_sm": "https://img.jin10.com/mp/2026/12/03/XOryLEfBI6lePRqaDesS8.jpg/lite",
+      "category_name": "全球股市指数-美洲市场"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203050816588800",
+   "source": "jin10",
+   "title": "",
+   "content": "Snowflake(SNOW.N)扩大与微软(MSFT.O)合作，承诺投入数十亿美元加速智能体企业发展。",
+   "publish_time": "2026-12-03T05:08:16+08:00",
+   "fetch_time": "2026-12-03T05:10:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203050816588800",
+    "time": "2026-12-03 05:08:16",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "Snowflake(SNOW.N)扩大与微软(MSFT.O)合作，承诺投入数十亿美元加速智能体企业发展。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203050932479800",
+   "source": "jin10",
+   "title": "美媒：美伊海峡交火烈度升级 日均需拦截10几架伊朗无人机 近期频繁“防御性”打击伊朗",
+   "content": "【美媒：美伊海峡交火烈度升级 日均需拦截10几架伊朗无人机 近期频繁“防御性”打击伊朗】金十数据12月3日讯，据《纽约时报》援引美国官员报道，美伊围绕霍尔木兹海峡的交火已达到去年夏季以来最高烈度，且美军实际损失高于五角大楼公开披露的数据。11月中旬至月底，伊朗无人机和导弹袭击至少15艘在美军护航下试图驶离海峡的商船，部分船只受损后失去动力。美军平均每天拦截约10几架伊朗无人机，但伊朗也持续击落美军无人机：最近72小时内，美军损失3架，包括2架陆军MQ-1灰鹰和1架空军MQ-9死神，使11月无人机损失增至8架。自2月28日美以对伊朗发动袭击以来，美军累计损失69架无人机，包括18架灰鹰和51架死神，约占死神无人机机队的四分之一，每架造价超过2000万美元。为弥补损失，五角大楼已从负责西半球、亚洲、欧洲和非洲事务的美军战区司令部调拨无人机。 报道还称，过去10天美军几乎每隔一天就袭击霍尔木兹海峡沿岸的伊朗防空导弹阵地和巡航导弹发射设施 ，但未能阻止伊朗继续袭击商船。伊朗还袭击了美国在巴林和科威特的军事基地，11月21日的一次无人机袭击摧毁了巴林一套爱国者防空系统的雷达。持续冲突正消耗美军弹药储备，部分用于拦截伊朗无人机的空对空导弹库存已趋紧。",
+   "publish_time": "2026-12-03T05:09:32+08:00",
+   "fetch_time": "2026-12-03T05:10:00+08:00",
+   "important": true,
+   "url": "",
+   "raw": {
+    "id": "20261203050932479800",
+    "time": "2026-12-03 05:09:32",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "【美媒：美伊海峡交火烈度升级 日均需拦截10几架伊朗无人机 近期频繁“防御性”打击伊朗】金十数据12月3日讯，据《纽约时报》援引美国官员报道，美伊围绕霍尔木兹海峡的交火已达到去年夏季以来最高烈度，且美军实际损失高于五角大楼公开披露的数据。11月中旬至月底，伊朗无人机和导弹袭击至少15艘在美军护航下试图驶离海峡的商船，部分船只受损后失去动力。美军平均每天拦截约10几架伊朗无人机，但伊朗也持续击落美军无人机：最近72小时内，美军损失3架，包括2架陆军MQ-1灰鹰和1架空军MQ-9死神，使11月无人机损失增至8架。自2月28日美以对伊朗发动袭击以来，美军累计损失69架无人机，包括18架灰鹰和51架死神，约占死神无人机机队的四分之一，每架造价超过2000万美元。为弥补损失，五角大楼已从负责西半球、亚洲、欧洲和非洲事务的美军战区司令部调拨无人机。<b>报道还称，过去10天美军几乎每隔一天就袭击霍尔木兹海峡沿岸的伊朗防空导弹阵地和巡航导弹发射设施</b>，但未能阻止伊朗继续袭击商船。伊朗还袭击了美国在巴林和科威特的军事基地，11月21日的一次无人机袭击摧毁了巴林一套爱国者防空系统的雷达。持续冲突正消耗美军弹药储备，部分用于拦截伊朗无人机的空对空导弹库存已趋紧。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 1,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203051410330800",
+   "source": "jin10",
+   "title": "",
+   "content": "美国农业部长罗林斯：我们将讨论超加工食品的定义。",
+   "publish_time": "2026-12-03T05:14:10+08:00",
+   "fetch_time": "2026-12-03T05:15:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203051410330800",
+    "time": "2026-12-03 05:14:10",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "美国农业部长罗林斯：我们将讨论超加工食品的定义。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203051755978800",
+   "source": "jin10",
+   "title": "",
+   "content": "美国贸易代表格里尔：市场对301条款关税没有反应。",
+   "publish_time": "2026-12-03T05:17:55+08:00",
+   "fetch_time": "2026-12-03T05:20:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203051755978800",
+    "time": "2026-12-03 05:17:55",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "美国贸易代表格里尔：市场对301条款关税没有反应。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203052012543800",
+   "source": "jin10",
+   "title": "",
+   "content": "美国贸易代表格里尔：（关于301条款关税）市场已经消化了这一消息。",
+   "publish_time": "2026-12-03T05:20:12+08:00",
+   "fetch_time": "2026-12-03T05:25:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203052012543800",
+    "time": "2026-12-03 05:20:12",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "美国贸易代表格里尔：（关于301条款关税）市场已经消化了这一消息。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203052328668800",
+   "source": "jin10",
+   "title": "美国国家安全局敦促立即升级加密技术",
+   "content": "【美国国家安全局敦促立即升级加密技术】金十数据12月3日讯，据AXIOS报道，美国国家安全局（NSA）当地时间周三发文呼吁立即加快现代加密技术的升级进程，称多家人工智能公司已私下披露相关发现，现有加密系统可能因此面临风险。此前曾有多起关于AI发现加密漏洞的传闻在网络上广泛传播，但最终被证明存在夸大成分。报道称，NSA此次发出警告，可能意味着还有尚未公开的重大突破。该机构罕见地明确指出，AI带来的密码学挑战不容忽视，未来只会进一步加剧。 NSA表示，“对手”已经开始收集加密数据，准备在相关破解能力成熟后解密这些信息。 该机构敦促国家安全系统的所有者和供应商，全面清查存在漏洞的加密算法，并提前建立“密码敏捷性”，以便未来及时更新加密系统。即使目前尚未出现能够直接破解现有加密体系的技术突破，NSA的警告仍表明，AI辅助研究正在缩短数字安全防御技术的有效周期，未来还将出现更多重大密码学挑战。不过，NSA未透露哪些企业或加密算法面临风险，也没有说明企业私下披露的发现是否包含此前尚未公开的其他突破。",
+   "publish_time": "2026-12-03T05:23:28+08:00",
+   "fetch_time": "2026-12-03T05:25:01+08:00",
+   "important": true,
+   "url": "",
+   "raw": {
+    "id": "20261203052328668800",
+    "time": "2026-12-03 05:23:28",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "【美国国家安全局敦促立即升级加密技术】金十数据12月3日讯，据AXIOS报道，美国国家安全局（NSA）当地时间周三发文呼吁立即加快现代加密技术的升级进程，称多家人工智能公司已私下披露相关发现，现有加密系统可能因此面临风险。此前曾有多起关于AI发现加密漏洞的传闻在网络上广泛传播，但最终被证明存在夸大成分。报道称，NSA此次发出警告，可能意味着还有尚未公开的重大突破。该机构罕见地明确指出，AI带来的密码学挑战不容忽视，未来只会进一步加剧。<b>NSA表示，“对手”已经开始收集加密数据，准备在相关破解能力成熟后解密这些信息。</b>该机构敦促国家安全系统的所有者和供应商，全面清查存在漏洞的加密算法，并提前建立“密码敏捷性”，以便未来及时更新加密系统。即使目前尚未出现能够直接破解现有加密体系的技术突破，NSA的警告仍表明，AI辅助研究正在缩短数字安全防御技术的有效周期，未来还将出现更多重大密码学挑战。不过，NSA未透露哪些企业或加密算法面临风险，也没有说明企业私下披露的发现是否包含此前尚未公开的其他突破。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 1,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": [
+     {
+      "id": 33993668,
+      "link": "https://www.jin10.com/feature/2026/06/08/plus/index.html#/?id=11464",
+      "type": "plus_link",
+      "title": "紧迫性何在？",
+      "annotationId": 11464
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203052523292800",
+   "source": "jin10",
+   "title": "",
+   "content": "美国卫生部长肯尼迪：我们正在提出首个关于超加工食品的统一研究定义。",
+   "publish_time": "2026-12-03T05:25:23+08:00",
+   "fetch_time": "2026-12-03T05:30:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203052523292800",
+    "time": "2026-12-03 05:25:23",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "美国卫生部长肯尼迪：我们正在提出首个关于超加工食品的统一研究定义。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203052526883800",
+   "source": "jin10",
+   "title": "",
+   "content": "金十图示：2026年12月02日（周三）华尔街恐惧与贪婪指数（美盘后）",
+   "publish_time": "2026-12-03T05:25:26+08:00",
+   "fetch_time": "2026-12-03T05:35:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203052526883800",
+    "time": "2026-12-03 05:25:26",
+    "type": 0,
+    "data": {
+     "pic": "https://flash-scdn.jin10.com/01a23895-fb0d-73a1-97ba-a83a8b418f17.jpg",
+     "title": "",
+     "source": "",
+     "content": "金十图示：2026年12月02日（周三）华尔街恐惧与贪婪指数（美盘后）",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     1
+    ],
+    "remark": [
+     {
+      "id": 71479648,
+      "pic": "https://flash-scdn.jin10.com/01a23895-fb0d-73a1-97ba-a83a8b418f17.jpg",
+      "url": "https://miniprogram.jin10.com?path=/pages/redirect/redirect&attr_id=2&category=Greedy_2&data=%5Bobject%20Object%5D&id=68617&type=1",
+      "icon": "https://cdn.jin10.com/assets/minipro/icons/longPic.png",
+      "name": "华尔街恐惧与贪婪指数-美盘后",
+      "time": "2026-12-03 05:08:00",
+      "type": "miniProgram",
+      "thumb": "https://img.jin10.com/mp/2026/12/03/MVK5HMWq8aERdRA7g6yPP.jpg",
+      "title": "",
+      "status": -1,
+      "attr_id": 2,
+      "secType": 1,
+      "category": "Greedy_2",
+      "fantiPic": "https://flash-scdn.jin10.com/01a23895-fb0d-73a1-97ba-a83a8b418f17.jpg",
+      "objectID": 68617,
+      "thumb_sm": "https://img.jin10.com/mp/2026/12/03/MVK5HMWq8aERdRA7g6yPP.jpg/lite",
+      "category_name": "华尔街恐惧与贪婪指数-美盘后"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203053005692800",
+   "source": "jin10",
+   "title": "",
+   "content": "据日经新闻：日本计划将公司债市场规模扩大一倍至300万亿日元，以补充银行贷款。",
+   "publish_time": "2026-12-03T05:30:05+08:00",
+   "fetch_time": "2026-12-03T05:35:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203053005692800",
+    "time": "2026-12-03 05:30:05",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "<b>据日经新闻：日本计划将公司债市场规模扩大一倍至300万亿日元，以补充银行贷款。</b>",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203053123618800",
+   "source": "jin10",
+   "title": "",
+   "content": "美国卫生部长肯尼迪：如果加工食品含有添加色素、无营养价值的甜味剂或化学防腐剂，就属于加工食品。",
+   "publish_time": "2026-12-03T05:31:23+08:00",
+   "fetch_time": "2026-12-03T05:35:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203053123618800",
+    "time": "2026-12-03 05:31:23",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "美国卫生部长肯尼迪：如果加工食品含有添加色素、无营养价值的甜味剂或化学防腐剂，就属于加工食品。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203053747892800",
+   "source": "jin10",
+   "title": "",
+   "content": "据英国金融时报：贝莱德计划设立英国养老金超级基金，尚待监管部门批准。",
+   "publish_time": "2026-12-03T05:37:47+08:00",
+   "fetch_time": "2026-12-03T05:40:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203053747892800",
+    "time": "2026-12-03 05:37:47",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "据英国金融时报：贝莱德计划设立英国养老金超级基金，尚待监管部门批准。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203054015867800",
+   "source": "jin10",
+   "title": "",
+   "content": "据华盛顿观察家报：美国白宫国家经济委员会主任哈塞特将于周五召开会议讨论通胀问题。",
+   "publish_time": "2026-12-03T05:40:15+08:00",
+   "fetch_time": "2026-12-03T05:45:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203054015867800",
+    "time": "2026-12-03 05:40:15",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "<b>据华盛顿观察家报：美国白宫国家经济委员会主任哈塞特将于周五召开会议讨论通胀问题。</b>",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203054214783800",
+   "source": "jin10",
+   "title": "",
+   "content": "据华盛顿观察家报：美国总统特朗普考虑将资本利得按通胀指数化。",
+   "publish_time": "2026-12-03T05:42:14+08:00",
+   "fetch_time": "2026-12-03T05:45:00+08:00",
+   "important": true,
+   "url": "",
+   "raw": {
+    "id": "20261203054214783800",
+    "time": "2026-12-03 05:42:14",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "据华盛顿观察家报：美国总统特朗普考虑将资本利得按通胀指数化。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 1,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": [
+     {
+      "id": 77848123,
+      "link": "https://www.jin10.com/feature/2026/06/08/plus/index.html#/?id=11465",
+      "type": "plus_link",
+      "title": "资本利得通胀调整",
+      "annotationId": 11465
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203054320484800",
+   "source": "jin10",
+   "title": "",
+   "content": "据Punchbowl：美国总统特朗普昨晚致电美国参议院民主党领袖舒默。",
+   "publish_time": "2026-12-03T05:43:20+08:00",
+   "fetch_time": "2026-12-03T05:45:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203054320484800",
+    "time": "2026-12-03 05:43:20",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "据Punchbowl：美国总统特朗普昨晚致电美国参议院民主党领袖舒默。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203060002353800",
+   "source": "jin10",
+   "title": "",
+   "content": "澳大利亚11月标普全球综合PMI终值 46.3，前值46.1。",
+   "publish_time": "2026-12-03T06:00:02+08:00",
+   "fetch_time": "2026-12-03T06:05:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203060002353800",
+    "time": "2026-12-03 06:00:02",
+    "type": 0,
+    "data": {
+     "content": "澳大利亚11月标普全球综合PMI终值 46.3，前值46.1。",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": null,
+    "channel": [
+     1,
+     3
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203060002354800",
+   "source": "jin10",
+   "title": "",
+   "content": "澳大利亚11月标普全球服务业PMI终值 46.3，前值46.2。",
+   "publish_time": "2026-12-03T06:00:02+08:00",
+   "fetch_time": "2026-12-03T06:05:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203060002354800",
+    "time": "2026-12-03 06:00:02",
+    "type": 0,
+    "data": {
+     "content": "澳大利亚11月标普全球服务业PMI终值 46.3，前值46.2。",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": null,
+    "channel": [
+     1,
+     3
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203060140109800",
+   "source": "jin10",
+   "title": "",
+   "content": "美国众议院少数党领袖杰弗里斯：拒绝支持不够严格的立法者股票交易禁令。",
+   "publish_time": "2026-12-03T06:01:40+08:00",
+   "fetch_time": "2026-12-03T06:05:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203060140109800",
+    "time": "2026-12-03 06:01:40",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "美国众议院少数党领袖杰弗里斯：拒绝支持不够严格的立法者股票交易禁令。",
+     "vip_level": 0,
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203060348418800",
+   "source": "jin10",
+   "title": "美联储12月加息25个基点的概率为91.5%",
+   "content": "【美联储12月加息25个基点的概率为91.5%】金十数据12月3日讯，据CME“美联储观察”：美联储12月加息25个基点的概率为91.5%，加息50个基点的概率为8.5%。美联储到明年1月累计加息25个基点的概率24.3%，累计加息50个基点的概率为69.5%，累计加息75个基点的概率为6.3%。",
+   "publish_time": "2026-12-03T06:03:48+08:00",
+   "fetch_time": "2026-12-03T06:05:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203060348418800",
+    "time": "2026-12-03 06:03:48",
+    "type": 0,
+    "data": {
+     "pic": "https://flash-scdn.jin10.com/01a238c5-c0b0-7be9-922b-57400ff8b477.jpg",
+     "title": "",
+     "source": "",
+     "content": "【美联储12月加息25个基点的概率为91.5%】金十数据12月3日讯，据CME“美联储观察”：美联储12月加息25个基点的概率为91.5%，加息50个基点的概率为8.5%。美联储到明年1月累计加息25个基点的概率24.3%，累计加息50个基点的概率为69.5%，累计加息75个基点的概率为6.3%。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     1,
+     2,
+     3
+    ],
+    "remark": [
+     {
+      "id": 42889980,
+      "pic": "https://flash-scdn.jin10.com/01a238c5-c0b0-7be9-922b-57400ff8b477.jpg",
+      "url": "https://miniprogram.jin10.com?path=/pages/redirect/redirect&attr_id=0&category=interestRateForecast&data=%5Bobject%20Object%5D&id=68619&type=1",
+      "icon": "https://cdn.jin10.com/assets/minipro/icons/longPic.png",
+      "name": "美联储利率预测",
+      "time": "2026-12-03 06:00:00",
+      "type": "miniProgram",
+      "thumb": "https://img.jin10.com/mp/2026/12/03/4eJfhkm6b65W1RqvZOdBM.jpg",
+      "title": "",
+      "status": -1,
+      "attr_id": 0,
+      "secType": 1,
+      "category": "interestRateForecast",
+      "fantiPic": "https://flash-scdn.jin10.com/01a238c5-c0b0-7be9-922b-57400ff8b477.jpg",
+      "objectID": 68619,
+      "thumb_sm": "https://img.jin10.com/mp/2026/12/03/4eJfhkm6b65W1RqvZOdBM.jpg/lite",
+      "category_name": "美联储利率预测"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203060433638800",
+   "source": "jin10",
+   "title": "金十数据整理：中东局势跟踪（12月3日）",
+   "content": "【金十数据整理：中东局势跟踪（12月3日）】 冲突情况： 1. 伊朗议长“承认”美国封锁效果，称其危害甚于战争。 2. 伊朗外交部：伊朗有权采取一切必要措施应对美国海上封锁和经济制裁。 3. 据伊朗媒体报道，伊朗武装部队总参谋长阿卜杜拉希表示，若伊朗炼油厂遭袭，德黑兰将对地区基础设施实施报复，打击规模和方式将使封锁霍尔木兹海峡变得没有必要。 海峡情况： 1. 伊朗称12月1日晚两艘油轮在霍尔木兹海峡海域发生爆炸。 2. 伊朗革命卫队：若美国声称霍尔木兹海峡开放，应邀请国际记者现场见证。 3. 英国海事贸易组织：收到报告称，一艘液化天然气油轮在驶出霍尔木兹海峡时遭不明发射物击中，船员安全。 4. 据纽约时报：据直接了解冲突情况的美国官员称，美国和伊朗在霍尔木兹海峡的冲突已达到夏季以来的最高强度，日均需拦截10几架伊朗无人机，美军遭受的损失比五角大楼公布的要大。 其他情况： 1. 消息人士：以情报部门长官反对由以方单独打击伊朗。 2. 美媒：俄罗斯专家正在帮助伊朗发展洲际弹道导弹技术。 3. 美财政部：“经济弃儿行动”实施百日，伊朗政权面临多重经济压力。 4. 美国财政部拟切断阿联酋银行分支机构的业务，因其涉与伊朗交易。 5. 叙利亚驻土耳其大使馆关闭14年后重新开放。 6. 伊拉克总理与伊朗总统通电话，讨论地区事态发展及加强稳定的努力。",
+   "publish_time": "2026-12-03T06:04:33+08:00",
+   "fetch_time": "2026-12-03T06:25:00+08:00",
+   "important": true,
+   "url": "",
+   "raw": {
+    "id": "20261203060433638800",
+    "time": "2026-12-03 06:04:33",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "【金十数据整理：中东局势跟踪（12月3日）】<br/><b>冲突情况：</b><br/><span class=\"section-news\">1. 伊朗议长“承认”美国封锁效果，称其危害甚于战争。</span><br/><span class=\"section-news\">2. 伊朗外交部：伊朗有权采取一切必要措施应对美国海上封锁和经济制裁。</span><br/><span class=\"section-news\">3. 据伊朗媒体报道，伊朗武装部队总参谋长阿卜杜拉希表示，若伊朗炼油厂遭袭，德黑兰将对地区基础设施实施报复，打击规模和方式将使封锁霍尔木兹海峡变得没有必要。</span><br/><b>海峡情况：</b><br/><span class=\"section-news\">1. 伊朗称12月1日晚两艘油轮在霍尔木兹海峡海域发生爆炸。</span><br/><span class=\"section-news\">2. 伊朗革命卫队：若美国声称霍尔木兹海峡开放，应邀请国际记者现场见证。</span><br/><span class=\"section-news\">3. 英国海事贸易组织：收到报告称，一艘液化天然气油轮在驶出霍尔木兹海峡时遭不明发射物击中，船员安全。</span><br/><span class=\"section-news\">4. 据纽约时报：据直接了解冲突情况的美国官员称，美国和伊朗在霍尔木兹海峡的冲突已达到夏季以来的最高强度，日均需拦截10几架伊朗无人机，美军遭受的损失比五角大楼公布的要大。</span><br/><b>其他情况：</b><br/><span class=\"section-news\">1. 消息人士：以情报部门长官反对由以方单独打击伊朗。</span><br/><span class=\"section-news\">2. 美媒：俄罗斯专家正在帮助伊朗发展洲际弹道导弹技术。</span><br/><span class=\"section-news\">3. 美财政部：“经济弃儿行动”实施百日，伊朗政权面临多重经济压力。</span><br/><span class=\"section-news\">4. 美国财政部拟切断阿联酋银行分支机构的业务，因其涉与伊朗交易。</span><br/><span class=\"section-news\">5. 叙利亚驻土耳其大使馆关闭14年后重新开放。</span><br/><span class=\"section-news\">6. 伊拉克总理与伊朗总统通电话，讨论地区事态发展及加强稳定的努力。</span>",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 1,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203062042436800",
+   "source": "jin10",
+   "title": "",
+   "content": "市场消息：美国众议院常设特别情报委员会主席要求英伟达(NVDA.O)CEO黄仁勋出席一场机密听证会。",
+   "publish_time": "2026-12-03T06:20:42+08:00",
+   "fetch_time": "2026-12-03T06:25:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203062042436800",
+    "time": "2026-12-03 06:20:42",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "市场消息：美国众议院常设特别情报委员会主席要求英伟达(NVDA.O)CEO黄仁勋出席一场机密听证会。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203062248547800",
+   "source": "jin10",
+   "title": "",
+   "content": "白宫周五开会 再次考虑推动按通胀调整资本利得税 金十数据12月3日讯，据华盛顿观察家报报道，美国白宫高级官员将于周五举行会议，讨论是否向美国总统特朗普提供行政层面的政策选项，以将资本利得与通胀挂钩。美国白宫国家经济委员会主任哈塞特周二透露了这一计划。哈塞特表示：“这将带来非常积极的影响。原因在于，对通胀造成的账面收益征税，并不是真正的收益，而且会产生锁定效应，导致资本停留在原来的地方。”哈塞特继续表示：“人们出售资产实现资本利得，然后将资金投资于全新的事物，这正是经济保持活力的来源。目前，人们将不得不为拜登执政时期的通胀支付大量税款，税率可能达到20%多。你20%的收益将被征税，但这实际上并不是真正的收益。这是一项非常糟糕的政策。”按照通胀调整资本利得税基数，意味着通过上调资产的原始购买成本，降低出售资产时需要缴纳的联邦税款，从而消除市场通胀造成的所谓“幽灵收益”。财政保守派估计，这项潜在的新政未来十年可能减税多达1万亿美元。",
+   "publish_time": "2026-12-03T06:22:48+08:00",
+   "fetch_time": "2026-12-03T06:30:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203062248547800",
+    "time": "2026-12-03 06:22:48",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "白宫周五开会 再次考虑推动按通胀调整资本利得税",
+     "source": "",
+     "content": "金十数据12月3日讯，据华盛顿观察家报报道，美国白宫高级官员将于周五举行会议，讨论是否向美国总统特朗普提供行政层面的政策选项，以将资本利得与通胀挂钩。美国白宫国家经济委员会主任哈塞特周二透露了这一计划。哈塞特表示：“这将带来非常积极的影响。原因在于，对通胀造成的账面收益征税，并不是真正的收益，而且会产生锁定效应，导致资本停留在原来的地方。”哈塞特继续表示：“人们出售资产实现资本利得，然后将资金投资于全新的事物，这正是经济保持活力的来源。目前，人们将不得不为拜登执政时期的通胀支付大量税款，税率可能达到20%多。你20%的收益将被征税，但这实际上并不是真正的收益。这是一项非常糟糕的政策。”按照通胀调整资本利得税基数，意味着通过上调资产的原始购买成本，降低出售资产时需要缴纳的联邦税款，从而消除市场通胀造成的所谓“幽灵收益”。财政保守派估计，这项潜在的新政未来十年可能减税多达1万亿美元。",
+     "source_link": "",
+     "exclusive_to": [
+      "plus"
+     ]
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     9,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203062549150800",
+   "source": "jin10",
+   "title": "",
+   "content": "据NBC新闻：美国众议院情报委员会要求于12月9日就英伟达(NVDA.O)CEO黄仁勋举行听证会。",
+   "publish_time": "2026-12-03T06:25:49+08:00",
+   "fetch_time": "2026-12-03T06:30:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203062549150800",
+    "time": "2026-12-03 06:25:49",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "据NBC新闻：美国众议院情报委员会要求于12月9日就英伟达(NVDA.O)CEO黄仁勋举行听证会。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203062616333800",
+   "source": "jin10",
+   "title": "",
+   "content": "据The Information：OpenAI已与AI代理初创公司Cowboy Labs进行洽谈，考虑进行收购。",
+   "publish_time": "2026-12-03T06:26:16+08:00",
+   "fetch_time": "2026-12-03T06:30:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203062616333800",
+    "time": "2026-12-03 06:26:16",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "据The Information：OpenAI已与AI代理初创公司Cowboy Labs进行洽谈，考虑进行收购。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     1,
+     3
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203062856884800",
+   "source": "jin10",
+   "title": "",
+   "content": "美国商务部长卢特尼克表示其没什么好隐瞒的，将于17日出席听证会。",
+   "publish_time": "2026-12-03T06:28:56+08:00",
+   "fetch_time": "2026-12-03T06:30:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203062856884800",
+    "time": "2026-12-03 06:28:56",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "美国商务部长卢特尼克表示其没什么好隐瞒的，将于17日出席听证会。",
+     "source_link": "",
+     "exclusive_to": [
+      "plus"
+     ]
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     9,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203062921917800",
+   "source": "jin10",
+   "title": "美媒：OpenAI考虑收购AI代理初创公司Cowboy Labs",
+   "content": "【美媒：OpenAI考虑收购AI代理初创公司Cowboy Labs】金十数据12月3日讯，据The Information报道，知情人士透露，OpenAI已与初创公司Cowboy Labs就潜在收购事宜进行谈判。Cowboy Labs运营着一个市场平台，开发者可以通过该平台买卖自己开发的智能体（Agent）。目前尚不清楚双方谈判的最新进展。一位知情人士表示，双方近期仍在继续接触；另一位知情人士则称，谈判目前已处于停滞状态。",
+   "publish_time": "2026-12-03T06:29:21+08:00",
+   "fetch_time": "2026-12-03T06:30:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203062921917800",
+    "time": "2026-12-03 06:29:21",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "【美媒：OpenAI考虑收购AI代理初创公司Cowboy Labs】金十数据12月3日讯，据The Information报道，知情人士透露，OpenAI已与初创公司Cowboy Labs就潜在收购事宜进行谈判。Cowboy Labs运营着一个市场平台，开发者可以通过该平台买卖自己开发的智能体（Agent）。目前尚不清楚双方谈判的最新进展。一位知情人士表示，双方近期仍在继续接触；另一位知情人士则称，谈判目前已处于停滞状态。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203062956826800",
+   "source": "jin10",
+   "title": "1—10月我国软件业务收入同比增长8.1% 利润总额增势平稳",
+   "content": "【1—10月我国软件业务收入同比增长8.1% 利润总额增势平稳】金十数据12月3日讯，从工业和信息化部了解到，今年前10个月，我国软件和信息技术服务业运行态势良好，软件业务收入稳健增长，利润总额增势平稳。数据显示，今年前10个月，我国软件业务收入超过13万亿元，同比增长8.1%；软件业利润总额同比增长0.9%。软件业务出口保持较快增长，1—10月份软件业务出口585.2亿美元，同比增长12.4%。",
+   "publish_time": "2026-12-03T06:29:56+08:00",
+   "fetch_time": "2026-12-03T06:30:01+08:00",
+   "important": false,
+   "url": "https://content-static.cctvnews.cctv.com/snow-book/index.html?item_id=8517161299678836937&channelId=1027&toc_style_id=feeds_default&module=ccnews%3A%2F%2Fappclient%2Fpage%2Ffeeds%2Fdetail%3Furl%3Dhttps%253A%252F%252Fcontent-static.cctvnews.cctv.com%252Fsnow-book%252Findex.html%253Fitem_id%253D8517161299678836937%2526channelId%253D1027%2526toc_style_id%253Dfeeds_default",
+   "raw": {
+    "id": "20261203062956826800",
+    "time": "2026-12-03 06:29:56",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "央视",
+     "content": "【1—10月我国软件业务收入同比增长8.1% 利润总额增势平稳】金十数据12月3日讯，从工业和信息化部了解到，今年前10个月，我国软件和信息技术服务业运行态势良好，软件业务收入稳健增长，利润总额增势平稳。数据显示，今年前10个月，我国软件业务收入超过13万亿元，同比增长8.1%；软件业利润总额同比增长0.9%。软件业务出口保持较快增长，1—10月份软件业务出口585.2亿美元，同比增长12.4%。",
+     "source_link": "https://content-static.cctvnews.cctv.com/snow-book/index.html?item_id=8517161299678836937&channelId=1027&toc_style_id=feeds_default&module=ccnews%3A%2F%2Fappclient%2Fpage%2Ffeeds%2Fdetail%3Furl%3Dhttps%253A%252F%252Fcontent-static.cctvnews.cctv.com%252Fsnow-book%252Findex.html%253Fitem_id%253D8517161299678836937%2526channelId%253D1027%2526toc_style_id%253Dfeeds_default",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203063223805800",
+   "source": "jin10",
+   "title": "",
+   "content": "金十数据整理：昨日今晨重要新闻汇总（2026-12-03） 国内新闻 1. 市场监管总局将强化重点领域反垄断监管执法。 2. 国务院国资委：组建中国特种化工集团有限公司。 3. 李强同主要国际经济组织负责人举行“1+10”对话会。 4. 富时中国A50指数季度调整：纳入江苏银行、宁波银行等8股。 5. 中办、国办：到2030年免费教育范围稳步扩大，普通高中学位供给持续增加。 国际新闻 1. 据悉白宫高官哈塞特将于周五召开会议讨论通胀问题，或推动资本利得按通胀指数化。 2. 美国11月ADP就业人数增加7.6万人，低于市场预期。 3. 马斯克推进SpaceX与特斯拉合并，与英特尔洽谈AI芯片代工。 4. 日媒：日美财长明晚将举行线上会谈，双方将讨论日元汇率。 5. 美国国家安全局敦促立即升级加密技术，称“对手”已经开始收集加密数据待日后解密。 6. 中东局势— ①美媒：美伊海峡交火烈度升级，日均需拦截10几架伊朗无人机，近期频繁“防御性”打击伊朗。 ②美媒：俄罗斯协助伊朗研发洲际导弹，特朗普已获简报。 ③美财政部：“经济弃儿行动”实施百日，伊朗政权面临多重经济压力。 ④消息人士：以色列摩萨德局长戈夫曼反对由以方单独打击伊朗。 ⑤伊朗威胁称，若本国设施遭袭，将摧毁地区能源基础设施。",
+   "publish_time": "2026-12-03T06:32:23+08:00",
+   "fetch_time": "2026-12-03T06:40:01+08:00",
+   "important": true,
+   "url": "",
+   "raw": {
+    "id": "20261203063223805800",
+    "time": "2026-12-03 06:32:23",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "金十数据整理：昨日今晨重要新闻汇总（2026-12-03）",
+     "source": "",
+     "content": "<b>国内新闻</b><br/><span class=\"section-news\">1. 市场监管总局将强化重点领域反垄断监管执法。</span><br/><span class=\"section-news\">2. 国务院国资委：组建中国特种化工集团有限公司。</span><br/><span class=\"section-news\">3. 李强同主要国际经济组织负责人举行“1+10”对话会。</span><br/><span class=\"section-news\">4. 富时中国A50指数季度调整：纳入江苏银行、宁波银行等8股。</span><br/><span class=\"section-news\">5. 中办、国办：到2030年免费教育范围稳步扩大，普通高中学位供给持续增加。</span><br/><b>国际新闻</b><br/><span class=\"section-news\">1. 据悉白宫高官哈塞特将于周五召开会议讨论通胀问题，或推动资本利得按通胀指数化。</span><br/><span class=\"section-news\">2. 美国11月ADP就业人数增加7.6万人，低于市场预期。</span><br/><span class=\"section-news\">3. 马斯克推进SpaceX与特斯拉合并，与英特尔洽谈AI芯片代工。</span><br/><span class=\"section-news\">4. 日媒：日美财长明晚将举行线上会谈，双方将讨论日元汇率。</span><br/><span class=\"section-news\">5. 美国国家安全局敦促立即升级加密技术，称“对手”已经开始收集加密数据待日后解密。</span><br/><span class=\"section-news\">6. 中东局势—<br/>①美媒：美伊海峡交火烈度升级，日均需拦截10几架伊朗无人机，近期频繁“防御性”打击伊朗。<br/>②美媒：俄罗斯协助伊朗研发洲际导弹，特朗普已获简报。<br/>③美财政部：“经济弃儿行动”实施百日，伊朗政权面临多重经济压力。<br/>④消息人士：以色列摩萨德局长戈夫曼反对由以方单独打击伊朗。<br/>⑤伊朗威胁称，若本国设施遭袭，将摧毁地区能源基础设施。</span>",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 1,
+    "tags": [],
+    "channel": [
+     1,
+     3
+    ],
+    "remark": [
+     {
+      "id": 19054541,
+      "url": "https://miniprogram.jin10.com?path=/pages/redirect/redirect&data=%5Bobject%20Object%5D&id=60424&type=8",
+      "icon": "",
+      "type": "miniProgram",
+      "thumb": "https://img.jin10.com/mp/2026/12/03/O5836OEOWaFc1u0cX0saJ.jpg",
+      "title": "金十数据整理：昨日今晨重要新闻汇总（2026-12-03）",
+      "secType": 8,
+      "objectID": 60424
+     },
+     {
+      "id": 46646973,
+      "type": "quotes",
+      "title": "富时中国A50指数连续",
+      "symbol": "SGXCN.SGX",
+      "content": "请升级APP后查看"
+     },
+     {
+      "id": 35357198,
+      "type": "quotes",
+      "title": "宁波银行",
+      "symbol": "002142.SZ",
+      "content": "请升级APP后查看"
+     },
+     {
+      "id": 21089617,
+      "type": "quotes",
+      "title": "江苏银行",
+      "symbol": "600919.SH",
+      "content": "请升级APP后查看"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203063650563800",
+   "source": "jin10",
+   "title": "",
+   "content": "市场消息：美国总统特朗普正在征询人选，评估由谁接替美国国防部长赫格塞思。",
+   "publish_time": "2026-12-03T06:36:50+08:00",
+   "fetch_time": "2026-12-03T06:40:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203063650563800",
+    "time": "2026-12-03 06:36:50",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "<b>市场消息：美国总统特朗普正在征询人选，评估由谁接替美国国防部长赫格塞思。</b>",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203064045724800",
+   "source": "jin10",
+   "title": "",
+   "content": "微软(MSFT.O)宣布季度股息为每股0.98美元。",
+   "publish_time": "2026-12-03T06:40:45+08:00",
+   "fetch_time": "2026-12-03T06:45:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203064045724800",
+    "time": "2026-12-03 06:40:45",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "微软(MSFT.O)宣布季度股息为每股0.98美元。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203064310035800",
+   "source": "jin10",
+   "title": "美媒：特朗普寻觅接替防长赫格塞思的潜在人选",
+   "content": "【美媒：特朗普寻觅接替防长赫格塞思的潜在人选】金十数据12月3日讯，据华盛顿邮报报道，四位知情人士透露，美国总统特朗普已向助手及盟友询问国防部长赫格塞思的潜在接替人选。目前尚不清楚特朗普是否打算更换国防部长。但知情人士称，在感恩节期间于佛罗里达州海湖庄园度过的五天假期中，特朗普曾向朋友和顾问征询五角大楼负责人职位的潜在人选。据这些人士透露，目前浮现的人选包括中央情报局局长约翰·拉特克利夫和佛罗里达州州长罗恩·德桑蒂斯。其中一位知情人士还表示，11月竞选连任失利的阿拉斯加州参议员丹·沙利文也曾被提及。另一位了解相关讨论的人士表示，特朗普政府官员数周来一直在讨论赫格塞思的去留，而总统对接替人选的询问表明，国防部长最终离职似乎已是“不可避免之事”。一名前政府官员将相关情绪概括为：“问题不是他会不会离职，而是什么时候离职。”",
+   "publish_time": "2026-12-03T06:43:10+08:00",
+   "fetch_time": "2026-12-03T06:45:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203064310035800",
+    "time": "2026-12-03 06:43:10",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "【美媒：特朗普寻觅接替防长赫格塞思的潜在人选】金十数据12月3日讯，据华盛顿邮报报道，四位知情人士透露，美国总统特朗普已向助手及盟友询问国防部长赫格塞思的潜在接替人选。目前尚不清楚特朗普是否打算更换国防部长。但知情人士称，在感恩节期间于佛罗里达州海湖庄园度过的五天假期中，特朗普曾向朋友和顾问征询五角大楼负责人职位的潜在人选。据这些人士透露，目前浮现的人选包括中央情报局局长约翰·拉特克利夫和佛罗里达州州长罗恩·德桑蒂斯。其中一位知情人士还表示，11月竞选连任失利的阿拉斯加州参议员丹·沙利文也曾被提及。另一位了解相关讨论的人士表示，特朗普政府官员数周来一直在讨论赫格塞思的去留，而总统对接替人选的询问表明，国防部长最终离职似乎已是“不可避免之事”。一名前政府官员将相关情绪概括为：“问题不是他会不会离职，而是什么时候离职。”",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203065000001800",
+   "source": "jin10",
+   "title": "今日重点关注的财经数据与事件：2026年12月3日 周四",
+   "content": "【今日重点关注的财经数据与事件：2026年12月3日 周四】 ① 09:45 中国11月RatingDog服务业PMI ② 16:50 法国11月服务业PMI终值 ③ 16:55 德国11月服务业PMI终值 ④ 17:00 欧元区11月服务业PMI终值 ⑤ 17:00 欧洲央行行长拉加德举行对话 ⑥ 17:30 英国11月服务业PMI终值 ⑦ 18:00 欧元区10月PPI月率 ⑧ 18:30 美国11月挑战者企业裁员人数 ⑨ 21:30 美国至11月28日当周初请失业金人数 ⑩ 22:45 美国11月标普全球服务业PMI终值 ⑪ 23:00 美国11月ISM非制造业PMI ⑫ 23:00 美国10月工厂订单月率 ⑬ 23:00 黄仁勋出席美国参议院听证会 ⑭ 23:30 美国至11月27日当周EIA天然气库存",
+   "publish_time": "2026-12-03T06:50:00+08:00",
+   "fetch_time": "2026-12-03T07:00:01+08:00",
+   "important": true,
+   "url": "",
+   "raw": {
+    "id": "20261203065000001800",
+    "time": "2026-12-03 06:50:00",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "【今日重点关注的财经数据与事件：2026年12月3日 周四】<br/>\n① 09:45 中国11月RatingDog服务业PMI<br/>\n② 16:50 法国11月服务业PMI终值<br/>\n③ 16:55 德国11月服务业PMI终值<br/>\n④ 17:00 欧元区11月服务业PMI终值<br/>\n⑤ 17:00 欧洲央行行长拉加德举行对话<br/>\n⑥ 17:30 英国11月服务业PMI终值<br/>\n⑦ 18:00 欧元区10月PPI月率<br/>\n⑧ 18:30 美国11月挑战者企业裁员人数<br/>\n⑨ 21:30 美国至11月28日当周初请失业金人数<br/>\n⑩ 22:45 美国11月标普全球服务业PMI终值<br/>\n⑪ 23:00 美国11月ISM非制造业PMI<br/>\n⑫ 23:00 美国10月工厂订单月率<br/>\n⑬ 23:00 黄仁勋出席美国参议院听证会<br/>\n⑭ 23:30 美国至11月27日当周EIA天然气库存",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 1,
+    "tags": [],
+    "channel": [
+     1
+    ],
+    "remark": [
+     {
+      "id": 1024,
+      "link": "https://rili.jin10.com/day/2026-12-03",
+      "type": "link",
+      "title": "相关链接"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203065532010800",
+   "source": "jin10",
+   "title": "",
+   "content": "市场消息：沙特首都利雅得传出巨大爆炸声。",
+   "publish_time": "2026-12-03T06:55:32+08:00",
+   "fetch_time": "2026-12-03T07:00:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203065532010800",
+    "time": "2026-12-03 06:55:32",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "市场消息：沙特首都利雅得传出巨大爆炸声。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203070025513800",
+   "source": "jin10",
+   "title": "",
+   "content": "雪佛龙(CVX.N)宣布2027年资本支出预算为185亿至195亿美元。",
+   "publish_time": "2026-12-03T07:00:25+08:00",
+   "fetch_time": "2026-12-03T07:05:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203070025513800",
+    "time": "2026-12-03 07:00:25",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "雪佛龙(CVX.N)宣布2027年资本支出预算为185亿至195亿美元。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203070117693800",
+   "source": "jin10",
+   "title": "",
+   "content": "雪佛龙(CVX.N)预计2027年美国页岩及致密油资产资本支出为50亿美元。",
+   "publish_time": "2026-12-03T07:01:17+08:00",
+   "fetch_time": "2026-12-03T07:05:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203070117693800",
+    "time": "2026-12-03 07:01:17",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "雪佛龙(CVX.N)预计2027年美国页岩及致密油资产资本支出为50亿美元。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203070202835800",
+   "source": "jin10",
+   "title": "",
+   "content": "雪佛龙(CVX.N)预计，2027年关联公司资本支出为24亿至28亿美元，对委内瑞拉的投资将约占2027年关联公司资本支出的五分之一。",
+   "publish_time": "2026-12-03T07:02:02+08:00",
+   "fetch_time": "2026-12-03T07:05:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203070202835800",
+    "time": "2026-12-03 07:02:02",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "雪佛龙(CVX.N)预计，2027年关联公司资本支出为24亿至28亿美元，对委内瑞拉的投资将约占2027年关联公司资本支出的五分之一。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203070512552800",
+   "source": "jin10",
+   "title": "",
+   "content": "雪佛龙(CVX.N)：计划连续第二年实现美国日产总产量超过200万桶油当量。",
+   "publish_time": "2026-12-03T07:05:12+08:00",
+   "fetch_time": "2026-12-03T07:10:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203070512552800",
+    "time": "2026-12-03 07:05:12",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "雪佛龙(CVX.N)：计划连续第二年实现美国日产总产量超过200万桶油当量。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203070541059800",
+   "source": "jin10",
+   "title": "",
+   "content": "金十图示：2026年12月03日（周四）各大货币对表现",
+   "publish_time": "2026-12-03T07:05:41+08:00",
+   "fetch_time": "2026-12-03T07:10:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203070541059800",
+    "time": "2026-12-03 07:05:41",
+    "type": 0,
+    "data": {
+     "pic": "https://flash-scdn.jin10.com/01a23901-9b85-71b6-9c45-82f7de709531.jpg",
+     "title": "",
+     "source": "",
+     "content": "金十图示：2026年12月03日（周四）各大货币对表现",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     1
+    ],
+    "remark": [
+     {
+      "id": 56974722,
+      "pic": "https://flash-scdn.jin10.com/01a23901-9b85-71b6-9c45-82f7de709531.jpg",
+      "url": "https://miniprogram.jin10.com?path=/pages/redirect/redirect&attr_id=0&category=CurrencyPair&data=%5Bobject%20Object%5D&id=68620&type=1",
+      "icon": "https://cdn.jin10.com/assets/minipro/icons/longPic.png",
+      "name": "各大货币对表现",
+      "time": "2026-12-03 07:05:00",
+      "type": "miniProgram",
+      "thumb": "https://img.jin10.com/mp/2026/12/03/wiPSl3IFs8H4foiq4Gvh0.jpg",
+      "title": "",
+      "status": -1,
+      "attr_id": 0,
+      "secType": 1,
+      "category": "CurrencyPair",
+      "fantiPic": "https://flash-scdn.jin10.com/01a23901-9b85-71b6-9c45-82f7de709531.jpg",
+      "objectID": 68620,
+      "thumb_sm": "https://img.jin10.com/mp/2026/12/03/wiPSl3IFs8H4foiq4Gvh0.jpg/lite",
+      "category_name": "各大货币对表现"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203070543161800",
+   "source": "jin10",
+   "title": "",
+   "content": "金十数据全球财经早餐 | 2026年12月3日 霍尔木兹海峡局势再度升温，伊朗威胁摧毁地区基础设施！美国11月小非农不及预期，日美财长将举行线上会谈讨论日元汇率……昨日今晨，全球都发生了哪些大事？",
+   "publish_time": "2026-12-03T07:05:43+08:00",
+   "fetch_time": "2026-12-03T07:10:00+08:00",
+   "important": true,
+   "url": "",
+   "raw": {
+    "id": "20261203070543161800",
+    "time": "2026-12-03 07:05:43",
+    "type": 2,
+    "data": {
+     "pic": "https://img.jin10.com/news/2026/12/02/B-FyaTUyvq9f8r2rnz2Tx.jpg/lite",
+     "tag": "金十早餐",
+     "link": "https://xnews.jin10.com/details/236626",
+     "title": "金十数据全球财经早餐 | 2026年12月3日",
+     "source": "",
+     "content": "霍尔木兹海峡局势再度升温，伊朗威胁摧毁地区基础设施！美国11月小非农不及预期，日美财长将举行线上会谈讨论日元汇率……昨日今晨，全球都发生了哪些大事？",
+     "source_link": ""
+    },
+    "important": 1,
+    "tags": [],
+    "channel": [
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203070633620800",
+   "source": "jin10",
+   "title": "突遭一盟友反对 艾森科特组阁再遇阻",
+   "content": "【突遭一盟友反对 艾森科特组阁再遇阻】金十数据12月3日讯，以色列正直党领导人艾森科特牵头的四党联盟成员、团结党领导人贝内特2日发表视频声明说，他反对组建一个依赖以色列阿拉伯裔政党联盟“联合名单”提供外部支持的“少数派政府”，同时反对在征兵问题上妥协。以媒称，贝内特的表态成为艾森科特目前组阁的“重大阻碍”。据以色列第12频道电视台援引“艾森科特联盟中高级消息人士”的话报道称，由于该联盟与犹太宗教政党的谈判“取得突破”，贝内特此时表态意在“竭尽全力”阻止新政府的组建。",
+   "publish_time": "2026-12-03T07:06:33+08:00",
+   "fetch_time": "2026-12-03T07:10:00+08:00",
+   "important": true,
+   "url": "https://h.xinhuaxmt.com/vh512/share/13402633?docid=13402633&newstype=1001&d=1352953",
+   "raw": {
+    "id": "20261203070633620800",
+    "time": "2026-12-03 07:06:33",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "新华社",
+     "content": "【突遭一盟友反对 艾森科特组阁再遇阻】金十数据12月3日讯，以色列正直党领导人艾森科特牵头的四党联盟成员、团结党领导人贝内特2日发表视频声明说，他反对组建一个依赖以色列阿拉伯裔政党联盟“联合名单”提供外部支持的“少数派政府”，同时反对在征兵问题上妥协。以媒称，贝内特的表态成为艾森科特目前组阁的“重大阻碍”。据以色列第12频道电视台援引“艾森科特联盟中高级消息人士”的话报道称，由于该联盟与犹太宗教政党的谈判“取得突破”，贝内特此时表态意在“竭尽全力”阻止新政府的组建。",
+     "source_link": "https://h.xinhuaxmt.com/vh512/share/13402633?docid=13402633&newstype=1001&d=1352953",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203070939636800",
+   "source": "jin10",
+   "title": "金十数据整理：俄乌冲突最新24小时局势跟踪（12月3日）",
+   "content": "【金十数据整理：俄乌冲突最新24小时局势跟踪（12月3日）】 冲突情况： 1. 乌克兰能源部副部长：俄罗斯夜间对乌克兰能源基础设施的袭击导致八个地区停电。 2. 乌称基辅遭袭已致4死17伤。 3. 乌克兰称俄无人机袭击德国驻乌使馆。 和平谈判： 1. 北约秘书长吕特：俄罗斯目前未参与和平进程，俄罗斯并不配合。 2. 俄罗斯外交部：在基辅袭击克里米亚大桥后，乌克兰提出的黑海停火设想不会实现。 3. 美国总统特朗普：俄罗斯将参加二十国集团峰会，但不确定俄罗斯总统普京是否会来。 其他情况： 1. 阿尔巴尼亚再次否认俄舰遭袭与阿有关。 2. 英国宣布新一轮对俄制裁，涉及卫星企业及技术和金融网络。 3. 挪威外交大臣：目前没有关闭俄罗斯边境口岸的计划。 4. 北约秘书长吕特：对乌克兰的700亿欧元承诺目前缺口约30亿欧元。 5. 美国国务卿鲁比奥：俄乌战争有蔓延至其他国家的风险。 6. 据塔斯社：俄罗斯敦促外国使馆从基辅撤离。 7. 欧盟部队在阿拉伯海登船检查俄罗斯“影子船队”油轮。",
+   "publish_time": "2026-12-03T07:09:39+08:00",
+   "fetch_time": "2026-12-03T07:15:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203070939636800",
+    "time": "2026-12-03 07:09:39",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "【金十数据整理：俄乌冲突最新24小时局势跟踪（12月3日）】<br/><b>冲突情况：</b><br/><span class=\"section-news\">1. 乌克兰能源部副部长：俄罗斯夜间对乌克兰能源基础设施的袭击导致八个地区停电。</span><br/><span class=\"section-news\">2. 乌称基辅遭袭已致4死17伤。</span><br/><span class=\"section-news\">3. 乌克兰称俄无人机袭击德国驻乌使馆。</span><br/><b>和平谈判：</b><br/><span class=\"section-news\">1. 北约秘书长吕特：俄罗斯目前未参与和平进程，俄罗斯并不配合。</span><br/><span class=\"section-news\">2. 俄罗斯外交部：在基辅袭击克里米亚大桥后，乌克兰提出的黑海停火设想不会实现。</span><br/><span class=\"section-news\">3. 美国总统特朗普：俄罗斯将参加二十国集团峰会，但不确定俄罗斯总统普京是否会来。</span><br/><b>其他情况：</b><br/><span class=\"section-news\">1. 阿尔巴尼亚再次否认俄舰遭袭与阿有关。</span><br/><span class=\"section-news\">2. 英国宣布新一轮对俄制裁，涉及卫星企业及技术和金融网络。</span><br/><span class=\"section-news\">3. 挪威外交大臣：目前没有关闭俄罗斯边境口岸的计划。</span><br/><span class=\"section-news\">4. 北约秘书长吕特：对乌克兰的700亿欧元承诺目前缺口约30亿欧元。</span><br/><span class=\"section-news\">5. 美国国务卿鲁比奥：俄乌战争有蔓延至其他国家的风险。</span><br/><span class=\"section-news\">6. 据塔斯社：俄罗斯敦促外国使馆从基辅撤离。</span><br/><span class=\"section-news\">7. 欧盟部队在阿拉伯海登船检查俄罗斯“影子船队”油轮。</span>",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203071007200800",
+   "source": "jin10",
+   "title": "",
+   "content": "澳大利亚S&P/ASX200指数12月3日（周四）开盘上涨75.40点，涨幅0.83%，报9141.50点。",
+   "publish_time": "2026-12-03T07:10:07+08:00",
+   "fetch_time": "2026-12-03T07:15:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203071007200800",
+    "time": "2026-12-03 07:10:07",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "澳大利亚S&P/ASX200指数12月3日（周四）开盘上涨75.40点，涨幅0.83%，报9141.50点。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203071819357800",
+   "source": "jin10",
+   "title": "",
+   "content": "全球最大黄金ETF--SPDR Gold Trust持仓较上日减少1.71吨，当前持仓量为1029.874吨。",
+   "publish_time": "2026-12-03T07:18:19+08:00",
+   "fetch_time": "2026-12-03T07:30:00+08:00",
+   "important": true,
+   "url": "",
+   "raw": {
+    "id": "20261203071819357800",
+    "time": "2026-12-03 07:18:19",
+    "type": 0,
+    "data": {
+     "pic": "https://flash-scdn.jin10.com/01a2390c-cc7a-7da2-9622-239b955be594.jpg",
+     "title": "",
+     "source": "",
+     "content": "全球最大黄金ETF--SPDR Gold Trust持仓较上日减少1.71吨，当前持仓量为1029.874吨。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 1,
+    "tags": [],
+    "channel": [
+     1
+    ],
+    "remark": [
+     {
+      "id": 57612843,
+      "pic": "https://flash-scdn.jin10.com/01a2390c-cc7a-7da2-9622-239b955be594.jpg",
+      "url": "https://miniprogram.jin10.com?path=/pages/redirect/redirect&attr_id=1&category=PositionReportPage_1&data=%5Bobject%20Object%5D&id=68621&type=1",
+      "icon": "https://cdn.jin10.com/assets/minipro/icons/longPic.png",
+      "name": "黄金ETF持仓报告",
+      "time": "2026-12-03 07:17:00",
+      "type": "miniProgram",
+      "thumb": "https://img.jin10.com/mp/2026/12/03/8z3o7Qe0V-Uwo7T4-gXS6.jpg",
+      "title": "",
+      "status": -1,
+      "attr_id": 1,
+      "secType": 1,
+      "category": "PositionReportPage_1",
+      "fantiPic": "https://flash-scdn.jin10.com/01a2390c-cc7a-7da2-9622-239b955be594.jpg",
+      "objectID": 68621,
+      "thumb_sm": "https://img.jin10.com/mp/2026/12/03/8z3o7Qe0V-Uwo7T4-gXS6.jpg/lite",
+      "category_name": "黄金ETF持仓报告"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203072522168800",
+   "source": "jin10",
+   "title": "若可再生能源转型受阻，澳大利亚电价到2036年或上涨20%",
+   "content": "【若可再生能源转型受阻，澳大利亚电价到2036年或上涨20%】金十数据12月3日讯，澳大利亚能源市场运营委员会（AEMC）表示，如果可再生能源、储能和输电项目推进延误，导致电力供应无法跟上需求增长，同时老旧燃煤电厂陆续退役，未来十年澳大利亚电价可能上涨20%。AEMC周四发布的年度居民电价报告分析了澳大利亚国家电力市场。报告指出，在“供应瓶颈”情景下，项目延误还将使电网更容易受到燃料价格冲击和燃煤电厂停运的影响。不过，报告称，如果规划中的发电设施、电池储能系统和输电线路能够按期建成，电价到2036年则可能下降1%。AEMC主席Anna Collyer表示：“能源转型推进得越快，消费者承担的成本就越低。”她指出，政府和企业需要消除家庭电气化面临的障碍，同时加快对大型发电设施、电池储能和输电网络的投资。",
+   "publish_time": "2026-12-03T07:25:22+08:00",
+   "fetch_time": "2026-12-03T07:30:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203072522168800",
+    "time": "2026-12-03 07:25:22",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "【若可再生能源转型受阻，澳大利亚电价到2036年或上涨20%】金十数据12月3日讯，澳大利亚能源市场运营委员会（AEMC）表示，如果可再生能源、储能和输电项目推进延误，导致电力供应无法跟上需求增长，同时老旧燃煤电厂陆续退役，未来十年澳大利亚电价可能上涨20%。AEMC周四发布的年度居民电价报告分析了澳大利亚国家电力市场。报告指出，在“供应瓶颈”情景下，项目延误还将使电网更容易受到燃料价格冲击和燃煤电厂停运的影响。不过，报告称，如果规划中的发电设施、电池储能系统和输电线路能够按期建成，电价到2036年则可能下降1%。AEMC主席Anna Collyer表示：“能源转型推进得越快，消费者承担的成本就越低。”她指出，政府和企业需要消除家庭电气化面临的障碍，同时加快对大型发电设施、电池储能和输电网络的投资。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     1,
+     2,
+     3
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203072752712800",
+   "source": "jin10",
+   "title": "",
+   "content": "霍尔木兹海峡交火升温！美军护航也挡不住伊朗袭击，美军每天拦截约12架无人机 美伊围绕霍尔木兹海峡的军事对抗持续升级。官员透露，伊朗11月中下旬至少袭击15艘美军保护下的商船，美军自2月底损失69架无人机，关键弹药库存也接近短缺。点击查看",
+   "publish_time": "2026-12-03T07:27:52+08:00",
+   "fetch_time": "2026-12-03T07:35:00+08:00",
+   "important": true,
+   "url": "",
+   "raw": {
+    "id": "20261203072752712800",
+    "time": "2026-12-03 07:27:52",
+    "type": 2,
+    "data": {
+     "pic": "https://gimg.jin10.com/gallary/26/03/-0t9eZFjManWEc2FeC-nN.png/lite",
+     "tag": "热点头条",
+     "link": "https://xnews.jin10.com/details/236694",
+     "title": "霍尔木兹海峡交火升温！美军护航也挡不住伊朗袭击，美军每天拦截约12架无人机",
+     "source": "",
+     "content": "美伊围绕霍尔木兹海峡的军事对抗持续升级。官员透露，伊朗11月中下旬至少袭击15艘美军保护下的商船，美军自2月底损失69架无人机，关键弹药库存也接近短缺。点击查看",
+     "source_link": ""
+    },
+    "important": 1,
+    "tags": [],
+    "channel": [
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203073209807800",
+   "source": "jin10",
+   "title": "",
+   "content": "现货黄金失守3650美元/盎司，日内跌幅0.29%。",
+   "publish_time": "2026-12-03T07:32:09+08:00",
+   "fetch_time": "2026-12-03T07:35:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203073209807800",
+    "time": "2026-12-03 07:32:09",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "现货黄金失守3650美元/盎司，日内跌幅0.29%。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     2,
+     1
+    ],
+    "remark": [
+     {
+      "id": 33891728,
+      "type": "quotes",
+      "title": "现货黄金",
+      "symbol": "XAUUSD.GOODS",
+      "content": "请升级APP后查看"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203073225420800",
+   "source": "jin10",
+   "title": "华泰证券：DeepSeek昇腾推理进入规模化应用 关注国产推理算力及配套软件生态",
+   "content": "【华泰证券：DeepSeek昇腾推理进入规模化应用 关注国产推理算力及配套软件生态】金十数据12月3日讯，华泰证券研报称，昇腾950DT已承接DeepSeek V4.1 Flash规模化真实推理流量，国产算力在头部模型上的生产部署获得公开验证。12月1日，DeepSeek更新开源推理框架DeepInfer，披露昇腾950DT线上运行数据及性能曲线，单卡吞吐和卡时收入已有量化参照。华泰证券认为，此次披露为国产算力承接头部模型推理需求提供了生产环境依据，后续软件优化对吞吐效率及部署经济性的改善值得关注，建议关注国产推理算力及配套软件生态。",
+   "publish_time": "2026-12-03T07:32:25+08:00",
+   "fetch_time": "2026-12-03T07:35:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203073225420800",
+    "time": "2026-12-03 07:32:25",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "【华泰证券：DeepSeek昇腾推理进入规模化应用 关注国产推理算力及配套软件生态】金十数据12月3日讯，华泰证券研报称，昇腾950DT已承接DeepSeek V4.1 Flash规模化真实推理流量，国产算力在头部模型上的生产部署获得公开验证。12月1日，DeepSeek更新开源推理框架DeepInfer，披露昇腾950DT线上运行数据及性能曲线，单卡吞吐和卡时收入已有量化参照。华泰证券认为，此次披露为国产算力承接头部模型推理需求提供了生产环境依据，后续软件优化对吞吐效率及部署经济性的改善值得关注，建议关注国产推理算力及配套软件生态。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": [
+     {
+      "id": 62709843,
+      "type": "quotes",
+      "title": "新开源",
+      "symbol": "300109.SZ",
+      "content": "请升级APP后查看"
+     },
+     {
+      "id": 23703556,
+      "type": "quotes",
+      "title": "华泰证券",
+      "symbol": "601688.SH",
+      "content": "请升级APP后查看"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203073607462800",
+   "source": "jin10",
+   "title": "美贸易代表：G20峰会是美墨加达成贸易协定的窗口",
+   "content": "【美贸易代表：G20峰会是美墨加达成贸易协定的窗口】金十数据12月3日讯，美国贸易代表格里尔表示，即将举行的二十国集团（G20）峰会为美国与加拿大、墨西哥达成临时贸易协议提供了一个“窗口期”，但即使双方就主要条款达成协议，后续仍可能需要展开更多技术性谈判。格里尔表示，本月在佛州举行的G20峰会，为美国总统特朗普再次会晤加拿大总理卡尼和墨西哥总统辛鲍姆提供了机会。根据相关设想，加拿大和墨西哥将各自作出让步，以换取美国减免关税。与此同时，美国贸易代表也暗示，未来几周即使达成协议，之后仍将就一些更为敏感的问题展开讨论。",
+   "publish_time": "2026-12-03T07:36:07+08:00",
+   "fetch_time": "2026-12-03T07:40:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203073607462800",
+    "time": "2026-12-03 07:36:07",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "【美贸易代表：G20峰会是美墨加达成贸易协定的窗口】金十数据12月3日讯，美国贸易代表格里尔表示，即将举行的二十国集团（G20）峰会为美国与加拿大、墨西哥达成临时贸易协议提供了一个“窗口期”，但即使双方就主要条款达成协议，后续仍可能需要展开更多技术性谈判。格里尔表示，本月在佛州举行的G20峰会，为美国总统特朗普再次会晤加拿大总理卡尼和墨西哥总统辛鲍姆提供了机会。根据相关设想，加拿大和墨西哥将各自作出让步，以换取美国减免关税。与此同时，美国贸易代表也暗示，未来几周即使达成协议，之后仍将就一些更为敏感的问题展开讨论。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203073735146800",
+   "source": "jin10",
+   "title": "现货价格",
+   "content": "【现货价格】2026年12月03日讯，今日全国外三元生猪价格涨跌情况一览",
+   "publish_time": "2026-12-03T07:37:35+08:00",
+   "fetch_time": "2026-12-03T07:40:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203073735146800",
+    "time": "2026-12-03 07:37:35",
+    "type": 0,
+    "data": {
+     "pic": "https://flash-scdn.jin10.com/01a2391e-bf61-7be2-865f-0fb6c208026f.jpg",
+     "title": "",
+     "source": "",
+     "content": "【现货价格】2026年12月03日讯，今日全国外三元生猪价格涨跌情况一览",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     2,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203073746290800",
+   "source": "jin10",
+   "title": "现货价格",
+   "content": "【现货价格】2026年12月03日讯，今日全国内三元生猪价格涨跌情况一览",
+   "publish_time": "2026-12-03T07:37:46+08:00",
+   "fetch_time": "2026-12-03T07:40:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203073746290800",
+    "time": "2026-12-03 07:37:46",
+    "type": 0,
+    "data": {
+     "pic": "https://flash-scdn.jin10.com/01a2391e-e567-7c36-9754-167d36543452.jpg",
+     "title": "",
+     "source": "",
+     "content": "【现货价格】2026年12月03日讯，今日全国内三元生猪价格涨跌情况一览",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     2,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203073852616800",
+   "source": "jin10",
+   "title": "华泰证券：全球科技股市场盈利预期或仍有下修空间",
+   "content": "【华泰证券：全球科技股市场盈利预期或仍有下修空间】金十数据12月3日讯，华泰证券研报认为，尽管当前全球科技股估值处于相对低位，但市场盈利预期或仍有下修空间。建议投资者考虑分三阶段建仓，每阶段配置目标仓位的1/3：1.把握年末反弹窗口，逢低布局，适度控制仓位；2.结合2026年四季度财报（2027年1月起），观察CSPs资本开支的持续性及NeoCloud融资压力的变化，择机增配；3.结合2027年一季度财报（2027年4月起），进一步验证全年资本开支指引的稳定性及AI投资向收入和现金流的转化情况，择机完成剩余仓位配置。",
+   "publish_time": "2026-12-03T07:38:52+08:00",
+   "fetch_time": "2026-12-03T07:40:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203073852616800",
+    "time": "2026-12-03 07:38:52",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "【华泰证券：全球科技股市场盈利预期或仍有下修空间】金十数据12月3日讯，华泰证券研报认为，尽管当前全球科技股估值处于相对低位，但市场盈利预期或仍有下修空间。建议投资者考虑分三阶段建仓，每阶段配置目标仓位的1/3：1.把握年末反弹窗口，逢低布局，适度控制仓位；2.结合2026年四季度财报（2027年1月起），观察CSPs资本开支的持续性及NeoCloud融资压力的变化，择机增配；3.结合2027年一季度财报（2027年4月起），进一步验证全年资本开支指引的稳定性及AI投资向收入和现金流的转化情况，择机完成剩余仓位配置。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": [
+     {
+      "id": 48299802,
+      "type": "quotes",
+      "title": "华泰证券",
+      "symbol": "601688.SH",
+      "content": "请升级APP后查看"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203073950300800",
+   "source": "jin10",
+   "title": "期货热点追踪",
+   "content": "【期货热点追踪】霍尔木兹海峡航运遭袭推升12月初原油价格，能源市场溢出效应与空头回补共同提振美豆走势，后市会否走出趋势性行情？点击阅读。",
+   "publish_time": "2026-12-03T07:39:50+08:00",
+   "fetch_time": "2026-12-03T07:45:00+08:00",
+   "important": true,
+   "url": "",
+   "raw": {
+    "id": "20261203073950300800",
+    "time": "2026-12-03 07:39:50",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "【期货热点追踪】霍尔木兹海峡航运遭袭推升12月初原油价格，能源市场溢出效应与空头回补共同提振美豆走势，后市会否走出趋势性行情？点击阅读。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 1,
+    "tags": [],
+    "channel": [
+     1,
+     2
+    ],
+    "remark": [
+     {
+      "id": 1024,
+      "link": "https://qihuo.jin10.com/articleDetail.html?id=1131666&comments=all",
+      "type": "link",
+      "title": "相关链接"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203074031675800",
+   "source": "jin10",
+   "title": "中金：贵金属修复机会或仍待利率拐点 明年金价中枢或为4300美元",
+   "content": "【中金：贵金属修复机会或仍待利率拐点 明年金价中枢或为4300美元】金十数据12月3日讯，中金公司研报称，展望2027年，贵金属修复机会或仍待利率拐点，在此之前或延续偏弱态势。在美国政策利率终点4.25%、全球央行购金保持1000吨/年的基准情形下，我们预期2027年COMEX金价年中枢4300美元/盎司，年内节奏前低后高；COMEX银价年中枢52美元/盎司，对应金银比价82.5。",
+   "publish_time": "2026-12-03T07:40:31+08:00",
+   "fetch_time": "2026-12-03T07:45:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203074031675800",
+    "time": "2026-12-03 07:40:31",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "【中金：贵金属修复机会或仍待利率拐点 明年金价中枢或为4300美元】金十数据12月3日讯，中金公司研报称，展望2027年，贵金属修复机会或仍待利率拐点，在此之前或延续偏弱态势。在美国政策利率终点4.25%、全球央行购金保持1000吨/年的基准情形下，我们预期2027年COMEX金价年中枢4300美元/盎司，年内节奏前低后高；COMEX银价年中枢52美元/盎司，对应金银比价82.5。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": [
+     {
+      "id": 23112386,
+      "type": "quotes",
+      "title": "中金公司",
+      "symbol": "601995.SH",
+      "content": "请升级APP后查看"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203074155487800",
+   "source": "jin10",
+   "title": "",
+   "content": "美国众议院外交事务委员会主席马斯特：英伟达的执行副总裁Teter在作证时表现得极其坦率。",
+   "publish_time": "2026-12-03T07:41:55+08:00",
+   "fetch_time": "2026-12-03T07:45:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203074155487800",
+    "time": "2026-12-03 07:41:55",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "美国众议院外交事务委员会主席马斯特：英伟达的执行副总裁Teter在作证时表现得极其坦率。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203074220809800",
+   "source": "jin10",
+   "title": "金十数据整理：每日科技要闻速递（12月3日）",
+   "content": "【金十数据整理：每日科技要闻速递（12月3日）】 人工智能： 1. Meta接近与Crux AI达成数十亿美元芯片租赁协议，同时接近与谷歌云敲定算力协议。 2. 字节跳动发布Seedance Space，并称其为全球首个沉浸视频生成模型。 3. 美民主党参议员拟宣布AI构成国家紧急状态，呼吁立即采取行动。 4. Perplexity：10月底至11月初，一名攻击者操控由大语言模型驱动的自主智能体对公司的基础设施发动攻击，以窃取云服务和人工智能服务的访问凭证。 5. OpenAI已与AI初创公司Cowboy Labs进行洽谈，考虑进行收购。 其他： 1. 美国众议院情报委员会要求黄仁勋在12月9日作证。 2. 我国首艘全自主巡航AI探鱼无人艇正式发布。 3. 特朗普与黄仁勋或将于周五同台出席台积电工厂奠基仪式。 4. 我国成功发射迪迩六号、迪迩十一号空间试验器组合体。 5. 乘联分会：特斯拉11月在中国销售了85729辆中国制造的汽车。 6. 马斯克推进SpaceX与特斯拉合并，与英特尔洽谈AI芯片代工。 7. iPhone Duo屏幕开裂问题持续 苹果维修零部件供应告急。 8. 黄仁勋惊喜现身GTC，谈及太空AI系统KyberGalax，并希望英伟达推动美国再工业化。 9. 据The Information：马斯克旗下Terafab项目原计划于2027年年中启动芯片生产，但目前面临延期。",
+   "publish_time": "2026-12-03T07:42:20+08:00",
+   "fetch_time": "2026-12-03T07:45:00+08:00",
+   "important": true,
+   "url": "",
+   "raw": {
+    "id": "20261203074220809800",
+    "time": "2026-12-03 07:42:20",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "【金十数据整理：每日科技要闻速递（12月3日）】<br/><b>人工智能：</b><br/><span class=\"section-news\">1. Meta接近与Crux AI达成数十亿美元芯片租赁协议，同时接近与谷歌云敲定算力协议。</span><br/><span class=\"section-news\">2. 字节跳动发布Seedance Space，并称其为全球首个沉浸视频生成模型。</span><br/><span class=\"section-news\">3. 美民主党参议员拟宣布AI构成国家紧急状态，呼吁立即采取行动。</span><br/><span class=\"section-news\">4. Perplexity：10月底至11月初，一名攻击者操控由大语言模型驱动的自主智能体对公司的基础设施发动攻击，以窃取云服务和人工智能服务的访问凭证。</span><br/><span class=\"section-news\">5. OpenAI已与AI初创公司Cowboy Labs进行洽谈，考虑进行收购。</span><br/><b>其他：</b><br/><span class=\"section-news\">1. 美国众议院情报委员会要求黄仁勋在12月9日作证。</span><br/><span class=\"section-news\">2. 我国首艘全自主巡航AI探鱼无人艇正式发布。</span><br/><span class=\"section-news\">3. 特朗普与黄仁勋或将于周五同台出席台积电工厂奠基仪式。</span><br/><span class=\"section-news\">4. 我国成功发射迪迩六号、迪迩十一号空间试验器组合体。</span><br/><span class=\"section-news\">5. 乘联分会：特斯拉11月在中国销售了85729辆中国制造的汽车。</span><br/><span class=\"section-news\">6. 马斯克推进SpaceX与特斯拉合并，与英特尔洽谈AI芯片代工。</span><br/><span class=\"section-news\">7. iPhone Duo屏幕开裂问题持续 苹果维修零部件供应告急。</span><br/><span class=\"section-news\">8. 黄仁勋惊喜现身GTC，谈及太空AI系统KyberGalax，并希望英伟达推动美国再工业化。</span><br/><span class=\"section-news\">9. 据The Information：马斯克旗下Terafab项目原计划于2027年年中启动芯片生产，但目前面临延期。 </span>",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203074302078800",
+   "source": "jin10",
+   "title": "",
+   "content": "美国众议院外交事务委员会主席马斯特：英伟达执行副总裁Teter所说的一些内容与黄仁勋相矛盾。",
+   "publish_time": "2026-12-03T07:43:02+08:00",
+   "fetch_time": "2026-12-03T07:45:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203074302078800",
+    "time": "2026-12-03 07:43:02",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "美国众议院外交事务委员会主席马斯特：英伟达执行副总裁Teter所说的一些内容与黄仁勋相矛盾。",
+     "vip_level": 0,
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203074355195800",
+   "source": "jin10",
+   "title": "",
+   "content": "日元贬值逼急东京，日美财长今夜将紧急会谈！ 日元跌破160后一度逼近162，片山皋月据报将与贝森特举行线上会谈，双方可能释放不愿容忍日元过度贬值的信号。交易员预计东京可能先等待下周美联储利率决议。点击查看",
+   "publish_time": "2026-12-03T07:43:55+08:00",
+   "fetch_time": "2026-12-03T07:50:00+08:00",
+   "important": true,
+   "url": "",
+   "raw": {
+    "id": "20261203074355195800",
+    "time": "2026-12-03 07:43:55",
+    "type": 2,
+    "data": {
+     "pic": "https://gimg.jin10.com/gallary/25/10/FVRmcgBp2xHEUj69HqA2Q.png/lite",
+     "tag": "市场要闻",
+     "link": "https://xnews.jin10.com/details/236695",
+     "title": "日元贬值逼急东京，日美财长今夜将紧急会谈！",
+     "source": "",
+     "content": "日元跌破160后一度逼近162，片山皋月据报将与贝森特举行线上会谈，双方可能释放不愿容忍日元过度贬值的信号。交易员预计东京可能先等待下周美联储利率决议。点击查看",
+     "source_link": ""
+    },
+    "important": 1,
+    "tags": [],
+    "channel": [
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203074745624800",
+   "source": "jin10",
+   "title": "美媒：众议院情报委员会要求黄仁勋出席闭门听证会",
+   "content": "【美媒：众议院情报委员会要求黄仁勋出席闭门听证会】金十数据12月3日讯，据Politico报道，美国众议院情报委员会主席里克·克劳福德要求英伟达(NVDA.O)首席执行官黄仁勋在一周后出席该委员会的闭门机密听证会。此前，该委员会未参与黄仁勋周二接受另外两个委员会非机密问询的活动。据悉，这位来自阿肯色州的共和党议员周三致信黄仁勋，要求他于当地时间12月9日上午在安全设施内参加非公开简报会。",
+   "publish_time": "2026-12-03T07:47:45+08:00",
+   "fetch_time": "2026-12-03T07:50:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203074745624800",
+    "time": "2026-12-03 07:47:45",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "【美媒：众议院情报委员会要求黄仁勋出席闭门听证会】金十数据12月3日讯，据Politico报道，美国众议院情报委员会主席里克·克劳福德要求英伟达(NVDA.O)首席执行官黄仁勋在一周后出席该委员会的闭门机密听证会。此前，该委员会未参与黄仁勋周二接受另外两个委员会非机密问询的活动。据悉，这位来自阿肯色州的共和党议员周三致信黄仁勋，要求他于当地时间12月9日上午在安全设施内参加非公开简报会。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203074838155800",
+   "source": "jin10",
+   "title": "",
+   "content": "Grok Build：OpenAI模型现将在Grok Build中提供，包括整个GPT 6系列模型。",
+   "publish_time": "2026-12-03T07:48:38+08:00",
+   "fetch_time": "2026-12-03T07:50:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203074838155800",
+    "time": "2026-12-03 07:48:38",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "Grok Build：OpenAI模型现将在Grok Build中提供，包括整个GPT 6系列模型。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203075004138800",
+   "source": "jin10",
+   "title": "",
+   "content": "日本至11月27日当周外资买进日股 -4684亿日元，前值由-5716亿日元修正为-5707亿日元。",
+   "publish_time": "2026-12-03T07:50:04+08:00",
+   "fetch_time": "2026-12-03T07:55:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203075004138800",
+    "time": "2026-12-03 07:50:04",
+    "type": 0,
+    "data": {
+     "content": "日本至11月27日当周外资买进日股 -4684亿日元，前值由-5716亿日元修正为-5707亿日元。",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": null,
+    "channel": [
+     1,
+     3
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203075004140800",
+   "source": "jin10",
+   "title": "",
+   "content": "日本至11月27日当周买进外国债券 -371亿日元，前值由4235亿日元修正为4540亿日元。",
+   "publish_time": "2026-12-03T07:50:04+08:00",
+   "fetch_time": "2026-12-03T07:55:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203075004140800",
+    "time": "2026-12-03 07:50:04",
+    "type": 0,
+    "data": {
+     "content": "日本至11月27日当周买进外国债券 -371亿日元，前值由4235亿日元修正为4540亿日元。",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": null,
+    "channel": [
+     1,
+     3
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203075046836800",
+   "source": "jin10",
+   "title": "",
+   "content": "日本至11月27日当周外资买进日债 1286亿日元，前值由2085亿日元修正为2152亿日元。",
+   "publish_time": "2026-12-03T07:50:46+08:00",
+   "fetch_time": "2026-12-03T07:55:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203075046836800",
+    "time": "2026-12-03 07:50:46",
+    "type": 0,
+    "data": {
+     "content": "日本至11月27日当周外资买进日债 1286亿日元，前值由2085亿日元修正为2152亿日元。",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": null,
+    "channel": [
+     1,
+     3
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203075048125800",
+   "source": "jin10",
+   "title": "",
+   "content": "日本至11月27日当周买进外国股票 3055亿日元，前值-3508亿日元。",
+   "publish_time": "2026-12-03T07:50:48+08:00",
+   "fetch_time": "2026-12-03T07:55:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203075048125800",
+    "time": "2026-12-03 07:50:48",
+    "type": 0,
+    "data": {
+     "content": "日本至11月27日当周买进外国股票 3055亿日元，前值-3508亿日元。",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": null,
+    "channel": [
+     1,
+     3
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203075104009800",
+   "source": "jin10",
+   "title": "多空情绪实时跟进",
+   "content": "【多空情绪实时跟进】一览真实市场情绪变化，实时展现零售外汇经纪商客户仓位结构！更多交易小工具，都在金十数据库！",
+   "publish_time": "2026-12-03T07:51:04+08:00",
+   "fetch_time": "2026-12-03T08:00:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203075104009800",
+    "time": "2026-12-03 07:51:04",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "<b>【多空情绪实时跟进】一览真实市场情绪变化，实时展现零售外汇经纪商客户仓位结构！更多交易小工具，都在金十数据库！</b>",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     1
+    ],
+    "remark": [
+     {
+      "id": 1024,
+      "link": "https://www.jin10.com/minipro/index.html#/pages/redirect/redirect?category=speculative_sentiment&id=550181&type=4",
+      "type": "link",
+      "title": "相关链接"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203075837584800",
+   "source": "jin10",
+   "title": "期货热点追踪",
+   "content": "【期货热点追踪】美国11月海运精炼铜进口量较10月暴跌近半至11.1万吨创一年最大月跌幅，贸易套利势头全面消退！此前美国境内囤积的近200万吨精炼铜将流向何处？点击阅读。",
+   "publish_time": "2026-12-03T07:58:37+08:00",
+   "fetch_time": "2026-12-03T08:00:01+08:00",
+   "important": true,
+   "url": "",
+   "raw": {
+    "id": "20261203075837584800",
+    "time": "2026-12-03 07:58:37",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "【期货热点追踪】美国11月海运精炼铜进口量较10月暴跌近半至11.1万吨创一年最大月跌幅，贸易套利势头全面消退！此前美国境内囤积的近200万吨精炼铜将流向何处？点击阅读。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 1,
+    "tags": [],
+    "channel": [
+     1,
+     2
+    ],
+    "remark": [
+     {
+      "id": 1024,
+      "link": "https://qihuo.jin10.com/articleDetail.html?id=1131667&comments=all",
+      "type": "link",
+      "title": "相关链接"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203075859760800",
+   "source": "jin10",
+   "title": "",
+   "content": "美国众议院外交事务委员会主席马斯特：英伟达执行副总裁Teter似乎对黄仁勋一事到震惊和意外。",
+   "publish_time": "2026-12-03T07:58:59+08:00",
+   "fetch_time": "2026-12-03T08:00:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203075859760800",
+    "time": "2026-12-03 07:58:59",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "美国众议院外交事务委员会主席马斯特：英伟达执行副总裁Teter似乎对黄仁勋一事到震惊和意外。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203080028986800",
+   "source": "jin10",
+   "title": "",
+   "content": "沙特领导的联军表示，防空系统拦截并摧毁了胡塞武装发射的巡航导弹，目标是利雅得。拦截过程中残骸落在一座办公大楼上，相关部门已开始处理现场。",
+   "publish_time": "2026-12-03T08:00:28+08:00",
+   "fetch_time": "2026-12-03T08:05:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203080028986800",
+    "time": "2026-12-03 08:00:28",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "沙特领导的联军表示，防空系统拦截并摧毁了胡塞武装发射的巡航导弹，目标是利雅得。拦截过程中残骸落在一座办公大楼上，相关部门已开始处理现场。",
+     "vip_level": 0,
+     "source_link": "",
+     "exclusive_to": [
+      "plus"
+     ]
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     9,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203080100374800",
+   "source": "jin10",
+   "title": "瑞士百达：10年期美债收益率明年或短暂触及5.5%",
+   "content": "【瑞士百达：10年期美债收益率明年或短暂触及5.5%】金十数据12月3日讯，瑞士百达集团（Pictet Asset Management）表示，美国10年期国债收益率明年可能短暂升至5.5%，超过今年10月美国国债遭遇抛售期间创下的峰值。该机构策略部门还预计，随着通胀和经济增长逐步放缓，10年期美债收益率到2027年底前后可能回落至4.5%。目前，10年期美债收益率为5.06%左右。策略师在报告中写道：“通胀可能在第一季度见顶，随后逐步回落至各央行的目标水平。这可能降低进一步收紧货币政策的必要性，使主要央行能够比市场目前定价所反映的时间更早停止收紧政策。”百达的策略师认为，发达市场企业债是“表现亮眼的资产类别”，受益于企业基本面稳健。他们同时指出，通胀保值国债（TIPS）是具有吸引力的资产类别，可用于对冲高通胀持续时间超出预期的风险。",
+   "publish_time": "2026-12-03T08:01:00+08:00",
+   "fetch_time": "2026-12-03T08:05:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203080100374800",
+    "time": "2026-12-03 08:01:00",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "【瑞士百达：10年期美债收益率明年或短暂触及5.5%】金十数据12月3日讯，瑞士百达集团（Pictet Asset Management）表示，美国10年期国债收益率明年可能短暂升至5.5%，超过今年10月美国国债遭遇抛售期间创下的峰值。该机构策略部门还预计，随着通胀和经济增长逐步放缓，10年期美债收益率到2027年底前后可能回落至4.5%。目前，10年期美债收益率为5.06%左右。策略师在报告中写道：“通胀可能在第一季度见顶，随后逐步回落至各央行的目标水平。这可能降低进一步收紧货币政策的必要性，使主要央行能够比市场目前定价所反映的时间更早停止收紧政策。”百达的策略师认为，发达市场企业债是“表现亮眼的资产类别”，受益于企业基本面稳健。他们同时指出，通胀保值国债（TIPS）是具有吸引力的资产类别，可用于对冲高通胀持续时间超出预期的风险。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": [
+     {
+      "id": 63973404,
+      "type": "quotes",
+      "title": "美国10年国债收益率",
+      "symbol": "US10YT.RCT",
+      "content": "请升级APP后查看"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203080147669800",
+   "source": "jin10",
+   "title": "",
+   "content": "韩国KOSPI指数12月3日（周四）开盘上涨19.15点，涨幅0.36%，报5368.01点。",
+   "publish_time": "2026-12-03T08:01:47+08:00",
+   "fetch_time": "2026-12-03T08:05:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203080147669800",
+    "time": "2026-12-03 08:01:47",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "韩国KOSPI指数12月3日（周四）开盘上涨19.15点，涨幅0.36%，报5368.01点。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203080148122800",
+   "source": "jin10",
+   "title": "",
+   "content": "日经225指数12月3日（周四）开盘上涨226.52点，涨幅0.37%，报60859.25点。",
+   "publish_time": "2026-12-03T08:01:48+08:00",
+   "fetch_time": "2026-12-03T08:05:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203080148122800",
+    "time": "2026-12-03 08:01:48",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "日经225指数12月3日（周四）开盘上涨226.52点，涨幅0.37%，报60859.25点。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203080329215800",
+   "source": "jin10",
+   "title": "",
+   "content": "英国汽车行业数据显示，英国11月新车注册量中电动汽车占比达34.3%，为2024年零排放汽车强制令实施以来的最高水平。",
+   "publish_time": "2026-12-03T08:03:29+08:00",
+   "fetch_time": "2026-12-03T08:05:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203080329215800",
+    "time": "2026-12-03 08:03:29",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "英国汽车行业数据显示，英国11月新车注册量中电动汽车占比达34.3%，为2024年零排放汽车强制令实施以来的最高水平。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203080427456800",
+   "source": "jin10",
+   "title": "",
+   "content": "据英国汽车行业数据，英国电动汽车市场11月新增纯电动汽车注册量55,104辆，同比增长42.2%。",
+   "publish_time": "2026-12-03T08:04:27+08:00",
+   "fetch_time": "2026-12-03T08:05:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203080427456800",
+    "time": "2026-12-03 08:04:27",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "据英国汽车行业数据，英国电动汽车市场11月新增纯电动汽车注册量55,104辆，同比增长42.2%。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203080432428800",
+   "source": "jin10",
+   "title": "中信建投：12月物理AI及机器人有望迎来新催化",
+   "content": "【中信建投：12月物理AI及机器人有望迎来新催化】金十数据12月3日讯，中信建投研报称，当前市场对汽车行业景气度预期仍维持低位，核心在于内需消费复苏的不确定（低基数下或依赖新一轮政策刺激）以及外需高增长能否延续（政策逆风影响），但板块行情亦完成筑底，建议重点关注结构性业绩α及物理AI板块性β，包括高业绩兑现度商用车龙头及汽零龙头、人形机器人产业链等。12月物理AI及机器人围绕模型技术迭代及特斯拉机器人量产展示等催化有望密集落地，市场流动性及风偏有望改善，板块或迎来持续做多行情。",
+   "publish_time": "2026-12-03T08:04:32+08:00",
+   "fetch_time": "2026-12-03T08:05:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203080432428800",
+    "time": "2026-12-03 08:04:32",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "【中信建投：12月物理AI及机器人有望迎来新催化】金十数据12月3日讯，中信建投研报称，当前市场对汽车行业景气度预期仍维持低位，核心在于内需消费复苏的不确定（低基数下或依赖新一轮政策刺激）以及外需高增长能否延续（政策逆风影响），但板块行情亦完成筑底，建议重点关注结构性业绩α及物理AI板块性β，包括高业绩兑现度商用车龙头及汽零龙头、人形机器人产业链等。12月物理AI及机器人围绕模型技术迭代及特斯拉机器人量产展示等催化有望密集落地，市场流动性及风偏有望改善，板块或迎来持续做多行情。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": [
+     {
+      "id": 35998752,
+      "type": "quotes",
+      "title": "中信建投",
+      "symbol": "601066.SH",
+      "content": "请升级APP后查看"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203080714439800",
+   "source": "jin10",
+   "title": "",
+   "content": "金十数据整理：每日期货市场要闻速递（2026-12-03） 1. 找钢网数据显示，截止12月2日当周，全国建材产量415.84万吨，较上周减少1.75万吨；社库387.74万吨，较上周减少5.48万吨；总库存826.91万吨，较上周减少11.77万吨；表需427.61万吨，较上周增加13.49万吨。 2. 贸易商平均预估数据显示，印度11月棕榈油进口量较前月增长11.4%，达到97.4万吨，为2025年8月以来最高水平。 3. Mysteel农产品监测数据显示，2026年12月重点省份养殖企业生猪计划出栏量为1461.57万头，较11月实际出栏量减少4.47%，较2025年12月计划量增加2.01%。 4. 据隆众资讯，截至2026年12月2日，中国甲醇港口库存总量为62.77万吨，较上周同期数据增加10.17万吨。本周中国甲醇样本到港量为18.75万吨；其中，外轮在统计周期内计入15.60万吨，内贸船周期内补充3.15万吨。 5. 据SMM，印尼镍矿协会披露，2027年RKAB镍矿产量配额目标为2.25亿—2.5亿湿吨，低于2026年预计的约2.65亿湿吨，亦低于市场此前2.6亿—2.7亿湿吨预期。印尼镍矿协会披露，2027年已有416家企业申请合计7.5亿湿吨，但预计截至2027年上半年末累计获批低于3亿湿吨。 6. 日本矿业协会（JMIA）负责人周三表示，日本铜冶炼企业在2027年铜加工精炼费（TC/RCs）谈判中，或将争取更有利的条款。如果TC/RCs长期低迷，管理层可能考虑减产。 7. 船货检验机构SGS发布的数据显示，马来西亚2026年11月1-30日棕榈油出口量为941864吨，较上月同期的1082686吨减少13.01%。 8. 国家气候中心最新监测显示，当前赤道中东太平洋海温仍在高位波动，厄尔尼诺事件处于峰值期，预计12月将持续处于峰值状态。预计自2027年1月起，海温将逐步回落，进入衰减期。",
+   "publish_time": "2026-12-03T08:07:14+08:00",
+   "fetch_time": "2026-12-03T08:10:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203080714439800",
+    "time": "2026-12-03 08:07:14",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "金十数据整理：每日期货市场要闻速递（2026-12-03）",
+     "source": "",
+     "content": "<span class=\"section-news\">1. 找钢网数据显示，截止12月2日当周，全国建材产量415.84万吨，较上周减少1.75万吨；社库387.74万吨，较上周减少5.48万吨；总库存826.91万吨，较上周减少11.77万吨；表需427.61万吨，较上周增加13.49万吨。</span><br/><span class=\"section-news\">2. 贸易商平均预估数据显示，印度11月棕榈油进口量较前月增长11.4%，达到97.4万吨，为2025年8月以来最高水平。</span><br/><span class=\"section-news\">3. Mysteel农产品监测数据显示，2026年12月重点省份养殖企业生猪计划出栏量为1461.57万头，较11月实际出栏量减少4.47%，较2025年12月计划量增加2.01%。</span><br/><span class=\"section-news\">4. 据隆众资讯，截至2026年12月2日，中国甲醇港口库存总量为62.77万吨，较上周同期数据增加10.17万吨。本周中国甲醇样本到港量为18.75万吨；其中，外轮在统计周期内计入15.60万吨，内贸船周期内补充3.15万吨。</span><br/><span class=\"section-news\">5. 据SMM，印尼镍矿协会披露，2027年RKAB镍矿产量配额目标为2.25亿—2.5亿湿吨，低于2026年预计的约2.65亿湿吨，亦低于市场此前2.6亿—2.7亿湿吨预期。印尼镍矿协会披露，2027年已有416家企业申请合计7.5亿湿吨，但预计截至2027年上半年末累计获批低于3亿湿吨。</span><br/><span class=\"section-news\">6. 日本矿业协会（JMIA）负责人周三表示，日本铜冶炼企业在2027年铜加工精炼费（TC/RCs）谈判中，或将争取更有利的条款。如果TC/RCs长期低迷，管理层可能考虑减产。</span><br/><span class=\"section-news\">7. 船货检验机构SGS发布的数据显示，马来西亚2026年11月1-30日棕榈油出口量为941864吨，较上月同期的1082686吨减少13.01%。</span><br/><span class=\"section-news\">8. 国家气候中心最新监测显示，当前赤道中东太平洋海温仍在高位波动，厄尔尼诺事件处于峰值期，预计12月将持续处于峰值状态。预计自2027年1月起，海温将逐步回落，进入衰减期。</span>",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     1
+    ],
+    "remark": [
+     {
+      "id": 36967768,
+      "url": "https://miniprogram.jin10.com?path=/pages/redirect/redirect&data=%5Bobject%20Object%5D&id=60425&type=8",
+      "icon": "",
+      "type": "miniProgram",
+      "thumb": "https://img.jin10.com/mp/2026/12/03/NEFMTncOAt2KLd--0-elT.jpg",
+      "title": "金十数据整理：每日期货市场要闻速递（2026-12-03）",
+      "secType": 8,
+      "objectID": 60425
+     },
+     {
+      "id": 65109457,
+      "type": "quotes",
+      "title": "农 产 品",
+      "symbol": "000061.SZ",
+      "content": "请升级APP后查看"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203080850708800",
+   "source": "jin10",
+   "title": "A股温度计",
+   "content": "【A股温度计】两市成交额连续2个交易日回落，继续站稳均线 2026年12月2日，沪深两市成交额回落至1.82万亿元，较前一交易日缩量812.89亿元，降幅4.28%。成交额已连续2个交易日回落，但仍连续4个交易日站稳20日均线（1.65万亿元）。",
+   "publish_time": "2026-12-03T08:08:50+08:00",
+   "fetch_time": "2026-12-03T08:15:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203080850708800",
+    "time": "2026-12-03 08:08:50",
+    "type": 0,
+    "data": {
+     "pic": "https://flash-scdn.jin10.com/01a2393b-7514-7d17-9ac0-e41d4d341644.png",
+     "title": "【A股温度计】两市成交额连续2个交易日回落，继续站稳均线",
+     "source": "",
+     "content": "2026年12月2日，沪深两市成交额回落至1.82万亿元，较前一交易日缩量812.89亿元，降幅4.28%。成交额已连续2个交易日回落，但仍连续4个交易日站稳20日均线（1.65万亿元）。",
+     "source_link": "",
+     "exclusive_to": [
+      "plus"
+     ]
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     9,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203081137531800",
+   "source": "jin10",
+   "title": "",
+   "content": "新闻交易员：别只盯着加息，真正的雷藏在财政里 美国财政谈判被战争议题绑架，政府或许不会停摆，但战争限制、军费补充和长债供给正在重新绑价。点击查看...",
+   "publish_time": "2026-12-03T08:11:37+08:00",
+   "fetch_time": "2026-12-03T08:15:01+08:00",
+   "important": true,
+   "url": "",
+   "raw": {
+    "id": "20261203081137531800",
+    "time": "2026-12-03 08:11:37",
+    "type": 2,
+    "data": {
+     "pic": "https://gimg.jin10.com/news/25/04/66Kbq0VD88dmfkZyq7r4b.jpg/lite",
+     "tag": "VIP",
+     "link": "https://xnews.jin10.com/details/236696",
+     "title": "新闻交易员：别只盯着加息，真正的雷藏在财政里",
+     "source": "",
+     "content": "美国财政谈判被战争议题绑架，政府或许不会停摆，但战争限制、军费补充和长债供给正在重新绑价。点击查看...",
+     "source_link": ""
+    },
+    "important": 1,
+    "tags": [],
+    "channel": [
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203081211965800",
+   "source": "jin10",
+   "title": "中方呼吁坚持推动也门局势缓和降温",
+   "content": "【中方呼吁坚持推动也门局势缓和降温】金十数据12月3日讯，当地时间12月2日，联合国安理会本年度最后一次例行审议也门问题。中方代表在会上指出，要坚持推动局势缓和降温、坚持政治解决根本方向、坚持统筹发展和安全、坚持构建地区安全新架构。中国常驻联合国副代表孙磊表示，在这一年里，地区局势复杂演变，对抗冲突持续升级，也门形势起伏动荡，和平进程陷入僵局。也门人民已经承受太多苦难。国际社会应努力推动也门问题重回全面、可持续的解决轨道，帮助也门早日恢复和平稳定。",
+   "publish_time": "2026-12-03T08:12:11+08:00",
+   "fetch_time": "2026-12-03T08:15:01+08:00",
+   "important": false,
+   "url": "https://content-static.cctvnews.cctv.com/snow-book/index.html?item_id=8022090260120056465&channelId=1017&toc_style_id=feeds_default&module=ccnews%3A%2F%2Fappclient%2Fpage%2Ffeeds%2Fdetail%3Furl%3Dhttps%253A%252F%252Fcontent-static.cctvnews.cctv.com%252Fsnow-book%252Findex.html%253Fitem_id%253D8022090260120056465%2526channelId%253D1017%2526toc_style_id%253Dfeeds_default",
+   "raw": {
+    "id": "20261203081211965800",
+    "time": "2026-12-03 08:12:11",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "央视",
+     "content": "【中方呼吁坚持推动也门局势缓和降温】金十数据12月3日讯，当地时间12月2日，联合国安理会本年度最后一次例行审议也门问题。中方代表在会上指出，要坚持推动局势缓和降温、坚持政治解决根本方向、坚持统筹发展和安全、坚持构建地区安全新架构。中国常驻联合国副代表孙磊表示，在这一年里，地区局势复杂演变，对抗冲突持续升级，也门形势起伏动荡，和平进程陷入僵局。也门人民已经承受太多苦难。国际社会应努力推动也门问题重回全面、可持续的解决轨道，帮助也门早日恢复和平稳定。",
+     "source_link": "https://content-static.cctvnews.cctv.com/snow-book/index.html?item_id=8022090260120056465&channelId=1017&toc_style_id=feeds_default&module=ccnews%3A%2F%2Fappclient%2Fpage%2Ffeeds%2Fdetail%3Furl%3Dhttps%253A%252F%252Fcontent-static.cctvnews.cctv.com%252Fsnow-book%252Findex.html%253Fitem_id%253D8022090260120056465%2526channelId%253D1017%2526toc_style_id%253Dfeeds_default",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     1,
+     2,
+     3
+    ],
+    "remark": [
+     {
+      "id": 38158544,
+      "link": "https://www.jin10.com/feature/2026/06/08/plus/index.html#/?id=11466",
+      "type": "plus_link",
+      "title": "战争与经济双重冲击",
+      "annotationId": 11466
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203081406566800",
+   "source": "jin10",
+   "title": "",
+   "content": "盟友点头仅一天后就变卦！埃森科特组阁突遭重挫 12月6日组阁大限将至，贝内特拒绝与阿拉伯政党“绑定”。随着原有组阁方案受阻，埃森科特需要争取UTJ和拉阿姆支持，但两党提出的条件可能引发新的内部矛盾。点击查看",
+   "publish_time": "2026-12-03T08:14:06+08:00",
+   "fetch_time": "2026-12-03T08:15:01+08:00",
+   "important": true,
+   "url": "",
+   "raw": {
+    "id": "20261203081406566800",
+    "time": "2026-12-03 08:14:06",
+    "type": 2,
+    "data": {
+     "pic": "https://gimg.jin10.com/gallary/25/11/cVUOPbp8OYXEZWeDp8kRo.png/lite",
+     "tag": "地缘热点",
+     "link": "https://xnews.jin10.com/details/236697",
+     "title": "盟友点头仅一天后就变卦！埃森科特组阁突遭重挫",
+     "source": "",
+     "content": "12月6日组阁大限将至，贝内特拒绝与阿拉伯政党“绑定”。随着原有组阁方案受阻，埃森科特需要争取UTJ和拉阿姆支持，但两党提出的条件可能引发新的内部矛盾。点击查看",
+     "source_link": ""
+    },
+    "important": 1,
+    "tags": [],
+    "channel": [
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203081431899800",
+   "source": "jin10",
+   "title": "",
+   "content": "日本财务大臣片山皋月：目前不会就与美国财长贝森特的潜在会晤发表评论。",
+   "publish_time": "2026-12-03T08:14:31+08:00",
+   "fetch_time": "2026-12-03T08:15:01+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203081431899800",
+    "time": "2026-12-03 08:14:31",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "日本财务大臣片山皋月：目前不会就与美国财长贝森特的潜在会晤发表评论。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203081714814800",
+   "source": "jin10",
+   "title": "",
+   "content": "全球最大白银ETF--iShares Silver Trust持仓较上日减少61.65吨，当前持仓量为15642.51吨。欢迎点击查看数据中心...",
+   "publish_time": "2026-12-03T08:17:14+08:00",
+   "fetch_time": "2026-12-03T08:20:00+08:00",
+   "important": true,
+   "url": "",
+   "raw": {
+    "id": "20261203081714814800",
+    "time": "2026-12-03 08:17:14",
+    "type": 0,
+    "data": {
+     "pic": "https://flash-scdn.jin10.com/01a23942-43fd-7bcb-8a2e-10fcbd6a5c06.jpg",
+     "title": "",
+     "source": "",
+     "content": "全球最大白银ETF--iShares Silver Trust持仓较上日减少61.65吨，当前持仓量为15642.51吨。欢迎点击查看数据中心...",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 1,
+    "tags": [],
+    "channel": [
+     1
+    ],
+    "remark": [
+     {
+      "id": 1024,
+      "link": "https://www.jin10.com/minipro/index.html#/pages_sub/longPic/etf?category=PositionReportPage_2&attr_id=2&type=1&=",
+      "type": "link",
+      "title": "相关链接"
+     },
+     {
+      "id": 83251472,
+      "pic": "https://flash-scdn.jin10.com/01a23942-43fd-7bcb-8a2e-10fcbd6a5c06.jpg",
+      "url": "https://miniprogram.jin10.com?path=/pages/redirect/redirect&attr_id=2&category=PositionReportPage_2&data=%5Bobject%20Object%5D&id=68622&type=1",
+      "icon": "https://cdn.jin10.com/assets/minipro/icons/longPic.png",
+      "name": "白银ETF持仓报告",
+      "time": "2026-12-03 08:16:00",
+      "type": "miniProgram",
+      "thumb": "https://img.jin10.com/mp/2026/12/03/O-ase-j0N4wCtoXbjWuRv.jpg",
+      "title": "",
+      "status": -1,
+      "attr_id": 2,
+      "secType": 1,
+      "category": "PositionReportPage_2",
+      "fantiPic": "https://flash-scdn.jin10.com/01a23942-43fd-7bcb-8a2e-10fcbd6a5c06.jpg",
+      "objectID": 68622,
+      "thumb_sm": "https://img.jin10.com/mp/2026/12/03/O-ase-j0N4wCtoXbjWuRv.jpg/lite",
+      "category_name": "白银ETF持仓报告"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203081937308800",
+   "source": "jin10",
+   "title": "中信证券：下调2027年锂价预测区间为7—10万元/吨",
+   "content": "【中信证券：下调2027年锂价预测区间为7—10万元/吨】金十数据12月3日讯，中信证券研报称，2026年三季度，海外锂矿延续增产态势，盐湖产量则环比小幅回落，产品售价环比均下跌。9月以来在需求走弱以及供应宽松预期主导下，锂价加速下跌，部分锂资源项目面临成本挑战。由于抢出口导致的需求前置以及即将进入一季度传统需求淡季，预计短期内需求侧难现积极信号，锂价支撑偏弱，或延续底部震荡态势。考虑到流动性冲击导致的商品价格下跌超预期，下调2027年锂价预测区间为7—10万元/吨。",
+   "publish_time": "2026-12-03T08:19:37+08:00",
+   "fetch_time": "2026-12-03T08:20:00+08:00",
+   "important": true,
+   "url": "",
+   "raw": {
+    "id": "20261203081937308800",
+    "time": "2026-12-03 08:19:37",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "【中信证券：下调2027年锂价预测区间为7—10万元/吨】金十数据12月3日讯，中信证券研报称，2026年三季度，海外锂矿延续增产态势，盐湖产量则环比小幅回落，产品售价环比均下跌。9月以来在需求走弱以及供应宽松预期主导下，锂价加速下跌，部分锂资源项目面临成本挑战。由于抢出口导致的需求前置以及即将进入一季度传统需求淡季，预计短期内需求侧难现积极信号，锂价支撑偏弱，或延续底部震荡态势。考虑到流动性冲击导致的商品价格下跌超预期，下调2027年锂价预测区间为7—10万元/吨。",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     3,
+     1,
+     2
+    ],
+    "remark": [
+     {
+      "id": 43477866,
+      "type": "quotes",
+      "title": "中信证券",
+      "symbol": "600030.SH",
+      "content": "请升级APP后查看"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jin10:20261203082354894800",
+   "source": "jin10",
+   "title": "A股温度计",
+   "content": "【A股温度计】换手率连续回暖，高换手占比均线突破 2026年12月2日，换手率均线显示交投活跃度连续4个交易日回暖。A股换手率高于5%的股票占比的9日均线升至17.39%，突破17%参考线，较前一交易日上升0.74个百分点。A股换手率低于3%的股票占比的9日均线降至65.72%，较前一交易日下降0.93个百分点。",
+   "publish_time": "2026-12-03T08:23:54+08:00",
+   "fetch_time": "2026-12-03T08:30:00+08:00",
+   "important": false,
+   "url": "",
+   "raw": {
+    "id": "20261203082354894800",
+    "time": "2026-12-03 08:23:54",
+    "type": 0,
+    "data": {
+     "pic": "https://flash-scdn.jin10.com/01a23949-3796-78ac-973d-1db412ebdaf1.png",
+     "title": "【A股温度计】换手率连续回暖，高换手占比均线突破",
+     "source": "",
+     "content": "2026年12月2日，换手率均线显示交投活跃度连续4个交易日回暖。A股换手率高于5%的股票占比的9日均线升至17.39%，突破17%参考线，较前一交易日上升0.74个百分点。A股换手率低于3%的股票占比的9日均线降至65.72%，较前一交易日下降0.93个百分点。",
+     "source_link": "",
+     "exclusive_to": [
+      "plus"
+     ]
+    },
+    "important": 0,
+    "tags": [],
+    "channel": [
+     9,
+     1
+    ],
+    "remark": []
+   }
+  },
+  {
+   "id": "jin10:20261203082531557800",
+   "source": "jin10",
+   "title": "期货盯盘神器专属文章",
+   "content": "【期货盯盘神器专属文章】无视美元暴涨逆风！原油七日狂飙9美元引爆油脂共振，俄乌断供恐慌催生战争溢价，谷物市场年末反攻究竟能否突破？",
+   "publish_time": "2026-12-03T08:25:31+08:00",
+   "fetch_time": "2026-12-03T08:30:00+08:00",
+   "important": true,
+   "url": "",
+   "raw": {
+    "id": "20261203082531557800",
+    "time": "2026-12-03 08:25:31",
+    "type": 0,
+    "data": {
+     "pic": "",
+     "title": "",
+     "source": "",
+     "content": "【期货盯盘神器专属文章】无视美元暴涨逆风！原油七日狂飙9美元引爆油脂共振，俄乌断供恐慌催生战争溢价，谷物市场年末反攻究竟能否突破？",
+     "source_link": "",
+     "exclusive_to": []
+    },
+    "important": 1,
+    "tags": [],
+    "channel": [
+     1,
+     2
+    ],
+    "remark": [
+     {
+      "id": 1024,
+      "link": "https://qihuo.jin10.com/articleDetail.html?id=1131668",
+      "type": "link",
+      "title": "相关链接"
+     }
+    ]
+   }
+  }
+ ]
+}
