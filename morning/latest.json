@@ -1,26 +1,26 @@
 {
- "report_date": "20261202",
- "generated_at": "2026-12-02T09:46:33+08:00",
- "published_at": "2026-12-03T01:35:02+08:00",
- "data_start": "2026-12-01T08:55:00+08:00",
- "data_end": "2026-12-02T08:55:00+08:00",
- "zip_url": "https://raw.githubusercontent.com/shiva032000/oen-gogo/main/morning/reports/20261202/ashare_morning_20261202.zip",
- "manifest_url": "https://raw.githubusercontent.com/shiva032000/oen-gogo/main/morning/reports/20261202/manifest.json",
- "zip_url_api": "https://api.github.com/repos/shiva032000/oen-gogo/contents/morning/reports/20261202/ashare_morning_20261202.zip",
+ "report_date": "20261203",
+ "generated_at": "2026-12-03T09:13:30+08:00",
+ "published_at": "2026-12-03T10:03:42+08:00",
+ "data_start": "2026-12-02T08:55:00+08:00",
+ "data_end": "2026-12-03T08:55:00+08:00",
+ "zip_url": "https://raw.githubusercontent.com/shiva032000/oen-gogo/main/morning/reports/20261203/ashare_morning_20261203.zip",
+ "manifest_url": "https://raw.githubusercontent.com/shiva032000/oen-gogo/main/morning/reports/20261203/manifest.json",
+ "zip_url_api": "https://api.github.com/repos/shiva032000/oen-gogo/contents/morning/reports/20261203/ashare_morning_20261203.zip",
  "cloud_urls": {
-  "morning_brief": "https://raw.githubusercontent.com/shiva032000/oen-gogo/main/morning/reports/20261202/cloud/morning_brief.md",
-  "news_index": "https://raw.githubusercontent.com/shiva032000/oen-gogo/main/morning/reports/20261202/cloud/news_index.json",
-  "event_index": "https://raw.githubusercontent.com/shiva032000/oen-gogo/main/morning/reports/20261202/cloud/event_index.json"
+  "morning_brief": "https://raw.githubusercontent.com/shiva032000/oen-gogo/main/morning/reports/20261203/cloud/morning_brief.md",
+  "news_index": "https://raw.githubusercontent.com/shiva032000/oen-gogo/main/morning/reports/20261203/cloud/news_index.json",
+  "event_index": "https://raw.githubusercontent.com/shiva032000/oen-gogo/main/morning/reports/20261203/cloud/event_index.json"
  },
- "sha256": "dd178015550f411908fc1a0ef4278ba0a8e23f041b570ab06b5ce72fc6759401",
- "news_count": 5354,
- "total_news": 5354,
- "event_count": 4830,
+ "sha256": "566e97da7bb81e30c874fa0b8b160a611fa663276a96ba88e34cb84deecf7ea0",
+ "news_count": 4745,
+ "total_news": 4745,
+ "event_count": 4276,
  "source_counts": {
-  "sina": 2492,
-  "em": 929,
-  "jin10": 1391,
-  "ths": 542
+  "sina": 2118,
+  "em": 859,
+  "jin10": 1218,
+  "ths": 550
  },
  "status": "ok",
  "publish_status": "ok"
