@@ -1,10 +1,10 @@
 {
  "staging_date": "20261204",
- "updated_at": "2026-12-04T08:45:03+08:00",
+ "updated_at": "2026-12-04T08:59:12+08:00",
  "shard_size": 200,
- "news_total": 3400,
- "news_piece_count": 17,
- "event_piece_count": 16,
+ "news_total": 3965,
+ "news_piece_count": 22,
+ "event_piece_count": 17,
  "pieces": {
   "news": [
    {
@@ -78,6 +78,20 @@
     "count": 200
    },
    {
+    "path": "news/sina_011.json",
+    "source": "sina",
+    "seq": 11,
+    "sha256": "808d3519da50c14a3622ac4f18585247967954a484d316834dcbea6cee81a9a1",
+    "count": 200
+   },
+   {
+    "path": "news/sina_012.json",
+    "source": "sina",
+    "seq": 12,
+    "sha256": "d8f59a8ee593b69f56c610289a09497259ecaa508eae2bfba8be74b848806193",
+    "count": 10
+   },
+   {
     "path": "news/em_001.json",
     "source": "em",
     "seq": 1,
@@ -106,11 +120,25 @@
     "count": 200
    },
    {
+    "path": "news/em_005.json",
+    "source": "em",
+    "seq": 5,
+    "sha256": "ad9e3cde55e6531e5dd129101c59e5db155049796ae8278d7d36c97f2293a783",
+    "count": 79
+   },
+   {
     "path": "news/jin10_001.json",
     "source": "jin10",
     "seq": 1,
     "sha256": "9824fe4fe64c5e4842297cf171b1171d48dc7d23de2529516f318123f72cda09",
     "count": 200
+   },
+   {
+    "path": "news/jin10_002.json",
+    "source": "jin10",
+    "seq": 2,
+    "sha256": "4189f24d2bcf11f73a7399e42f07f436b6607e1ae3b7ccdc790430ec145fddd3",
+    "count": 174
    },
    {
     "path": "news/ths_001.json",
@@ -125,6 +153,13 @@
     "seq": 2,
     "sha256": "462c11c34cf2d73304d50ec265b46f384be408e87462b700f42f8763c89c12b0",
     "count": 200
+   },
+   {
+    "path": "news/ths_003.json",
+    "source": "ths",
+    "seq": 3,
+    "sha256": "397588c0d7fa91a2b4c9665782eb730fb9b417ae2ac3b764a8dfd5ea0fd59326",
+    "count": 102
    }
   ],
   "events": [
@@ -223,6 +258,12 @@
     "seq": 16,
     "sha256": "16ae5f1085dfe901f418ed36eb051e166b5156a73170d100f307fc95436f0c8b",
     "count": 200
+   },
+   {
+    "path": "events/event_017.json",
+    "seq": 17,
+    "sha256": "df1d3a2b50e782d8a9dc35dace65f3b2c90cbd141bc3d1165146b7ec69d8b26e",
+    "count": 120
    }
   ]
  },
