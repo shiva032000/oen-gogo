@@ -1,0 +1,13 @@
+{
+ "staging_date": "20261221",
+ "updated_at": "2026-12-05T14:20:24+08:00",
+ "shard_size": 200,
+ "news_total": 0,
+ "news_piece_count": 0,
+ "event_piece_count": 0,
+ "pieces": {
+  "news": [],
+  "events": []
+ },
+ "note": "staging 仅传输缓冲与盘中辅助读取；正式报告以 reports/ 与 latest.json 为准；同一 event_id 以最高 version 为准，version 最高且 status=removed 表示事件已并入他事件或撤销。"
+}
